@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-11-29 | 网络安全新闻中心</title>
+<meta name="description" content="评分维度：严重性  新颖性  影响范围  时效性（24 小时内加分）。微软补丁严重级别数据不参与新闻评分、不进入 Top5，仅在文末作为独立板块呈现。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-11-29">
+<meta property="og:description" content="评分维度：严重性  新颖性  影响范围  时效性（24 小时内加分）。微软补丁严重级别数据不参与新闻评分、不进入 Top5，仅在文末作为独立板块呈现。">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-29.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-11-29">
+<meta name="twitter:description" content="评分维度：严重性  新颖性  影响范围  时效性（24 小时内加分）。微软补丁严重级别数据不参与新闻评分、不进入 Top5，仅在文末作为独立板块呈现。">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-11-29</h1>
+<blockquote>
+<p>评分维度：严重性 &gt; 新颖性 &gt; 影响范围 &gt; 时效性（24 小时内加分）。微软补丁严重级别数据不参与新闻评分、不进入 Top5，仅在文末作为独立板块呈现。</p>
+</blockquote>
+<h2 id="s1">Top 5 新闻</h2>
+<h3 id="s2">1. 恶意 GGUF 模型潜伏 Hugging Face：2,400 余名开发者中招，"非可执行格式"神话被打破</h3>
+<ul>
+<li><strong>评分：94</strong> ｜ <strong>来源：</strong> Hacker News 安全话题（11-28 首页，60+ 分）</li>
+<li><strong>摘要：</strong> Malspark 扫描 Hugging Face 全部 3,273,389 个公开模型仓库，发现 5 个被投毒的 GGUF 模型仓库，截至 11-27 累计 2,428 次下载（报告标题称约 2,400 名受害者；平台统计的是下载次数而非独立人数）。攻击者（Mir2k、timdedid）把 11.47 MB 的 Windows Tor 远控木马藏在最后一个张量之后的尾部字节中，再篡改 <code>tokenizer.chat_template</code>，让模型每次回复都前置一条 PowerShell 命令解压执行；木马窃取浏览器密码、钱包扩展并进行门罗币挖矿。该手法不依赖 GGUF 加载漏洞，而是同时滥用"尾部字节被静默忽略"与"聊天模板可信"两个默认假设，属于本地大模型供应链的新型攻击面。</li>
+<li><strong>评分理由：</strong> 新型攻击手法 + 2,400 量级受影响下载 + 直接威胁开发者凭据与数字资产，且当日登上 HN 首页。</li>
+<li><strong>原文链接：</strong> https://malspark.com/blog/malicious-gguf-models-hugging-face/ （Malspark 原始报告）｜ 技术拆解：https://theterminal.space/security/huggingface-gguf-rat-2428-downloads-mir2k ｜ HN 讨论：https://news.ycombinator.com/item?id=50676752</li>
+</ul>
+<h3 id="s3">2. 黑五前夕五家知名电商被植入 WebRTC 信用卡刷卡器，连 Cloudflare 中转都不放过</h3>
+<ul>
+<li><strong>评分：92</strong> ｜ <strong>来源：</strong> Hacker News 安全话题（11-28 热榜，605 分）</li>
+<li><strong>摘要：</strong> InfoHawk 发现 Lascana、Samsonite、American Tourister、Revolve 和 FWRD 五家购物网站在黑五前被植入卡号窃取脚本，投放路径分别为被篡改的营销像素、Seers Cookie 横幅配置、零售商 CDN 文件和站点 HTML。脚本只在手机尺寸触屏的结账页激活，通过 <code>/_cf/ice</code>、<code>/_cf/rel</code> 拿到 Cloudflare TURN 中转地址，再用 WebRTC 数据通道分段下载代码并把卡号、有效期、CVV 与个人信息回传，绕开常规 <code>connect-src</code> 监控；在 Lascana 已用测试卡实测确认外传。五家网站已于 11 月 24–25 日清除脚本，但受影响消费者数量未知。</li>
+<li><strong>评分理由：</strong> 涉及五家主流零售品牌与支付凭据、绕过常规 CSP 监控的新投递链，且为 HN 当日最高热度安全帖。</li>
+<li><strong>原文链接：</strong> https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer ｜ HN 讨论：https://news.ycombinator.com/item?id=50668145</li>
+</ul>
+<h3 id="s4">3. 美国空军旗舰云平台 Cloud One 疑遭入侵，攻击疑似打通控制平面</h3>
+<ul>
+<li><strong>评分：91</strong> ｜ <strong>来源：</strong> BleepingComputer（引述路透社，11-27/28）</li>
+<li><strong>摘要：</strong> 据路透社报道、BleepingComputer 转述，黑客在过去一个月内入侵美国空军 Cloud One 企业云平台，疑似利用一个未公开的软件漏洞触及平台控制面，导致应用迁移与软件更新中断。Cloud One 托管国防部军事行动、人员管理、后勤与维护类应用，报道特别提到防空雷达数据聚合系统与 200 多个空军基地的弹药管理系统；美国网络司令部已介入评估，攻击者身份、入侵范围及是否窃取数据均未知，空军拒绝置评。</li>
+<li><strong>评分理由：</strong> 涉及国防云控制面的国家级潜在威胁，影响面与后续情报价值极高，且与近期 FBI、CIA、FinCEN 事件形成联邦系统连片告警。</li>
+<li><strong>原文链接：</strong> https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/ （自动化请求遭 Cloudflare 质询，浏览器可访问）｜ 路透社原文：https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/ ｜ HN 讨论：https://news.ycombinator.com/item?id=50665811</li>
+</ul>
+<h3 id="s5">4. SYS010 借 Meta 广告强装浏览器扩展：可读取并删除 Gmail/Outlook 邮件</h3>
+<ul>
+<li><strong>评分：89</strong> ｜ <strong>来源：</strong> BleepingComputer（11-28）</li>
+<li><strong>摘要：</strong> Bitdefender Labs 披露 SYS01 信息窃取器的第二代版本 SYS010，通过 Facebook/Meta 上数百条"免费动态壁纸"恶意广告投放：壁纸程序功能正常，后台却滥用 Chrome、Edge、Firefox 的企业级浏览器管理策略，把浏览器强制纳入攻击者控制台并安装无法从设置中移除的恶意扩展。扩展窃取会话 Cookie 与 Meta Business 账户的广告、付款数据；Chrome 版本还能每次读取最多 50 封 Gmail/Outlook 邮件、截获 2FA 验证码并永久删除指定邮件以掩盖告警。单条广告覆盖超过 6,000 名欧盟用户，遥测显示亚洲、欧洲、北美等地均有请求。</li>
+<li><strong>评分理由：</strong> 滥用合法企业管理机制实现持久化、可删除安全告警对抗恢复，目标直指企业邮箱与广告账户，影响面广。</li>
+<li><strong>原文链接：</strong> https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/ ｜ 交叉报道：https://www.scworld.com/brief/new-sys010-infostealer-malware-campaign-targets-meta-business-accounts</li>
+</ul>
+<h3 id="s6">5. 美国大学理事会确认遭入侵：攻击者借 AI 找漏洞重置密码，助学金申请系统一度下线</h3>
+<ul>
+<li><strong>评分：88</strong> ｜ <strong>来源：</strong> BleepingComputer（11-28）</li>
+<li><strong>摘要：</strong> 美国 SAT/AP 考试与 CSS Profile 助学金系统运营方 College Board 确认，感恩节前后有学生收到非本人发起的密码修改通知，攻击者进入账号注册与 CSS Profile 申请系统，查看部分用户姓名、邮箱并触发密码重置。机构初步判断攻击"涉及复杂 AI 工具"，并向 BleepingComputer 表示攻击者用 AI 发现其专业账号注册页漏洞；同时一家存储助学金材料的第三方供应商同期遭遇关联入侵，泄露范围仍在调查。新注册与 CSS Profile 服务已临时关闭，恰逢 12 月 1 日部分助学金截止与 12 月 5 日 SAT 考试。</li>
+<li><strong>评分理由：</strong> AI 辅助发现漏洞的新趋势叠加数百万学生/家庭的关键申请窗口，且存在第三方数据泄露的连带风险。</li>
+<li><strong>原文链接：</strong> https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/ （自动化请求遭 Cloudflare 质询，浏览器可访问）｜ 官方通告：https://newsroom.collegeboard.org/securityupdate ｜ HN 讨论：https://news.ycombinator.com/item?id=50679859</li>
+</ul>
+<hr />
+<p>本次共筛选 15 条新闻，最高分 94 分。
+（补丁板块为独立单元，未计入 Top5 与新闻评分。）</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-11-28.html">← 前一天 2026-11-28</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
