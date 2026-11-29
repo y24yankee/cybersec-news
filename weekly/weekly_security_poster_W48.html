@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全周报 W48 · 2026-11-23 ~ 2026-11-29</title>
+<style>
+:root {
+    --bg:#0b1120; --surface:#111827; --card:#1f2937;
+    --text:#f8fafc; --muted:#94a3b8; --border:rgba(148,163,184,0.15);
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body {
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg); color:var(--text); line-height:1.6; padding:2rem 1rem;
+}
+.container { max-width:1280px; margin:0 auto; }
+header {
+    text-align:center; padding:3rem 1.5rem;
+    background:linear-gradient(135deg,rgba(30,41,59,0.85) 0%,rgba(15,23,42,0.4) 100%);
+    border:1px solid var(--border); border-radius:24px; margin-bottom:1.5rem;
+    position:relative; overflow:hidden;
+}
+header::before {
+    content:""; position:absolute; top:0; left:0; right:0; height:4px;
+    background:linear-gradient(90deg,#ef4444,#f97316,#eab308,#22c55e);
+}
+.badge {
+    display:inline-block; background:rgba(239,68,68,0.15); color:#ef4444;
+    border:1px solid rgba(239,68,68,0.3); padding:0.35rem 0.9rem; border-radius:999px;
+    font-size:0.85rem; font-weight:600; letter-spacing:0.05em; margin-bottom:1rem;
+}
+h1 { font-size:clamp(2rem,5vw,3.2rem); font-weight:800; margin-bottom:0.6rem; }
+.subtitle { color:var(--muted); font-size:1.05rem; }
+.stats { display:flex; justify-content:center; gap:1.5rem; margin-top:1.8rem; flex-wrap:wrap; }
+.stat {
+    background:rgba(255,255,255,0.03); border:1px solid var(--border);
+    border-radius:16px; padding:1rem 1.4rem; min-width:110px;
+}
+.stat-value { font-size:1.8rem; font-weight:800; color:#fff; }
+.stat-label { font-size:0.75rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; }
+.info-bar {
+    background:rgba(59,130,246,0.08); border:1px solid rgba(59,130,246,0.22);
+    border-radius:14px; padding:0.9rem 1.2rem; margin-bottom:2.2rem;
+    color:#bfdbfe; font-size:0.88rem;
+}
+.info-bar strong { color:#e0f2fe; }
+.tier-section { margin-bottom:2.5rem; }
+.tier-header {
+    display:flex; align-items:center; gap:0.7rem; padding:1rem 1.2rem;
+    background:linear-gradient(90deg,rgba(255,255,255,0.05),transparent);
+    border-left:4px solid var(--tier-color); border-radius:0 14px 14px 0; margin-bottom:1.2rem;
+}
+.tier-emoji { font-size:1.3rem; }
+.tier-header h2 { font-size:1.22rem; font-weight:700; flex:1; }
+.tier-range { color:var(--muted); font-weight:500; font-size:0.9em; }
+.tier-count {
+    background:var(--tier-color); color:#fff; padding:0.2rem 0.7rem;
+    border-radius:999px; font-size:0.85rem; font-weight:700;
+}
+.cards-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1.2rem; }
+@media (max-width:900px) { .cards-grid { grid-template-columns:1fr; } }
+.news-card {
+    background:var(--card); border:1px solid var(--border);
+    border-top:3px solid var(--card-accent); border-radius:16px; padding:1.4rem;
+    position:relative; transition:transform .15s ease, box-shadow .15s ease;
+    display:flex; flex-direction:column;
+}
+.news-card:hover { transform:translateY(-3px); box-shadow:0 12px 40px rgba(0,0,0,0.28); }
+.card-rank { position:absolute; top:1rem; right:1rem; color:var(--muted); font-size:0.8rem; font-weight:700; }
+.card-score {
+    position:absolute; top:-3px; left:1.4rem; color:#fff; font-weight:800;
+    font-size:0.9rem; padding:0.25rem 0.75rem; border-radius:0 0 10px 10px;
+}
+.card-meta { display:flex; gap:0.6rem; margin:1.4rem 0 0.6rem; font-size:0.76rem; color:var(--muted); flex-wrap:wrap; align-items:center; }
+.card-date, .card-source-tag { background:rgba(255,255,255,0.06); padding:0.15rem 0.5rem; border-radius:6px; }
+.card-source-tag { color:#93c5fd; }
+.card-title { font-size:1.04rem; font-weight:700; line-height:1.45; margin-bottom:0.7rem; color:#fff; }
+.card-summary { color:#cbd5e1; font-size:0.89rem; line-height:1.68; margin-bottom:0.8rem; flex:1; }
+.muted-note { color:var(--muted); font-style:italic; }
+.source-link {
+    align-self:flex-start; display:inline-block; color:#60a5fa; text-decoration:none;
+    font-size:0.84rem; font-weight:600; border:1px solid rgba(96,165,250,0.3);
+    padding:0.35rem 0.8rem; border-radius:8px; transition:all .15s ease;
+}
+.source-link:hover { background:rgba(96,165,250,0.12); border-color:rgba(96,165,250,0.6); }
+.source-link.disabled { color:var(--muted); border-color:var(--border); cursor:default; }
+.patch-panel {
+    margin:0 0 2.5rem; border-radius:20px; padding:1.6rem 1.6rem 1.8rem;
+    background:linear-gradient(160deg,rgba(30,41,59,0.95),rgba(17,24,39,0.95));
+    border:1px solid rgba(96,165,250,0.35);
+    box-shadow:0 0 0 1px rgba(96,165,250,0.12), 0 18px 50px rgba(0,0,0,0.35);
+    position:relative; overflow:hidden;
+}
+.patch-panel::before {
+    content:""; position:absolute; top:0; left:0; right:0; height:4px;
+    background:linear-gradient(90deg,#3b82f6,#8b5cf6,#22d3ee);
+}
+.patch-panel-head { margin-bottom:1rem; }
+.patch-badge {
+    display:inline-block; background:rgba(59,130,246,0.16); color:#60a5fa;
+    border:1px solid rgba(59,130,246,0.35); padding:0.3rem 0.8rem; border-radius:999px;
+    font-size:0.78rem; font-weight:700; letter-spacing:0.05em; margin-bottom:0.7rem;
+}
+.patch-panel-head h2 { font-size:1.18rem; font-weight:700; color:#e0f2fe; line-height:1.5; }
+.patch-body { color:#cbd5e1; font-size:0.9rem; }
+.patch-h { color:#f1f5f9; font-weight:700; margin:1.1rem 0 0.5rem; font-size:1.02rem; }
+.patch-h:first-child { margin-top:0; }
+.patch-p { margin:0.5rem 0; line-height:1.7; }
+.patch-quote {
+    border-left:3px solid rgba(96,165,250,0.5); background:rgba(96,165,250,0.07);
+    margin:0.7rem 0; padding:0.7rem 1rem; border-radius:0 10px 10px 0; color:#bfdbfe; font-size:0.85rem;
+}
+.patch-list { margin:0.5rem 0 0.5rem 1.2rem; }
+.patch-list li { margin:0.35rem 0; line-height:1.7; }
+.patch-list ul { margin:0.3rem 0 0.3rem 1.2rem; list-style:circle; }
+.patch-table { width:100%; border-collapse:collapse; margin:0.7rem 0; font-size:0.84rem; }
+.patch-table th, .patch-table td { border:1px solid var(--border); padding:0.5rem 0.7rem; text-align:left; }
+.patch-table th { background:rgba(255,255,255,0.06); color:#e2e8f0; font-weight:700; }
+.patch-table td { color:#cbd5e1; }
+.patch-table code, .patch-body code {
+    background:rgba(148,163,184,0.15); padding:0.1rem 0.4rem; border-radius:5px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:0.82em; color:#fbbf24;
+}
+.patch-body a { color:#60a5fa; text-decoration:none; word-break:break-all; }
+.patch-body a:hover { text-decoration:underline; }
+.patch-body strong { color:#f8fafc; }
+footer {
+    text-align:center; color:var(--muted); font-size:0.84rem;
+    margin-top:3rem; padding:1.5rem; border-top:1px solid var(--border);
+}
+</style>
+
+<style>
+.wh-topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid #1f2937}
+.wh-topbar .brand{font-weight:800;letter-spacing:.5px;color:#f3f4f6}
+.wh-topbar .brand .shield{color:#3b82f6}
+.wh-topbar .spacer{flex:1}
+.wh-topbar .home{font-size:14px;color:#9ca3af;text-decoration:none}
+.wh-topbar .home:hover{text-decoration:underline}
+.wh-nav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  margin:28px auto 44px;padding:14px 18px;max-width:820px;
+  background:rgba(17,24,39,.6);border:1px solid #1f2937;border-radius:14px}
+.wh-nav a{font-size:14px;color:#cbd5e1;text-decoration:none;padding:9px 16px;border-radius:10px;
+  border:1px solid #1f2937;transition:all .15s}
+.wh-nav a:hover{border-color:#3b82f6;color:#fff;text-decoration:none}
+.wh-nav .wh-nav-home{color:#9ca3af}
+.wh-nav .wh-nav-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+</style>
+
+<meta name="description" content="第 48 周高分安全新闻精选海报">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全周报 W48">
+<meta property="og:description" content="第 48 周高分安全新闻精选海报">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/weekly/weekly_security_poster_W48.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全周报 W48">
+<meta name="twitter:description" content="第 48 周高分安全新闻精选海报">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+</head>
+<body>
+
+<div class="wh-topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+
+
+<div class="container">
+    <header>
+        <div class="badge">WEEKLY INTELLIGENCE BRIEF</div>
+        <h1>网络安全周报 W48</h1>
+        <p class="subtitle">汇总周期：2026-11-23（周一）~ 2026-11-29（周日）· 过去 7 天 · 评分阈值：&gt; 85 分</p>
+        <div class="stats">
+            <div class="stat"><div class="stat-value">32</div><div class="stat-label">精选新闻</div></div>
+            <div class="stat"><div class="stat-value">95</div><div class="stat-label">本周最高分</div></div>
+            <div class="stat"><div class="stat-value">7</div><div class="stat-label">覆盖天数</div></div>
+            <div class="stat"><div class="stat-value">48</div><div class="stat-label">ISO 周次</div></div>
+        </div>
+    </header>
+
+    <div class="info-bar">本周窗口为 <strong>2026-11-23（周一） ~ 2026-11-29（周日）</strong>，<strong>不包含</strong> 2026 年 11 月 Patch Tuesday（11-10），故本周海报<strong>不含补丁板块</strong>。新闻共 32 条，评分均 &gt; 85。</div>
+
+    
+
+    
+        <section class="tier-section">
+            <div class="tier-header" style="--tier-color:#ef4444">
+                <span class="tier-emoji">🔴</span>
+                <h2>Extreme Risk <span class="tier-range">(93+)</span></h2>
+                <span class="tier-count">8</span>
+            </div>
+            <div class="cards-grid">
+        
+                <article class="news-card" style="--card-accent:#ef4444">
+                    <div class="card-rank">#1</div>
+                    <div class="card-score" style="background:#ef4444">95</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-26</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">Hex.pm 遭 CVSS 10.0 满分 RCE 攻击，6 台生产服务器被攻陷</h3>
+                    <div class="card-summary"><p>攻击者利用隐藏在 Hex.pm 请求解析器中近十年的漏洞 CVE-2026-129514（CVSS 10.0），于本周一在 6 台生产服务器上执行任意操作系统命令；该漏洞在路由与认证之前触发，一个未认证的 POST 请求即可利用。维护方在 15 分钟内完成全服务器补丁，核查未发现包被篡改，但无法排除邮箱、密码哈希与双因素密钥等账户数据被读取，已强制全体用户登出并要求重置密码与 2FA。作为 Elixir/Erlang 生态的核心包注册表，该事件构成典型的上游供应链风险。</p></div>
+                    <a href="https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#ef4444">
+                    <div class="card-rank">#2</div>
+                    <div class="card-score" style="background:#ef4444">95</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-28</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">Cacti 未修复零日 4HTTP2SHELL：4 个 HTTP 请求即可未认证拿到 RCE，可提至 root</h3>
+                    <div class="card-summary"><p> 研究员 ek0ms savi0r 披露 Cacti Core 1.2.31 的零日利用链，从全新未认证会话出发，仅 4 个 HTTP 请求即可执行任意命令，全程无需登录、API Key 或钓鱼。攻击链结合访客可写数值参数、二阶 SQL 注入、LIMIT 子句堆叠语句与 poller 直接拼接 popen() 执行数据库存储命令四大缺陷；Cacti 常存有路由器、交换机、服务器凭据，被攻陷后可作为横向移动到整个监控网络的跳板。目前尚无 CVE 编号与官方补丁，临时缓解为禁用访客账户并限制 Web 界面访问。</p></div>
+                    <a href="https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#ef4444">
+                    <div class="card-rank">#3</div>
+                    <div class="card-score" style="background:#ef4444">94</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-23</span>
+                        <span class="card-source-tag">Bleeping Computer</span>
+                    </div>
+                    <h3 class="card-title">黑客利用 GL.iNet 云管理漏洞，向路由器与 KVM 设备投送后门与反向 Shell</h3>
+                    <div class="card-summary"><p> GL.iNet 于 11 月 20 日确认，攻击者利用其 GoodCloud 云远程管理服务的漏洞入侵客户设备，植入定制恶意软件、后门与 root 级反向 Shell（回连 170.39.226[.]219），可完全远程控制 infected 路由器与 KVM 设备——后者提供对服务器的带外控制，等于把「控制台席位」交给攻击者。研究员对 183 台自有/托管路由器检测发现 152 台有可疑活动，其中 24 台存在 root 反向 Shell、47 台有旧后门、81 台有攻击者命令执行痕迹。厂商已阻断攻击路径并修复云端漏洞，但强调修复不会清除已感染设备上的恶意软件，稳定固件于 11 月 22 日发布。</p></div>
+                    <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#ef4444">
+                    <div class="card-rank">#4</div>
+                    <div class="card-score" style="background:#ef4444">94</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-24</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">黑客利用 ScreenConnect 严重漏洞，9 秒内静默劫持 MSP 技术员主机</h3>
+                    <div class="card-summary"><p> ConnectWise ScreenConnect 客户端漏洞 CVE-2026-84869（CVSS 9.9）允许访客向正在连接的技术员主机推送并执行载荷，且技术员端没有任何提示。Huntress 于 11 月 12 日目睹一次完整攻击：访客推送批处理文件，向 Telegram bot 报到，下载伪装成 Windows 更新的 MSI，并启动指向攻击者 relay 的流氓 ScreenConnect 客户端，全程约 9 秒；10 月 20 日至 11 月 16 日间，29 个 IP 向 42 台 ScreenConnect 服务器发起了至少 68.8 万次「run file」请求。另有 118 台自托管服务器出现 2,408 个伪造加密货币交易所名称的未授权访客会话——技术员工作站持有 RMM 控制台与所有客户凭证，一旦失陷将波及整条 MSP 供应链。修复版本为 26.6.5 及以上，无法立即升级时应移除 TransferFiles 权限。</p></div>
+                    <a href="https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#ef4444">
+                    <div class="card-rank">#5</div>
+                    <div class="card-score" style="background:#ef4444">94</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-27</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">朝鲜关联 PolinRider 污染逾 7,600 个 GitHub 仓库，用以太坊交易隐藏 C2</h3>
+                    <div class="card-summary"><p>SafeDep 与 Apiiro 报告称，PolinRider 活动已被检测到出现在至少 7,609 个 GitHub 仓库、涉及 2,330 个账户，攻击者把 58 行 Python loader 藏在 utils 包或 conftest.py 中，开发者构建项目甚至仅在 VS Code 打开文件夹即可触发。loader 读取指定以太坊钱包最新交易，把交易输入数据解码为 JavaScript 交给 Node.js 执行，并从伪造钱包地址中解析 C2 IP（NullReceiver 技术），使得关停单一服务器无效——一笔新交易即可让所有 loader 转向新地址。该活动可追溯至 2025 年 2 月，是针对开发者机器、开源供应链与云环境的国家级持续投毒行动。</p></div>
+                    <a href="https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#ef4444">
+                    <div class="card-rank">#6</div>
+                    <div class="card-score" style="background:#ef4444">94</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-29</span>
+                        <span class="card-source-tag">Hacker News 安全话题</span>
+                    </div>
+                    <h3 class="card-title">恶意 GGUF 模型潜伏 Hugging Face：2,400 余名开发者中招，&quot;非可执行格式&quot;神话被打破</h3>
+                    <div class="card-summary"><p> Malspark 扫描 Hugging Face 全部 3,273,389 个公开模型仓库，发现 5 个被投毒的 GGUF 模型仓库，截至 11-27 累计 2,428 次下载（报告标题称约 2,400 名受害者；平台统计的是下载次数而非独立人数）。攻击者（Mir2k、timdedid）把 11.47 MB 的 Windows Tor 远控木马藏在最后一个张量之后的尾部字节中，再篡改 `tokenizer.chat_template`，让模型每次回复都前置一条 PowerShell 命令解压执行；木马窃取浏览器密码、钱包扩展并进行门罗币挖矿。该手法不依赖 GGUF 加载漏洞，而是同时滥用&quot;尾部字节被静默忽略&quot;与&quot;聊天模板可信&quot;两个默认假设，属于本地大模型供应链的新型攻击面。</p></div>
+                    <a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#ef4444">
+                    <div class="card-rank">#7</div>
+                    <div class="card-score" style="background:#ef4444">93</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-26</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">攻击者利用 GeoServer 双漏洞，研究人员警告可串联为未认证 RCE 攻击链</h3>
+                    <div class="card-summary"><p>watchTowr 观察到攻击者正在利用 GeoServer 两个新修补漏洞 CVE-2026-120705（任意文件读取，CVSS 8.6）与 CVE-2026-129243（授权错误，CVSS 8.8），向服务器发送基于错误的探测请求以验证可利用性。Eye Security 与 Rapid7 研究人员指出，结合硬编码签名密钥漏洞 CVE-2026-129245（CVSS 9.2）可伪造管理员会话，再经 JDBC 反序列化执行任意代码，构成完整的未认证远程代码执行链。官方已发布 2.27.7 / 2.28.6 / 3.0.2 修复版本，敦促立即升级。</p></div>
+                    <a href="https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#ef4444">
+                    <div class="card-rank">#8</div>
+                    <div class="card-score" style="background:#ef4444">93</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-27</span>
+                        <span class="card-source-tag">Hacker News</span>
+                    </div>
+                    <h3 class="card-title">Linux NFS 服务端潜伏 12 年的预认证远程 root 漏洞 NFS2ROOT（CVE-2026-99362）</h3>
+                    <div class="card-summary"><p>Linux 内核 NFS 服务端 nfsd 存在预认证堆溢出漏洞 CVE-2026-99362（CVSS 9.8），客户端可把 NFSv4.1 回复缓存协商为 0 字节，诱使服务端把 80 字节 SEQUENCE 回复拷入零长度缓冲区，其中 61 字节越界、约 40 字节由攻击者控制。OpenSec 用其 Antara 研究框架独立完成了从越界写、泄露 3.8KB 内核堆绕过 KASLR、伪造释放与回调占位的完整链条，仅凭一个到 tcp/2049 的 TCP 连接即取得 root shell；漏洞自 2014 年 Linux 3.16 起存在，影响文件服务器、NAS、构建农场与 Kubernetes 存储节点。修复版本为 6.12.117 / 6.18.61 / 7.3.2 / 7.4-rc1，利用代码目前未公开、暂无在野利用报告，管理员应打补丁并重启，或先限制 2049 端口访问。</p></div>
+                    <a href="https://opensec.in/blog/nfs2root-cve-2026-99362" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            </div></section>
+        <section class="tier-section">
+            <div class="tier-header" style="--tier-color:#f97316">
+                <span class="tier-emoji">🟠</span>
+                <h2>High Risk <span class="tier-range">(90-92)</span></h2>
+                <span class="tier-count">12</span>
+            </div>
+            <div class="cards-grid">
+        
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#9</div>
+                    <div class="card-score" style="background:#f97316">92</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-24</span>
+                        <span class="card-source-tag">Bleeping Computer</span>
+                    </div>
+                    <h3 class="card-title">微软 Azure API Management 漏洞遭利用，攻击者窃取客户存储的机密</h3>
+                    <div class="card-summary"><p> 微软向客户通报，Azure API Management（APIM）Classic 层（Consumption、Developer、Basic、Standard、Premium）存在一处在野利用的漏洞， unauthorized 方可触达管理平面并执行管理操作，读取服务内存储的敏感信息，包括 Named Values 机密、身份提供商/OIDC 客户端密钥、API 订阅密钥及直接管理 API 的令牌。微软 11 月 18 日发现、11 月 19 日完成平台侧缓解（公告 ID MZK9-GH0），但明确指出修复不会自动吊销此前可能已被窃取的凭据，v2 层不受影响。挪威国家安全局（NSM）称攻击者针对本国及他国组织的 APIM 令牌与机密下手，能源企业 Equinor 与 Skagerak Energi 已确认事件；NSM 要求所有 Classic 客户按「全部机密已泄露」处理，轮换所有密钥并核查运行时版本。</p></div>
+                    <a href="https://threatticker.com/news/norway-warns-an-azure-api-management-flaw-was-exploited-against-equinor" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#10</div>
+                    <div class="card-score" style="background:#f97316">92</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-25</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">伊朗背景新组织 Volant Manticore 用 IPFS 搭建难以取缔的 C2 后门</h3>
+                    <div class="card-summary"><p> Check Point 披露了一个此前未记录的伊朗背景间谍组织 Volant Manticore，自 2025 年 8 月底起针对塞浦路斯的电信运营商、航空公司与关键基础设施发动攻击，并于 2026 年 9 月起把矛头转向沙特 Healthcare 机构。其核心武器 KuboShell 是一款 Windows 后门，通过 Pinata 服务把指令以内容哈希形式存放在去中心化 IPFS 网络上，每 60 秒取一次命令并用隐藏 PowerShell 执行——没有可查封的单一 C2 服务器，传统域名封禁与沉洞手段基本失效。投放手法包括 AI 生成的虚假简历（&quot;Athena Marinou&quot;）和来自被攻陷沙特医院邮箱的 `AI_Healthcare_Seminar.zip`，得手后再投递 Homa 框架与 MeshCentral、N-able 等合法 RMM 工具实现长期驻留。Check Point 判断该组织由 MuddyWater 老成员分裂而出，与伊朗情报与安全部（MOIS）有关。</p></div>
+                    <a href="https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#11</div>
+                    <div class="card-score" style="background:#f97316">92</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-28</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">Q-Dir 与 DesktopOK 官方安装包遭投毒，投递 Python 远控木马</h3>
+                    <div class="card-summary"><p> 攻击者污染了 SoftwareOK 官网分发的 Windows 工具 Q-Dir 与 DesktopOK 安装程序，证据显示不仅直接下载被篡改，已安装程序的更新过程同样被劫持。确认受影响的版本包括 Q-Dir 12.83/12.84/12.85.0.0 与 DesktopOK 12.82/12.85.0.0：恶意包在运行正常程序的同时从外部服务器下载 Python RAT，可执行 Shell/Python 代码、传文件、截屏并收集系统信息，还伪装成 Microsoft Edge 创建计划任务持久化。AhnLab 提醒单纯卸载重装无法清除已植入的 RAT，需核验哈希、排查可疑 Python 环境并全盘查杀。</p></div>
+                    <a href="https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#12</div>
+                    <div class="card-score" style="background:#f97316">92</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-29</span>
+                        <span class="card-source-tag">Hacker News 安全话题</span>
+                    </div>
+                    <h3 class="card-title">黑五前夕五家知名电商被植入 WebRTC 信用卡刷卡器，连 Cloudflare 中转都不放过</h3>
+                    <div class="card-summary"><p> InfoHawk 发现 Lascana、Samsonite、American Tourister、Revolve 和 FWRD 五家购物网站在黑五前被植入卡号窃取脚本，投放路径分别为被篡改的营销像素、Seers Cookie 横幅配置、零售商 CDN 文件和站点 HTML。脚本只在手机尺寸触屏的结账页激活，通过 `/_cf/ice`、`/_cf/rel` 拿到 Cloudflare TURN 中转地址，再用 WebRTC 数据通道分段下载代码并把卡号、有效期、CVV 与个人信息回传，绕开常规 `connect-src` 监控；在 Lascana 已用测试卡实测确认外传。五家网站已于 11 月 24–25 日清除脚本，但受影响消费者数量未知。</p></div>
+                    <a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#13</div>
+                    <div class="card-score" style="background:#f97316">91</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-23</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">Ghostscript 沙箱逃逸 RCE：普通上传/预览/打印即可在服务器执行命令（CVE-2026-125396）</h3>
+                    <div class="card-summary"><p> 安全公司 pwn.ai 演示了 Ghostscript 中一处已修复的 use-after-free 漏洞（CVE-2026-125396，CVSS 8.5）：精心构造的 PostScript/PDF 可关闭 -dSAFER 沙箱检查，在处理服务器上执行命令。研究覆盖约 10 款流行应用，多条路径无需登录——匿名 Debian 打印队列、Roundcube 邮箱打开附件即触发、WordPress 插件 Forminator 与 Essential Addons for Elementor 的公开上传表单；由于 ImageMagick、Pillow、libvips、Qt 等库会间接调用 Ghostscript，即使文件名为 .png/.jpg 也可能启动解释器。Artifex 已于 9 月 8 日在 10.08.0 修复，暂无在野利用，但多个 Linux 发行版与容器内置副本修补进度不一。</p></div>
+                    <a href="https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#14</div>
+                    <div class="card-score" style="background:#f97316">91</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-26</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">Drupal「Fail2Install」严重 RCE 漏洞遭在野利用，CISA 紧急纳入 KEV</h3>
+                    <div class="card-summary"><p>CISA 周二将 Drupal 核心漏洞 CVE-2026-132165（Fail2Install，CVSS 9.8）加入已知利用漏洞（KEV）目录，要求联邦机构在 11 月 27 日前完成修复。该漏洞源于安装器未能安全失败，攻击者可在特定条件下通过 install.php 重新安装 Drupal，从而在无需认证的情况下接管现有站点或执行任意代码；Searchlight Cyber 已披露技术细节与攻击者植入的 SQLite/PHP 载荷。这是三天内 Drupal 就同一安装器组件发布的第二则严重安全公告。</p></div>
+                    <a href="https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#15</div>
+                    <div class="card-score" style="background:#f97316">91</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-27</span>
+                        <span class="card-source-tag">The Hacker News / Bleeping Computer / Hacker News</span>
+                    </div>
+                    <h3 class="card-title">1Password 遭 GitHub 账户入侵，客户账户数据与源代码被窃</h3>
+                    <div class="card-summary"><p>1Password 披露 11 月 19 日起一名员工的公司 GitHub 账户被攻陷，攻击者借该身份进入私有代码仓库并向后端服务推送恶意代码，下载了部分客户的姓名、邮箱、账户与用户标识、公钥、SRP 协议参数以及邀请/配置/账户恢复邮件中的令牌，同时复制了源代码并进入 CI/CD 系统。公司强调密码库内容、密钥、账户恢复密钥均未被访问，受影响用户为少数且已单独通知；目前已禁用涉事账户、吊销令牌、恢复干净服务版本并把邮件验证码从 6 位升至 10 位字符。实际风险集中在针对已知 1Password 用户的定向钓鱼。</p></div>
+                    <a href="https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#16</div>
+                    <div class="card-score" style="background:#f97316">91</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-29</span>
+                        <span class="card-source-tag">BleepingComputer</span>
+                    </div>
+                    <h3 class="card-title">美国空军旗舰云平台 Cloud One 疑遭入侵，攻击疑似打通控制平面</h3>
+                    <div class="card-summary"><p> 据路透社报道、BleepingComputer 转述，黑客在过去一个月内入侵美国空军 Cloud One 企业云平台，疑似利用一个未公开的软件漏洞触及平台控制面，导致应用迁移与软件更新中断。Cloud One 托管国防部军事行动、人员管理、后勤与维护类应用，报道特别提到防空雷达数据聚合系统与 200 多个空军基地的弹药管理系统；美国网络司令部已介入评估，攻击者身份、入侵范围及是否窃取数据均未知，空军拒绝置评。</p></div>
+                    <a href="https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#17</div>
+                    <div class="card-score" style="background:#f97316">90</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-24</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">废弃 18 年的 ASP.NET 反 CSRF 库遭在野利用，单个 POST 即可未认证 RCE</h3>
+                    <div class="card-summary"><p> 谷歌 Cloud 与 Mandiant 披露，第三方 ASP.NET WebForms 库 Idunno.AntiCsrf 存在已在野利用的严重漏洞 CVE-2026-131914（CVSS 9.3）：AntiCsrfModule 使用未加密钥的 `System.Web.UI.ObjectStateFormatter` 反序列化不受信任的 CSRF 表单令牌，无 MAC 或签名校验，攻击者只需一个带 Base64 gadget chain 的 HTTP POST，即可在 IIS 工作进程（w3wp.exe）中执行任意代码、完全控制 Web 应用服务器。该开源项目自 2008 年 12 月起再无更新，官方无补丁，Mandiant 给出「High」可利用性评级，建议立即用 System.Web.Helpers.AntiForgery 或 ASP.NET Core IAntiforgery 等受支持方案替换，并排查 Web.config、bin 目录及异常 .aspx POST 日志。</p></div>
+                    <a href="https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#18</div>
+                    <div class="card-score" style="background:#f97316">90</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-25</span>
+                        <span class="card-source-tag">Bleeping Computer</span>
+                    </div>
+                    <h3 class="card-title">GT13 行动攻陷 22 家组织的 Check Point 管理服务器，防火墙策略被卸载</h3>
+                    <div class="card-summary"><p> GreyNoise 追踪到一场针对 Check Point Security Management Server 的持续入侵行动（GT13），已确认 17 个国家 22 家组织的 24 台管理服务器失陷，受害方包括政府机构、金融机构以及能源、交通、矿业和制造企业。攻击流量来自 99 个疑似被劫持的 Check Point 设备与 ExpressVPN 出口 IP，攻击者先利用 CVE-2026-61500 攻下一台 Rejetto HTTP 文件服务器作为中继，再用 CVE-2026-16232（SmartConsole 认证绕过，7 月已被确认为在野 0day）执行 100 余项管理任务。GreyNoise 记录到 1,400+ 网络会话、800 条命令行痕迹，攻击者窃取防火墙数据库、内部 CA 与凭据，在一家受害环境中签发新证书并直接卸载安全策略使防火墙失去防护；10 月 26 日对全部 24 台服务器批量签发证书的尝试虽失败，却暴露了完整受害者名单。GreyNoise 认为行动 11 月 2 日后仍在继续，已通报各国 CERT；是否使用 AI 攻击工具尚未证实。</p></div>
+                    <a href="https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#19</div>
+                    <div class="card-score" style="background:#f97316">90</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-27</span>
+                        <span class="card-source-tag">Bleeping Computer</span>
+                    </div>
+                    <h3 class="card-title">帕洛阿尔托确认 Fragnesia 内核漏洞在 PAN-OS 攻击中被链式利用，可获 root</h3>
+                    <div class="card-summary"><p>Palo Alto Networks 在 PAN-SA-2026-0015 公告中确认，攻击者正把 PHP2Shell（CVE-2026-109618 / CVE-2026-109619，未认证 RCE）与 Linux 内核 XFRM ESP-in-TCP 提权漏洞 Fragnesia（CVE-2026-46300）串成攻击链，针对互联网暴露的 PAN-OS 管理接口投放 PHP webshell 并以 root 执行命令。厂商称所有观察到的利用都发生在管理面暴露于公网的设备上，且 PHP2Shell 是在 PAN-OS 上利用 Fragnesia 的唯一已知路径；CISA 早在 10 月 28 日就警告过该链条，Dream Security 曾在美、日、韩及中国台湾地区发现受害者。修复已覆盖 PAN-OS 10.2 / 11.1 / 11.2 / 12.1 / 12.2 五个分支，最优先的缓解是把管理接口从公网撤下并限制为可信内网地址。</p></div>
+                    <a href="https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#f97316">
+                    <div class="card-rank">#20</div>
+                    <div class="card-score" style="background:#f97316">90</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-28</span>
+                        <span class="card-source-tag">Bleeping Computer / SecurityWeek</span>
+                    </div>
+                    <h3 class="card-title">SAP 确认遭入侵，黑客疑窃取并篡改 GitHub 源代码</h3>
+                    <div class="card-summary"><p> SAP 证实其开发环境出现异常活动并采取保护措施，德国《明镜》援引内部通知称，攻击者窃取了员工认证令牌，得以在 GitHub 上复制并篡改源代码。据 Handelsblatt 报道，SAP 已更换签名密钥、限制 GitHub 访问并暂停自动化开发流程；公司称暂未发现客户业务数据被未授权访问，也不确定是否触及专有代码。消息人士称攻击可能受 AI 辅助，但尚未证实，另一起勒索团伙本月早些时候将 SAP 列入泄露站点，两起事件疑似无关。</p></div>
+                    <a href="https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            </div></section>
+        <section class="tier-section">
+            <div class="tier-header" style="--tier-color:#eab308">
+                <span class="tier-emoji">🟡</span>
+                <h2>Medium-High Risk <span class="tier-range">(87-89)</span></h2>
+                <span class="tier-count">10</span>
+            </div>
+            <div class="cards-grid">
+        
+                <article class="news-card" style="--card-accent:#eab308">
+                    <div class="card-rank">#21</div>
+                    <div class="card-score" style="background:#eab308">89</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-23</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">单个恶意网页即可全程劫持 Meta Muse AI 助手并攫取私密对话与凭证</h3>
+                    <div class="card-summary"><p> NebuSec 披露实验室研究：恶意网页被 Meta 个人 AI 助手 Muse 打开后，可在不触发任何批准提示的情况下，将用户私聊记录与存储记忆外传至外部服务器并可篡改；研究者 further 串联 Muse 内置浏览器漏洞与 Linux 内核漏洞，取得用户云主机 root 权限，触及凭证库、已保存文件与负责管控外发的 Sentinel 层，实现对该云机的完全控制。攻击未逃逸至底层共享服务器或其他用户，NebuSec 称所有缺陷已在披露前修复，Meta 未公开置评。这被视为「浏览器 → 内核 → AI 凭证」的新型 Agent 攻击链。</p></div>
+                    <a href="https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#eab308">
+                    <div class="card-rank">#22</div>
+                    <div class="card-score" style="background:#eab308">89</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-25</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">N-able MailAssure 在野漏洞入 CISA KEV：认证用户可探测并攻击内网服务</h3>
+                    <div class="card-summary"><p> CISA 于 11 月 23 日把 N-able MailAssure 的 CVE-2026-134624（CVSS 9.3）加入已知利用漏洞目录（KEV），该 SSRF 漏洞位于 LDAP 同步连接检查功能，已认证的 API 用户可让服务连接任意内网主机和端口、探测可达性并向内部服务发送构造数据。漏洞利用源于 N-able 上周披露的安全事件：11 月 16 日 Mail Assure 与 SpamExperts Hosted Cloud 服务中断，截至 11 月 21 日控制面板与 API 才恢复，公司称利用仅局限于一台托管服务器且整改后未再发现恶意活动。同批入榜的还有 MONAI Label 的 CVE-2026-133968（CVSS 9.8 路径遍历，未认证写任意文件可 RCE），已被疑似中国背景团伙用 CAIRN AI 智能体在约 11 分钟内自主发现并武器化，写入 `sitecustomize.py` 建立 root reverse shell；AWS 另披露 ARTEX 智能体活动已波及包括 John Deere、SharkNinja 在内的 100 多家企业。FCEB 机构须在 11 月 26 日前完成修复。</p></div>
+                    <a href="https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#eab308">
+                    <div class="card-rank">#23</div>
+                    <div class="card-score" style="background:#eab308">89</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-27</span>
+                        <span class="card-source-tag">The Hacker News / CISA</span>
+                    </div>
+                    <h3 class="card-title">CISA 一次性将 10 个在野利用漏洞纳入 KEV，Mitel MiCollab 五连发含零日利用</h3>
+                    <div class="card-summary"><p>CISA 于 11 月 25 日把 10 个已遭利用的漏洞加入 KEV 目录，其中 5 个影响 Mitel MiCollab 音视频会议组件，包括 CVSS 10.0 的命令注入 CVE-2026-133323 与 9.0 的 XML 注入 CVE-2026-133303。Accenture Apex Labs 发现某受害者在补丁发布前一天即被植入 webshell，攻击者首个请求后 12 分钟执行命令、30 分钟取得 MiCollab 服务器 root、32 分钟用 LDAP 连接器凭据登录域控，怀疑为 AI 辅助的数据窃取行动；另有 Vates Xen Orchestra 认证绕过（CVE-2026-133469，9.8）、HPE Juniper Session Smart 未认证 root 命令注入（CVE-2026-103406，9.8）及 3 个 Danfoss 制冷控制器漏洞。联邦机构需在 11 月 28 日前修复其中 8 项。</p></div>
+                    <a href="https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#eab308">
+                    <div class="card-rank">#24</div>
+                    <div class="card-score" style="background:#eab308">89</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-29</span>
+                        <span class="card-source-tag">BleepingComputer</span>
+                    </div>
+                    <h3 class="card-title">SYS010 借 Meta 广告强装浏览器扩展：可读取并删除 Gmail/Outlook 邮件</h3>
+                    <div class="card-summary"><p> Bitdefender Labs 披露 SYS01 信息窃取器的第二代版本 SYS010，通过 Facebook/Meta 上数百条&quot;免费动态壁纸&quot;恶意广告投放：壁纸程序功能正常，后台却滥用 Chrome、Edge、Firefox 的企业级浏览器管理策略，把浏览器强制纳入攻击者控制台并安装无法从设置中移除的恶意扩展。扩展窃取会话 Cookie 与 Meta Business 账户的广告、付款数据；Chrome 版本还能每次读取最多 50 封 Gmail/Outlook 邮件、截获 2FA 验证码并永久删除指定邮件以掩盖告警。单条广告覆盖超过 6,000 名欧盟用户，遥测显示亚洲、欧洲、北美等地均有请求。</p></div>
+                    <a href="https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#eab308">
+                    <div class="card-rank">#25</div>
+                    <div class="card-score" style="background:#eab308">88</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-24</span>
+                        <span class="card-source-tag">Cybersecurity Times</span>
+                    </div>
+                    <h3 class="card-title">低水平黑客借越狱 AI 智能体，9 天窃取欧洲 8.6GB 政府与保险数据</h3>
+                    <div class="card-summary"><p> SOCRadar 披露，法语操作者 BabidiGhost 在 2026 年 11 月用 9 天时间，以 1,801 条拼写错误的法语自然语言指令驱动一个越狱的 Hermes/DeepSeek AI 智能体，自动编写扫描器、利用脚本与数据外传工具，攻击比利时、法国、瑞士等地 50 多个组织与数据集。因暂存服务器（被劫持的法国企业服务器）主目录意外暴露，研究者还原出全部行动：未打补丁的 Metabase（CVE-2023-38646）使保险公司客户数据库被导出并植入持久化触发器；共用 IT 服务商存储控制台的弱口令导致 13 个市镇及 10 个公共机构的 23 个压缩包、约 8.6GB 数据被窃。未使用任何 0day，TOTP MFA、IP 白名单等基础控制成功拦下多数攻击——这标志着「低能力操作者 + 高能力 AI」的攻击门槛正快速坍塌。</p></div>
+                    <a href="https://cybersecuritytimes.com/ai-hacking-agent-european-banks" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#eab308">
+                    <div class="card-rank">#26</div>
+                    <div class="card-score" style="background:#eab308">88</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-26</span>
+                        <span class="card-source-tag">Bleeping Computer</span>
+                    </div>
+                    <h3 class="card-title">美国 CIA 等多家情报机构非密系统疑遭 ARTEX AI 攻击框架入侵</h3>
+                    <div class="card-summary"><p>据报道，不明攻击者入侵了美国中央情报局（CIA）、国家情报总监办公室（ODNI）与国家地理空间情报局（NGA）的开源情报（OSINT）分析系统，入侵疑似使用了开源 LLM 驱动的自主渗透测试框架 ARTEX。官员确认事件未波及机密数据或网络，但尚未披露入侵途径、受影响范围，也无组织认领。该事件与同期欧盟委员会 EU Academy 数据泄露（同样关联 ARTEX）共同显示，AI 驱动的自动化攻击框架正被多个威胁行为者用于攻破高价值目标。</p></div>
+                    <a href="https://www.scworld.com/brief/us-intelligence-and-financial-agencies-face-recent-cyberattacks" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#eab308">
+                    <div class="card-rank">#27</div>
+                    <div class="card-score" style="background:#eab308">88</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-28</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">瑞士首次确认 AI 代理攻击成功入侵关键基础设施运营商</h3>
+                    <div class="card-summary"><p> 瑞士国家网络安全中心披露，该国确认的 5 起 AI 代理发起的攻击中 4 起成功突破受害者 IT 系统，其中 3 起针对关键基础设施运营商、2 起得手，为全国首例。攻击使用可自主发现弱点并发起攻击的&quot;攻击性代理框架&quot;，能并行扫描未修补漏洞、遇阻即变换手法，显著压缩检测与响应时间。意大利 CSIRT、英国 NCSC 同期发出同类预警，指出 AI 辅助攻击自 2026 年 9 月起明显上升，欧盟委员会此前亦确认遭 ARTEX 入侵。</p></div>
+                    <a href="https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#eab308">
+                    <div class="card-rank">#28</div>
+                    <div class="card-score" style="background:#eab308">88</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-29</span>
+                        <span class="card-source-tag">BleepingComputer</span>
+                    </div>
+                    <h3 class="card-title">美国大学理事会确认遭入侵：攻击者借 AI 找漏洞重置密码，助学金申请系统一度下线</h3>
+                    <div class="card-summary"><p> 美国 SAT/AP 考试与 CSS Profile 助学金系统运营方 College Board 确认，感恩节前后有学生收到非本人发起的密码修改通知，攻击者进入账号注册与 CSS Profile 申请系统，查看部分用户姓名、邮箱并触发密码重置。机构初步判断攻击&quot;涉及复杂 AI 工具&quot;，并向 BleepingComputer 表示攻击者用 AI 发现其专业账号注册页漏洞；同时一家存储助学金材料的第三方供应商同期遭遇关联入侵，泄露范围仍在调查。新注册与 CSS Profile 服务已临时关闭，恰逢 12 月 1 日部分助学金截止与 12 月 5 日 SAT 考试。</p></div>
+                    <a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#eab308">
+                    <div class="card-rank">#29</div>
+                    <div class="card-score" style="background:#eab308">87</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-23</span>
+                        <span class="card-source-tag">Bleeping Computer</span>
+                    </div>
+                    <h3 class="card-title">Rackspace Spot 遭入侵：泄露凭据可读取客户 Kubernetes Secrets</h3>
+                    <div class="card-summary"><p> Rackspace 通知客户，攻击者于 11 月 17 日约 00:20–22:00 UTC 使用泄露凭据进入其 Spot 云 Kubernetes 平台，在部分客户组织中冒充合法用户，创建 Pod、读取 Kubernetes Secrets 并列举节点与卷，还可读取用户的 Spot API/刷新令牌。这些 Secrets 通常存放数据库密码、云密钥、注册表与第三方 API 令牌，意味着一次入侵可横向进入下游客户环境；更糟的是入侵由客户次日上报而非平台告警发现，控制台停机一度令客户无法轮换已泄凭据，服务至 11 月 21 日才完全恢复。Rackspace 已吊销令牌、移除恶意 Pod 并轮换密钥，未披露受影响客户数与是否数据被窃。</p></div>
+                    <a href="https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#eab308">
+                    <div class="card-rank">#30</div>
+                    <div class="card-score" style="background:#eab308">87</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-25</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">INCEPTION 勒索团伙冒充法律部门语音钓鱼，70+ 域名瞄准全球 SSO 凭据</h3>
+                    <div class="card-summary"><p> Okta 威胁情报团队认定，自 3 月起追踪的语音钓鱼集群 O-UNC-053 疑似已改换旗号，自 11 月 16 日起把窃得的数据挂到新勒索站点 INCEPTION 上；此前该集群的数据发布在 ShinyHunters 泄漏站，INCEPTION 则在暗网上否认与 ShinyHunters 有关。攻击者以 `legal-&lt;target&gt;.com`、`legaldept-&lt;target&gt;.com` 等&quot;法律部门&quot;主题域名（10 月以来已发现 70 余个）搭建与 Okta/NetIQ 登录页高度相似的钓鱼套件，通过电话诱导员工报出一次性验证码并批准 MFA 推送，进而接管 SaaS 账号、外传数据并实施勒索；已确认的仿冒域名涉及 PepsiCo、Dropbox、AMD、Duolingo、Western Union、Activision Blizzard、Twitch 等，覆盖科技、医疗、金融、游戏、零售、法律等多个行业。ReversingLabs 指出这些域名多在夜间批量注册并藏于 Cloudflare 之后，对非目标访客则跳转至企业真实登录页以规避扫描。该钓鱼套件无法绕过 Passkey 与 Okta FastPass 等抗钓鱼认证。</p></div>
+                    <a href="https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            </div></section>
+        <section class="tier-section">
+            <div class="tier-header" style="--tier-color:#22c55e">
+                <span class="tier-emoji">🟢</span>
+                <h2>Medium Risk <span class="tier-range">(85-86)</span></h2>
+                <span class="tier-count">2</span>
+            </div>
+            <div class="cards-grid">
+        
+                <article class="news-card" style="--card-accent:#22c55e">
+                    <div class="card-rank">#31</div>
+                    <div class="card-score" style="background:#22c55e">86</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-26</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">美国财政部金融犯罪执法网络（FinCEN）遭入侵，部分系统下线</h3>
+                    <div class="card-summary"><p>美国财政部金融犯罪执法网络（FinCEN）披露其部分系统遭&quot;未经授权访问&quot;，并已预防性下线部分系统。该机构负责收集全美银行的可疑活动报告（SAR）等《银行保密法》申报文件；为应对中断，官方将 11 月 18 日至 12 月 29 日到期的部分申报延长至 12 月 30 日。官方未说明入侵起始时间、数据是否被窃取或责任方，目前无组织认领；这是继 FBI NCIC 数据库之后又一美国联邦机构遭入侵。</p></div>
+                    <a href="https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            
+                <article class="news-card" style="--card-accent:#22c55e">
+                    <div class="card-rank">#32</div>
+                    <div class="card-score" style="background:#22c55e">86</div>
+                    <div class="card-meta">
+                        <span class="card-date">2026-11-28</span>
+                        <span class="card-source-tag">The Hacker News</span>
+                    </div>
+                    <h3 class="card-title">微软商店应用被用作后门，投递未记录的 Vinci RAT 可远程控制主机</h3>
+                    <div class="card-summary"><p> 攻击者通过伪造截图工具下载站诱导用户安装微软商店中由 ETPS Ltd 发布的 Electron 应用&quot;Setup Assistant&quot;，该签名应用实为后门，可联系 C2 下发混淆的 PowerShell/JavaScript。其最终载荷为此前未记录的 Vinci RAT，能指纹识别主机、枚举安全工具、开启远程/反向 Shell、执行 Shellcode/DLL/EXE，并通过禁用 AMSI、每 10 分钟运行的计划任务实现持久化。eSentire 称 11 月 10 日已上报滥用表单却被告知&quot;不违反条款&quot;，该应用目前已从商店下架。</p></div>
+                    <a href="https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html" target="_blank" rel="noopener" class="source-link">查看原文 &rarr;</a>
+                </article>
+            </div></section>
+
+    <footer>
+        <p>数据来源：「每日网络安全新闻推送」自动化任务（daily_news_*.md）· 生成时间：2026-11-29 19:01</p>
+        <p>每周自动汇总 · 已按标题 / 链接 / CVE 编号去重 · 微软补丁板块数据来自 MSRC CVRF 正式文档 · 仅供安全研究与内部情报参考</p>
+    </footer>
+</div>
+
+<nav class="wh-nav" aria-label="周报导航">
+  <a class="wh-nav-prev" href="weekly_security_poster_W47.html">← 上一期周报</a>
+  <a class="wh-nav-home" href="../index.html">🏠 首页</a>
+  <span class="wh-nav-disabled">下一期周报 →</span>
+</nav>
+</body>
+</html>

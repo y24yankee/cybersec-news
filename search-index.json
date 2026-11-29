@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-11-30",
+  "url": "daily/daily_news_2026-11-30.html",
+  "title": "网络安全日报 2026-11-30",
+  "score": 94,
+  "cves": [
+   "CVE-2026-123890",
+   "CVE-2026-125812",
+   "CVE-2026-138278",
+   "CVE-2026-138279",
+   "cve-2026-125812",
+   "cve-2026-138278"
+  ],
+  "summary": "评分维度：严重性  新颖性  影响范围  时效性（24 小时内加分）。微软补丁严重级别数据不参与新闻评分、不进入 Top5，仅在文末作为独立板块呈现。",
+  "text": "评分维度：严重性  新颖性  影响范围  时效性（24 小时内加分）。微软补丁严重级别数据不参与新闻评分、不进入 Top5，仅在文末作为独立板块呈现。 评分：94 ｜ 来源： Hacker News 安全话题（1129 首页，164 分） 摘要： ExpressVPN 研究团队 11 月 29 日发布报告，称发现一个未加防护、可公开访问的数据库，内含近 20 亿条凭据。HN 讨论中有从业者称样本包含恶意软件窃取的明文密码而非单纯的旧泄露重打包，也有人提醒发布方是 VPN 厂商、带有营销动机，建议等待独立复核并通过 Have I Been Pwned 等渠道自查。若数据属实，如此规模的明文凭据将直接放大撞库与账户接管风险。 评分理由： 20 亿量级凭据 + 公开可访问 + 疑似明文密码，是近期影响面最大的凭据暴露事件，且当日位居 HN 安全类热度前列。 原文链接： https://www.expressvpn.com/research/2billioncredentialsexposed （本环境 DNS 解析失败，浏览器可访问）｜ HN 讨论：https://news.ycombinator.com/item?id=50690043 评分：93 ｜ 来源： Hacker News 安全话题 / Patchstack 威胁情报（1129 跟进报道） 摘要： Patchstack 披露 CVE2026125812（CVSS 9.8）正在被大规模在野利用：WP Rocket 的公开测速端点 adminajax.php?action=rocketbeacon 对上报 URL 校验不足，攻击者可诱使站点从外部下载内容并保存为 PHP 文件，从而未认证执行代码。受影响的是 3.24.2 之前版本且开启「CSS 背景图懒加载」或「本地托管 Google Fonts」的站点（插件安装量 550 万+）；首次攻击见于 1125 15:27 UTC，1126 单日拦截数万次，存在多个独立攻击团伙。升级到 3.24.2 可阻断新攻击，但不会清除已植入的 wpmedia.php 等文件。 评分理由： 550 万安装量、CVSS 9.8、已自动化在野利用且补丁窗口仅 6 天，属于需立即处置的 WordPress 供应链风险。 原文链接： https://patchstack.com/articles/criticalwprocketrcecve2026125812underactiveattack ｜ 1129 跟进：https://www.isec.news/2026/11/29/wprocketwordpresspluginflawexploited 评分：90 ｜ 来源： BleepingComputer（1129） 摘要： New Balance Japan 确认其官方网店客户数据因第三方客户分析平台 KARTE（运营方 PLAID）遭入侵而外泄，约 374 万条记录包含客户编号、性别、出生日期和最近购买商品名称，另有约 12 万条哈希邮箱；姓名、电话、支付卡与密码未在受影响范围内。PLAID 11 月 20 日通报称 KARTE 事件共涉及 570 家企业（含 ZOZO、DHC、三井住友银行、乐桃航空等），全部 KARTE 服务自 11 月 13 日起停用，计划 2027 年 1 月中旬分阶段恢复。 评分理由： 单一供应商失陷牵连 570 家企业与数千万级客户记录，第三方数据集中存储的系统性风险突出。 原文链接： https://www.bleepingcomputer.com/news/security/newbalancejapansuffersbreachexposing3.7millioncustomerrecords/ （自动化请求遭 Cloudflare 质询，浏览器可访问）｜ 交叉核验：https://protect.computer/news/20261129newbalancejapankartebreach 评分：88 ｜ 来源： Hacker News 安全话题 / NVD·GitHub Advisory（1129 收录） 摘要： 11 月 29 日 NVD 与 GitHub 顾问数据库收录 DLink DIRX1860Z 固件 1.0.7.260821.161908 的两个远程漏洞：CVE2026138279（CVSS v4 9.3）可经 /www/cgibin/telnet 的 x 参数实现未认证操作系统命令注入；CVE2026138278 为 liblubus.so 的 hexString2bin 栈溢出，第三方评估给出最高 10.0 分并可导致设备完全失陷。两者均已有公开利用代码，厂商尚未发布修复版本，建议立即隔离该型号并阻断 WAN 侧管理访问。 评分理由： 家用路由器未认证 RCE + 公开利用代码 + 无补丁，具备被批量扫描攻击的充分条件。 原文链接： https://github.com/advisories/GHSAp68hrwqv3fwx ｜ NVD：https://nvd.nist.gov/vuln/detail/CVE2026138279 ｜ 关联漏洞：https://radar.offseq.com/threat/aflawhasbeenfoundindlinkdirx1860z107260821161908cve2026138278dc2da66d9aa72b5f 评分：86 ｜ 来源： Hacker News 安全话题（1129 首页，177 分） 摘要： 研究者在 arXiv 发布 TrojanMaxxing，将后门注入重构为「权重空间编程」任务：让 Claude Opus 5.5 与 Mythos 5.2 智能体直接检查并编辑视觉语言模型权重，同时共同设计肉眼不可见的视觉触发器，全程无需训练或梯度优化。内容审核基准上的攻击成功率达 93%–100%，OCR 任务为 78%–100%，且保持干净样本准确率——即「只要求智能体去做」就能植入持久后门，对开源多模态模型供应链构成新型威胁。 评分理由： 无训练后门注入的新手法、极高攻击成功率，直接威胁日益普及的开源视觉语言模型供应链，且为当日 HN 高热安全研究。 原文链接： https://arxiv.org/abs/2611.27425 ｜ HN 讨论：https://news.ycombinator.com/item?id=50689903 去重说明： 已主动排除近 5 日 Top5 重复或强关联项（恶意 GGUF 模型、WebRTC 刷卡器、美国空军 Cloud One、College Board、SCKit/ScreenConnect、VMware vCenter CVE2026123890、Mitel MiCollab、Cacti 零日、NFS2ROOT、Hex.pm、GeoServer、Drupal、1Password、PANOS、CISA KEV 等），以及周报聚合类条目。微软补丁数据仅作文末独立板块，不进 Top5。 本次共筛选 15 条新闻，最高分 94 分。 （补丁板块为独立单元，未计入 Top5 与新闻评分。）"
+ },
+ {
   "date": "2026-11-29",
   "url": "daily/daily_news_2026-11-29.html",
   "title": "网络安全日报 2026-11-29",

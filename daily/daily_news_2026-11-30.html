@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-11-30 | 网络安全新闻中心</title>
+<meta name="description" content="评分维度：严重性  新颖性  影响范围  时效性（24 小时内加分）。微软补丁严重级别数据不参与新闻评分、不进入 Top5，仅在文末作为独立板块呈现。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-11-30">
+<meta property="og:description" content="评分维度：严重性  新颖性  影响范围  时效性（24 小时内加分）。微软补丁严重级别数据不参与新闻评分、不进入 Top5，仅在文末作为独立板块呈现。">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-30.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-11-30">
+<meta name="twitter:description" content="评分维度：严重性  新颖性  影响范围  时效性（24 小时内加分）。微软补丁严重级别数据不参与新闻评分、不进入 Top5，仅在文末作为独立板块呈现。">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-11-30</h1>
+<blockquote>
+<p>评分维度：严重性 &gt; 新颖性 &gt; 影响范围 &gt; 时效性（24 小时内加分）。微软补丁严重级别数据不参与新闻评分、不进入 Top5，仅在文末作为独立板块呈现。</p>
+</blockquote>
+<h2 id="s1">Top 5 新闻</h2>
+<h3 id="s2">1. 近 20 亿条凭据被发现置于公开可访问数据库，疑含恶意软件窃取的明文密码</h3>
+<ul>
+<li><strong>评分：94</strong> ｜ <strong>来源：</strong> Hacker News 安全话题（11-29 首页，164 分）</li>
+<li><strong>摘要：</strong> ExpressVPN 研究团队 11 月 29 日发布报告，称发现一个未加防护、可公开访问的数据库，内含近 20 亿条凭据。HN 讨论中有从业者称样本包含恶意软件窃取的明文密码而非单纯的旧泄露重打包，也有人提醒发布方是 VPN 厂商、带有营销动机，建议等待独立复核并通过 Have I Been Pwned 等渠道自查。若数据属实，如此规模的明文凭据将直接放大撞库与账户接管风险。</li>
+<li><strong>评分理由：</strong> 20 亿量级凭据 + 公开可访问 + 疑似明文密码，是近期影响面最大的凭据暴露事件，且当日位居 HN 安全类热度前列。</li>
+<li><strong>原文链接：</strong> https://www.expressvpn.com/research/2billion-credentials-exposed （本环境 DNS 解析失败，浏览器可访问）｜ HN 讨论：https://news.ycombinator.com/item?id=50690043</li>
+</ul>
+<h3 id="s3">2. WP Rocket 未认证 RCE 遭自动化围攻：550 万站点安装量、单日拦截数万次</h3>
+<ul>
+<li><strong>评分：93</strong> ｜ <strong>来源：</strong> Hacker News 安全话题 / Patchstack 威胁情报（11-29 跟进报道）</li>
+<li><strong>摘要：</strong> Patchstack 披露 CVE-2026-125812（CVSS 9.8）正在被大规模在野利用：WP Rocket 的公开测速端点 <code>admin-ajax.php?action=rocket_beacon</code> 对上报 URL 校验不足，攻击者可诱使站点从外部下载内容并保存为 PHP 文件，从而未认证执行代码。受影响的是 3.24.2 之前版本且开启「CSS 背景图懒加载」或「本地托管 Google Fonts」的站点（插件安装量 550 万+）；首次攻击见于 11-25 15:27 UTC，11-26 单日拦截数万次，存在多个独立攻击团伙。升级到 3.24.2 可阻断新攻击，但不会清除已植入的 <code>wp-media-*.php</code> 等文件。</li>
+<li><strong>评分理由：</strong> 550 万安装量、CVSS 9.8、已自动化在野利用且补丁窗口仅 6 天，属于需立即处置的 WordPress 供应链风险。</li>
+<li><strong>原文链接：</strong> https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack ｜ 11-29 跟进：https://www.isec.news/2026/11/29/wp-rocket-wordpress-plugin-flaw-exploited</li>
+</ul>
+<h3 id="s4">3. New Balance Japan 374 万客户记录外泄，KARTE 服务商事件波及 570 家企业</h3>
+<ul>
+<li><strong>评分：90</strong> ｜ <strong>来源：</strong> BleepingComputer（11-29）</li>
+<li><strong>摘要：</strong> New Balance Japan 确认其官方网店客户数据因第三方客户分析平台 KARTE（运营方 PLAID）遭入侵而外泄，约 374 万条记录包含客户编号、性别、出生日期和最近购买商品名称，另有约 12 万条哈希邮箱；姓名、电话、支付卡与密码未在受影响范围内。PLAID 11 月 20 日通报称 KARTE 事件共涉及 570 家企业（含 ZOZO、DHC、三井住友银行、乐桃航空等），全部 KARTE 服务自 11 月 13 日起停用，计划 2027 年 1 月中旬分阶段恢复。</li>
+<li><strong>评分理由：</strong> 单一供应商失陷牵连 570 家企业与数千万级客户记录，第三方数据集中存储的系统性风险突出。</li>
+<li><strong>原文链接：</strong> https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-3.7-million-customer-records/ （自动化请求遭 Cloudflare 质询，浏览器可访问）｜ 交叉核验：https://protect.computer/news/2026-11-29-new-balance-japan-karte-breach</li>
+</ul>
+<h3 id="s5">4. D-Link DIR-X1860Z 曝两枚公开利用漏洞，CVSS 最高 10.0 且暂无补丁</h3>
+<ul>
+<li><strong>评分：88</strong> ｜ <strong>来源：</strong> Hacker News 安全话题 / NVD·GitHub Advisory（11-29 收录）</li>
+<li><strong>摘要：</strong> 11 月 29 日 NVD 与 GitHub 顾问数据库收录 D-Link DIR-X1860Z 固件 1.0.7.260821.161908 的两个远程漏洞：CVE-2026-138279（CVSS v4 9.3）可经 <code>/www/cgi-bin/telnet</code> 的 <code>x</code> 参数实现未认证操作系统命令注入；CVE-2026-138278 为 <code>liblubus.so</code> 的 <code>hexString2bin</code> 栈溢出，第三方评估给出最高 10.0 分并可导致设备完全失陷。两者均已有公开利用代码，厂商尚未发布修复版本，建议立即隔离该型号并阻断 WAN 侧管理访问。</li>
+<li><strong>评分理由：</strong> 家用路由器未认证 RCE + 公开利用代码 + 无补丁，具备被批量扫描攻击的充分条件。</li>
+<li><strong>原文链接：</strong> https://github.com/advisories/GHSA-p68h-rwqv-3fwx ｜ NVD：https://nvd.nist.gov/vuln/detail/CVE-2026-138279 ｜ 关联漏洞：https://radar.offseq.com/threat/a-flaw-has-been-found-in-d-link-dir-x1860z-107260821161908-cve-2026-138278-dc2da66d9aa72b5f</li>
+</ul>
+<h3 id="s6">5. TrojanMaxxing：AI 智能体直接改模型权重，无训练即可给视觉语言模型植入后门</h3>
+<ul>
+<li><strong>评分：86</strong> ｜ <strong>来源：</strong> Hacker News 安全话题（11-29 首页，177 分）</li>
+<li><strong>摘要：</strong> 研究者在 arXiv 发布 TrojanMaxxing，将后门注入重构为「权重空间编程」任务：让 Claude Opus 5.5 与 Mythos 5.2 智能体直接检查并编辑视觉语言模型权重，同时共同设计肉眼不可见的视觉触发器，全程无需训练或梯度优化。内容审核基准上的攻击成功率达 93%–100%，OCR 任务为 78%–100%，且保持干净样本准确率——即「只要求智能体去做」就能植入持久后门，对开源多模态模型供应链构成新型威胁。</li>
+<li><strong>评分理由：</strong> 无训练后门注入的新手法、极高攻击成功率，直接威胁日益普及的开源视觉语言模型供应链，且为当日 HN 高热安全研究。</li>
+<li><strong>原文链接：</strong> https://arxiv.org/abs/2611.27425 ｜ HN 讨论：https://news.ycombinator.com/item?id=50689903</li>
+</ul>
+<p><strong>去重说明：</strong> 已主动排除近 5 日 Top5 重复或强关联项（恶意 GGUF 模型、WebRTC 刷卡器、美国空军 Cloud One、College Board、SCKit/ScreenConnect、VMware vCenter CVE-2026-123890、Mitel MiCollab、Cacti 零日、NFS2ROOT、Hex.pm、GeoServer、Drupal、1Password、PAN-OS、CISA KEV 等），以及周报聚合类条目。微软补丁数据仅作文末独立板块，不进 Top5。</p>
+<hr />
+<p>本次共筛选 15 条新闻，最高分 94 分。
+（补丁板块为独立单元，未计入 Top5 与新闻评分。）</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-11-29.html">← 前一天 2026-11-29</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
