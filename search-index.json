@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-01",
+  "url": "daily/daily_news_2026-12-01.html",
+  "title": "网络安全日报 2026-12-01",
+  "score": 94,
+  "cves": [
+   "CVE-2025-55182",
+   "CVE-2026-98232"
+  ],
+  "summary": "来源：Bleeping Computer",
+  "text": "评分：94 分 来源：Bleeping Computer 摘要：CloudSEK 披露 React2Keys 行动：攻击者利用未修补的 React2Shell（CVE202555182）漏洞，在 11 月 9 日至 19 日的十天内，从至少 400 家组织的 1.9 万台主机窃取超过 5 万条凭据，涵盖 AWS/Azure/GCP 密钥、Anthropic/OpenAI/Gemini API 令牌、GitHub 令牌与加密货币私钥。攻击者每 3 分钟轮询 6 个证书透明度日志以发现新域名，调用多种 AI 服务验证所窃密钥的有效性，并植入 SSH 密钥持久化。研究者强调：即使补丁已装，泄露凭据与 SSH 密钥仍须单独轮换和清除。 评分理由：大规模在野凭据窃取叠加 AI 自动化与广泛存在的未修补 RCE 攻击面，影响范围、新颖性和现实危害均属顶级。 原文链接：https://www.bleepingcomputer.com/news/security/aipoweredreact2keyscampaignstealssecretsfrom400organizations/ 评分：93 分 来源：Hacker News（Shibboleth 官方安全公告） 摘要：Shibboleth 于 11 月 30 日发布公告，OpenSAML C++ 存在严重消息处理漏洞，未认证攻击者可伪造 SAML 断言，使其看似来自任意受信任身份提供商，并携带任意信息建立会话，从而绕过现有全部访问控制。攻击向量是默认启用的 SAML 2 Enhanced Client/Proxy（ECP）端点；修复版本为 OpenSAML 3.3.2 及 Windows 版 Shibboleth SP 3.6.1，暂无法升级者可阻断 ECP 入站请求作为缓解措施。 评分理由：默认开启的 SSO 端点允许无认证伪造任意身份会话，波及全球高校与企业单点登录体系，危害面广且无需用户交互。 原文链接：https://shibboleth.net/community/advisories/secadv20261130.txt 评分：92 分 来源：Hacker News（Drivesec 研究） 摘要：Drivesec 披露 CVE202698232：Linux 6.5 及以上内核的 SCSI 核心 scsicdlenable() 存在栈越界漏洞，内核自动扫描新接入的 USB 存储设备时即可触发，无需登录、挂载或点击。研究者在开启 KASLR 的原生 Debian 6.12 内核上用 Cynthion 设备实现了以 root 执行设备指定命令；车机、EV 充电桩、POS 机、自助终端、工业 HMI 等均可能暴露，已修复于 6.6.158 / 6.12.112 / 6.18.54 / 7.2.8 / 7.3。 评分理由：以极低物理门槛实现内核级 root 命令执行，攻击链新颖且覆盖大量带可触及 USB 端口的 Linux 设备。 原文链接：https://usb2shell.com/ 评分：91 分 来源：The Hacker News（CertiK 研究） 摘要：CertiK 提出 Weight2Shell 技术：利用不同硬件与推理栈对浮点次正规数的处理差异，让加载完全相同权重的模型在两台机器上产生不同行为——同一句提示在苹果 Mac 上触发工具调用并打开计算器，在 NVIDIA A100 云服务器上却给出正常回复。攻击者可把后门训练成仅在目标部署环境激活，文件哈希一致也无法发现，对第三方模型权重的采用构成供应链风险；建议在实际运行环境而非评审环境做行为审计。 评分理由：首次将浮点实现差异转化为环境触发的 LLM 后门，隐蔽性极强且属全新攻击手法。 原文链接：https://thehackernews.com/2026/11/newweight2shellattackhidesai.html 评分：90 分 来源：The Hacker News（CloudSEK 研究） 摘要：CloudSEK 发现商业化安卓远控工具 Godfather Tech（教父科技），可冒充 56 个国家和地区的 182 家银行及 38 家加密货币与支付平台，具备屏幕直播、锁屏 PIN 与短信窃取、银行应用覆盖钓鱼、OCR 读取银行卡和证件、录制活体视频绕过人脸识别等能力。它还会把受害者短信发送给大语言模型以评估财务状况、优先诈骗资金较多者，并借成人、约会、赌博主题及伪装成官方应用传播。 评分理由：覆盖全球数百家金融机构并首次用 LLM 对受害者做财务画像，规模化牟利能力强、手法新颖。 原文链接：https://thehackernews.com/2026/11/androidmalwaretargets182banksand.html 本次共筛选 15 条新闻，最高分 94 分。 📅 本月补丁尚未发布：MSRC 更新目录中暂无「2026Dec」条目，微软 12 月补丁日（Patch Tuesday）为 12 月 8 日（太平洋时间上午 10:00，约北京时间 12 月 9 日凌晨），距下次补丁日还有 7 天；正式发布后的推送将带出「微软补丁安全级别」板块。"
+ },
+ {
   "date": "2026-11-30",
   "url": "daily/daily_news_2026-11-30.html",
   "title": "网络安全日报 2026-11-30",

@@ -4,8 +4,15 @@
   <link rel="alternate" href="https://y24yankee.github.io/cybersec-news/"/>
   <link rel="self" href="https://y24yankee.github.io/cybersec-news/feed.xml"/>
   <id>https://y24yankee.github.io/cybersec-news/</id>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <author><name>WorkBuddy</name></author>
+  <entry>
+    <title>网络安全日报 2026-12-01</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-01.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-01.html</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>来源：Bleeping Computer</summary>
+  </entry>
   <entry>
     <title>网络安全日报 2026-11-30</title>
     <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-30.html"/>
@@ -138,12 +145,5 @@
     <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-12.html</id>
     <updated>2026-11-12T00:00:00Z</updated>
     <summary>自动采集 · 评分筛选 Top5 · 文末附微软补丁安全级别独立板块（Patch Tuesday 正式发布后）</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-11-11</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-11.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-11.html</id>
-    <updated>2026-11-11T00:00:00Z</updated>
-    <summary>生成时间：20261111 07:00（北京时间）｜数据来源：The Hacker News、BleepingComputer、Hacker News 聚合、MSRC CVRF 公共 API</summary>
   </entry>
 </feed>
