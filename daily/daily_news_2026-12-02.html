@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-02 | 网络安全新闻中心</title>
+<meta name="description" content="来源：The Hacker News">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-02">
+<meta property="og:description" content="来源：The Hacker News">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-02.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-02">
+<meta name="twitter:description" content="来源：The Hacker News">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-02</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 新闻</a></li>
+<li><a href="#s7">候选新闻评分一览（15 条，每源最多 5 条）</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">Top 5 新闻</h2>
+<h3 id="s2">1. WhatsApp 紧急要求 iOS 用户升级：恶意网站可在零点击下攻陷旧版 iPhone</h3>
+<ul>
+<li><strong>评分</strong>：94 分</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：WhatsApp 负责人 Kunal Shah 于 12 月 1 日警告，旧版 iOS 存在漏洞，用户仅仅访问恶意网站就可能被植入 malware，无需下载应用或点击任何内容，iPhone 上的全部应用（含 WhatsApp）都会受到威胁。WhatsApp 将对出现入侵迹象的账户强制登出、要求升级 iOS 后才能重新登录，并在未来数周内强制所有使用漏洞版本的用户更新；Telegram 也发出类似警告。报道指出，攻击可能与已泄露的 Coruna、DarkSword iOS 漏洞利用套件有关，相关团伙通过恶意广告、被劫持的第三方脚本（如 Optimizely 事件，波及 Zoom、CNN、BBC 等 178 家组织站点）大规模投放。</li>
+<li><strong>评分理由</strong>：无需交互的浏览即中招、覆盖海量 iOS 用户且已有活跃在野投放链，紧迫性与影响范围均属最高级别。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html</li>
+</ul>
+<h3 id="s3">2. Hugging Face 与 GitHub 被 5,000+ 假游戏作弊仓库淹没，窃取浏览器密码与游戏会话</h3>
+<ul>
+<li><strong>评分</strong>：92 分</li>
+<li><strong>来源</strong>：The Hacker News（JFrog 研究）</li>
+<li><strong>摘要</strong>：JFrog 发现 3,501 个 Hugging Face Spaces 与 1,559 个 GitHub 仓库组成的大规模诱饵网络，以「游戏作弊、机器人工具」为名引流，相关账户间互相刷了约 34 万颗星以伪造可信度。攻击链诱导用户把安装命令粘贴进 Win+R/PowerShell（ClickFix），或用含 PIN 的压缩包运行 Go 编写的安装器，最终执行内存中的信息窃取程序，窃取浏览器密码、Cookie、历史记录、剪贴板、截图以及 Roblox、Steam 会话；其 C2 地址通过以太坊智能合约动态读取（EtherHiding），合约已被修改 14 次以躲避封禁。</li>
+<li><strong>评分理由</strong>：两大开发者平台同时被规模化滥用、结合 ClickFix 与区块链 C2，供应链攻击的广度与隐蔽性都极为突出。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</li>
+</ul>
+<h3 id="s4">3. Google 与 Anthropic 的 AI 独立发现 18 年前 UEFI 漏洞，可绕过 Secure Boot</h3>
+<ul>
+<li><strong>评分</strong>：91 分</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：Google 的 Gemini 驱动审查流水线与 Anthropic 未发布的内部 Claude 模型分别在 5 月和 9 月独立发现 EDK II 网络启动（PXE）驱动中的 CVE-2026-97631（CVSS 9.5），缺陷可追溯至 2008 年 4 月。攻击者无需密码，只要在服务器网络启动的短暂窗口内发送超长错误消息触发固定缓冲区溢出，配合针对特定固件版本的利用代码即可在操作系统加载前执行代码，Google 实验室已实现在 Secure Boot 开启状态下启动未签名系统。修复代码已于 10 月并入 EDK II，但 HPE、Supermicro 等厂商固件仍在分批推送，Anthropic 估计此类关键固件修复通常需要 6–12 个月才能覆盖现网设备。</li>
+<li><strong>评分理由</strong>：CVSS 9.5 的预启动代码执行可击穿 Secure Boot，影响绝大多数服务器固件且补丁到位周期漫长。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html</li>
+</ul>
+<h3 id="s5">4. CISA 将 Rejetto HFS 漏洞列入 KEV：900 余台暴露服务器面临未认证 RCE</h3>
+<ul>
+<li><strong>评分</strong>：90 分</li>
+<li><strong>来源</strong>：Bleeping Computer</li>
+<li><strong>摘要</strong>：CISA 于 12 月 1 日将 Rejetto HTTP File Server 的 CVE-2026-61500（CVSS v4 9.3）列入已知利用漏洞目录，并要求美国联邦机构在 12 月 3 日前完成修补。漏洞源于用非加密的 Math.random() 生成会话 Cookie 签名密钥且登录响应泄露生成器输出，未认证攻击者可伪造管理员 Cookie 并通过 server_code 配置执行任意代码；Shadowserver 追踪到 900 余个互联网暴露实例（中国 205 个、美国 121 个），此前 GT13 组织已利用该漏洞将 HFS 服务器作为跳板攻陷 22 家机构的 Check Point 管理服务器。</li>
+<li><strong>评分理由</strong>：已在野利用、未认证远程代码执行加上数百台暴露资产，属于必须立即处置的紧急漏洞。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/</li>
+<li><strong>备用可访问报道</strong>：https://lazytensor.com/news/cisa-orders-federal-agencies-to-patch-actively-exploited-rejetto-hfs-flaw-cve-2026-61500-by-dec-3-under-bod-26-04</li>
+</ul>
+<h3 id="s6">5. 加拿大军事物资出口许可系统 NEXCOL 遭入侵，政府怀疑攻击者使用 AI 工具</h3>
+<ul>
+<li><strong>评分</strong>：88 分</li>
+<li><strong>来源</strong>：Hacker News（加拿大外交部官方声明）</li>
+<li><strong>摘要</strong>：加拿大外交部长 Anita Anand 于 11 月 30 日证实，Global Affairs Canada 在发现联邦网络内可疑活动后，于 11 月 25 日查出军事物资与战略出口许可系统 NEXCOL 遭入侵，官方判断该活动「似乎由使用 AI 工具的恶意网络威胁行为者实施」。系统被下线实施防护措施，11 月 28 日恢复全部服务，官方已开始联系受影响用户，但尚未确认数据是否被窃取，也未披露攻击者身份；NEXCOL 在 2025 年处理了 5,724 份出口许可申请，属关键任务系统。</li>
+<li><strong>评分理由</strong>：国家级关键政务系统被入侵且疑似 AI 辅助攻击，潜在情报与合规影响重大。</li>
+<li><strong>原文链接</strong>：https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html</li>
+<li><strong>HN 讨论</strong>：https://news.ycombinator.com/item?id=50716312</li>
+</ul>
+<hr />
+<h2 id="s7">候选新闻评分一览（15 条，每源最多 5 条）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>评分</th>
+<th>来源</th>
+<th>标题</th>
+<th>原文链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>94</td>
+<td>The Hacker News</td>
+<td>WhatsApp 要求 iOS 用户强制更新，抵御恶意网站零点击入侵</td>
+<td>https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html</td>
+</tr>
+<tr>
+<td>2</td>
+<td>92</td>
+<td>The Hacker News</td>
+<td>5,000+ 假游戏作弊页面淹没 Hugging Face/GitHub，EtherHiding 窃取凭据</td>
+<td>https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</td>
+</tr>
+<tr>
+<td>3</td>
+<td>91</td>
+<td>The Hacker News</td>
+<td>AI 发现 18 年前 UEFI 漏洞 CVE-2026-97631，可绕过 Secure Boot</td>
+<td>https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html</td>
+</tr>
+<tr>
+<td>4</td>
+<td>90</td>
+<td>Bleeping Computer</td>
+<td>CISA 要求周四前修补在野利用的 Rejetto HFS RCE 漏洞</td>
+<td>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/</td>
+</tr>
+<tr>
+<td>5</td>
+<td>88</td>
+<td>Hacker News</td>
+<td>加拿大 NEXCOL 出口许可系统遭疑似 AI 辅助攻击</td>
+<td>https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html</td>
+</tr>
+<tr>
+<td>6</td>
+<td>87</td>
+<td>The Hacker News</td>
+<td>Docker Sandboxes CVE-2026-136998：恶意 kit 更新可窃取开发者 API 密钥</td>
+<td>https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html</td>
+</tr>
+<tr>
+<td>7</td>
+<td>85</td>
+<td>Hacker News</td>
+<td>政府间谍软件 UltraMob 在 Apple App Store 潜伏六个月</td>
+<td>https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/</td>
+</tr>
+<tr>
+<td>8</td>
+<td>84</td>
+<td>Bleeping Computer</td>
+<td>easyDNS 数据泄露，客户 AWS 密钥与个人信息外泄</td>
+<td>https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/</td>
+</tr>
+<tr>
+<td>9</td>
+<td>83</td>
+<td>Bleeping Computer</td>
+<td>Remus 恶意软件借假冒 Google Sheets 扩展窃取 Gmail 邮件</td>
+<td>https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/</td>
+</tr>
+<tr>
+<td>10</td>
+<td>78</td>
+<td>Bleeping Computer</td>
+<td>Google Authenticator 更新导致 iOS 27 用户无法获取 2FA 验证码</td>
+<td>https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/</td>
+</tr>
+<tr>
+<td>11</td>
+<td>76</td>
+<td>Bleeping Computer</td>
+<td>Jagex 确认遭入侵，RuneScape 玩家密码哈希与认证令牌或泄露</td>
+<td>https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/</td>
+</tr>
+<tr>
+<td>12</td>
+<td>74</td>
+<td>Hacker News</td>
+<td>Backblaze 再次将 B2 存储文件名发送给广告追踪器</td>
+<td>https://news.ycombinator.com/item?id=50717723</td>
+</tr>
+<tr>
+<td>13</td>
+<td>72</td>
+<td>The Hacker News</td>
+<td>新型 Protopterus 间谍软件瞄准阿塞拜疆政治犯家属</td>
+<td>https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html</td>
+</tr>
+<tr>
+<td>14</td>
+<td>70</td>
+<td>Hacker News</td>
+<td>IBM：Anthropic 后量子研究对 ML-KEM/ML-DSA 安全的实际意义</td>
+<td>https://research.ibm.com/blog/anthropic-pqc-security</td>
+</tr>
+<tr>
+<td>15</td>
+<td>66</td>
+<td>Hacker News</td>
+<td>Cryptopocalypse：后量子密码迁移与新量子算法的风险评估</td>
+<td>https://news.ycombinator.com/item?id=50716305</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p>本次共筛选 15 条新闻，最高分 94 分。</p>
+<p>📅 本月补丁尚未发布：MSRC 更新目录中暂无「2026-Dec」条目，微软 12 月补丁日（Patch Tuesday）为 12 月 8 日（太平洋时间上午 10:00，约北京时间 12 月 9 日凌晨），距下次补丁日还有 6 天；正式发布后的推送将带出「微软补丁安全级别」板块。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-01.html">← 前一天 2026-12-01</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
