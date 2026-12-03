@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-03 | 网络安全新闻中心</title>
+<meta name="description" content="检索窗口：过去 24 小时（截至 20261203 07:00 北京时间）。候选来源：Hacker News、The Hacker News、BleepingComputer。共 15 条候选（HN 6 条 / THN 6 条 / BC 3 条）。BleepingComputer 对自动化请求返回 Cloudflare">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-03">
+<meta property="og:description" content="检索窗口：过去 24 小时（截至 20261203 07:00 北京时间）。候选来源：Hacker News、The Hacker News、BleepingComputer。共 15 条候选（HN 6 条 / THN 6 条 / BC 3 条）。BleepingComputer 对自动化请求返回 Cloudflare">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-03.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-03">
+<meta name="twitter:description" content="检索窗口：过去 24 小时（截至 20261203 07:00 北京时间）。候选来源：Hacker News、The Hacker News、BleepingComputer。共 15 条候选（HN 6 条 / THN 6 条 / BC 3 条）。BleepingComputer 对自动化请求返回 Cloudflare">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-03</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<blockquote>
+<p>检索窗口：过去 24 小时（截至 2026-12-03 07:00 北京时间）。候选来源：Hacker News、The Hacker News、BleepingComputer。共 15 条候选（HN 6 条 / THN 6 条 / BC 3 条）。BleepingComputer 对自动化请求返回 Cloudflare 质询，其 3 条候选经 Hacker News 索引交叉核验，均给出原文直链。</p>
+</blockquote>
+<h2 id="s1">Top 5 新闻</h2>
+<h3 id="s2">1. NSA 紧急要求立即迁移后量子密码：256 位椭圆曲线疑被 AI 进展削弱</h3>
+<ul>
+<li><strong>评分</strong>：96</li>
+<li><strong>来源</strong>：Hacker News（NSA 官方公告 + 社区深度解读）</li>
+<li><strong>摘要</strong>：美国国家安全局 12 月 2 日发布公告，要求国家安全系统所有者与厂商立即加速迁移至后量子密码（ML-KEM / ML-DSA），称前沿 AI 公司向美国政府负责任披露的新发现已对部分在用密码系统构成"重大威胁"。密码学专家 Filippo Valsorda 解读认为，公告实质是"立即撤离 256 位椭圆曲线"——P-256、X25519/Ed25519 可能已被显著削弱，RSA 与 P-384 只能作为过渡方案；该话题在 Hacker News 获 1462 分、819 条评论。</li>
+<li><strong>评分理由</strong>：若判断成立将波及全球 TLS/SSH 加密通信，且首次由国家级机构确认 AI 驱动的经典密码突破，新颖性与影响范围均为顶级。</li>
+<li><strong>原文链接</strong>：https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</li>
+<li><strong>可访问解读</strong>：https://words.filippo.io/nsa-advisory/</li>
+</ul>
+<h3 id="s3">2. HPE Networking Central 两个 CVSS 10.0 硬编码凭证漏洞，可完整接管设备</h3>
+<ul>
+<li><strong>评分</strong>：93</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：HPE 为 Networking Central On-Premises 发布安全更新，修复两个满分漏洞：CVE-2026-137285 允许未认证的网络攻击者通过 SSH 以硬编码凭证登录并获取设备完整管理员权限；CVE-2026-137286 允许未认证远程攻击者读取或修改敏感信息。两漏洞均无需用户交互，直接影响企业网络管理平面的完整性与机密性。</li>
+<li><strong>评分理由</strong>：满分 CVSS、未认证远程利用且可完全接管网络管理设备，严重性与影响范围极高。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html</li>
+</ul>
+<h3 id="s4">3. Django4Shell：CVE-2026-124827 可通过 GeoDjango 表单校验触发远程代码执行</h3>
+<ul>
+<li><strong>评分</strong>：91</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：Django 维护者发布 6.1.4、6.0.11、5.2.20 版本，修复七个安全漏洞，其中 CVE-2026-124827（CVSS 9.0）被命名为 Django4Shell。该漏洞是 CVE-2026-87890 的不完全修复，而后者又是 2026 年 8 月修复的 CVE-2026-15307 的不完全补丁；问题位于 GeoDjango（<code>django.contrib.gis</code>）空间查询栅格解析，可造成服务端文件写入并可能升级为 RCE。</li>
+<li><strong>评分理由</strong>："三次修补仍未根治"的公开 Web 框架 RCE 链，对大量 Django 站点具有现实可利用性。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html</li>
+</ul>
+<h3 id="s5">4. 微软披露 AI 原生攻击平台 13 分钟攻陷 ISP 三台对等服务器</h3>
+<ul>
+<li><strong>评分</strong>：90</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：微软威胁情报团队披露一起针对某互联网服务提供商的"快速自适应入侵"事件，攻击者使用 AI 原生安全测试平台 CyberStrikeAI，针对 Linux 服务器上的定制 PHP 应用，在 13 分钟内于三台对等服务器植入 PHP WebShell。攻击在失败后会反复调整凭据、工具与路由，并在出站连接受阻时数分钟内搭建内部中继，体现出自动化、自主化的攻击适应能力。</li>
+<li><strong>评分理由</strong>：AI 驱动的自适应攻击已在真实 ISP 环境达成分钟级横向推进，代表攻击手法的显著代际变化。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html</li>
+</ul>
+<h3 id="s6">5. Android 17 QPR2 修复三项无需用户交互即可 RCE 的漏洞</h3>
+<ul>
+<li><strong>评分</strong>：89</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：谷歌在 Android 17 QPR2 的 12 月安全公告中披露 85 个漏洞，其中三个可被攻击者无需用户任何操作即执行代码；两个可远程利用，分别位于 MPEG-2 视频解码组件（CVE-2026-59024，逻辑错误导致越界写）与运营商用于语音服务的 IMS 组件，第三个需攻击者位于附近。设备升级至 2026-12-01 或更高补丁级别即可修复，谷歌称暂无活跃利用报告。</li>
+<li><strong>评分理由</strong>：零交互远程代码执行叠加移动设备海量装机量，潜在影响面大，虽暂无在野利用仍属高危。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html</li>
+</ul>
+<h2 id="s7">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>新闻</th>
+<th>来源</th>
+<th>评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>NSA 要求立即迁移后量子密码，256 位椭圆曲线疑被削弱</td>
+<td>HN</td>
+<td>96</td>
+</tr>
+<tr>
+<td>2</td>
+<td>HPE Networking Central 两个 CVSS 10.0 硬编码凭证漏洞</td>
+<td>THN</td>
+<td>93</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Django4Shell CVE-2026-124827 未认证 RCE</td>
+<td>THN</td>
+<td>91</td>
+</tr>
+<tr>
+<td>4</td>
+<td>CyberStrikeAI 13 分钟攻陷 ISP 三台服务器</td>
+<td>THN</td>
+<td>90</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Android 17 QPR2 三项零交互 RCE</td>
+<td>THN</td>
+<td>89</td>
+</tr>
+<tr>
+<td>6</td>
+<td>WireGuard 项目回应 AI 密码学进展，规划后量子与 v2</td>
+<td>HN</td>
+<td>88</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Chrome 修复 21 个严重漏洞，Claude 发现其中 10 个</td>
+<td>HN</td>
+<td>86</td>
+</tr>
+<tr>
+<td>8</td>
+<td>WhatsApp 因恶意网站攻击迫使旧版 iOS 用户升级</td>
+<td>BC</td>
+<td>84（昨日 Top5，未重复入选）</td>
+</tr>
+<tr>
+<td>9</td>
+<td>OpenSSH 默认启用后量子密钥交换并警告弱算法</td>
+<td>HN</td>
+<td>82</td>
+</tr>
+<tr>
+<td>10</td>
+<td>新型 TZRat Android 木马可远程直播受害者屏幕</td>
+<td>THN</td>
+<td>80</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Filippo 解读 NSA 后量子公告：撤离 256 位 ECC</td>
+<td>HN</td>
+<td>78</td>
+</tr>
+<tr>
+<td>12</td>
+<td>NCSC 敦促紧急迁移后量子密码</td>
+<td>HN</td>
+<td>74</td>
+</tr>
+<tr>
+<td>13</td>
+<td>微软为 Entra ID 上线 MFA 反机器人校验</td>
+<td>BC</td>
+<td>72</td>
+</tr>
+<tr>
+<td>14</td>
+<td>现代汽车网络安全风险（BBC 报道）</td>
+<td>HN</td>
+<td>68</td>
+</tr>
+<tr>
+<td>15</td>
+<td>面向企业管理者的 AI 安全提问指南</td>
+<td>THN</td>
+<td>45</td>
+</tr>
+</tbody>
+</table>
+<p>本次共筛选 15 条新闻，最高分 96 分。</p>
+<p>📅 微软 MSRC 当前无 <code>2026-Dec</code> 条目，距本月补丁日（Patch Tuesday）还有 5 天（12 月 8 日太平洋时间上午 10:00 / 北京时间 12 月 9 日凌晨），届时的推送将带出正式「微软补丁安全级别」板块；本期未使用任何预发布或上月补丁数据。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-02.html">← 前一天 2026-12-02</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <a class="dn-next" href="daily_news_2026-12-04.html">后一天 2026-12-04 →</a>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>

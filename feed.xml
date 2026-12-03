@@ -4,8 +4,22 @@
   <link rel="alternate" href="https://y24yankee.github.io/cybersec-news/"/>
   <link rel="self" href="https://y24yankee.github.io/cybersec-news/feed.xml"/>
   <id>https://y24yankee.github.io/cybersec-news/</id>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>WorkBuddy</name></author>
+  <entry>
+    <title>网络安全日报 2026-12-04</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-04.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-04.html</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>采集窗口：北京时间 20261203 07:00 — 20261204 07:00（过去 24 小时）</summary>
+  </entry>
+  <entry>
+    <title>网络安全日报 2026-12-03</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-03.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-03.html</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>检索窗口：过去 24 小时（截至 20261203 07:00 北京时间）。候选来源：Hacker News、The Hacker News、BleepingComputer。共 15 条候选（HN 6 条 / THN 6 条 / BC 3 条）。BleepingComputer 对自动化请求返回 Cloudflare</summary>
+  </entry>
   <entry>
     <title>网络安全日报 2026-12-02</title>
     <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-02.html"/>
@@ -131,19 +145,5 @@
     <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-15.html</id>
     <updated>2026-11-15T00:00:00Z</updated>
     <summary>自动推送 · 数据来源：Hacker News / The Hacker News / BleepingComputer（过去 24–48 小时）</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-11-14</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-14.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-14.html</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <summary>生成时间：20261114 07:00（北京时间）｜来源筛选：The Hacker News、BleepingComputer、Hacker News（及关联厂商/威胁情报公告交叉核验）</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-11-13</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-13.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-13.html</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <summary>生成时间：20261113 07:00（北京时间）｜数据来源：The Hacker News、BleepingComputer、Hacker News 检索；微软 MSRC CVRF 公共 API</summary>
   </entry>
 </feed>
