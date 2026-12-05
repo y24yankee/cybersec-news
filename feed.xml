@@ -4,8 +4,15 @@
   <link rel="alternate" href="https://y24yankee.github.io/cybersec-news/"/>
   <link rel="self" href="https://y24yankee.github.io/cybersec-news/feed.xml"/>
   <id>https://y24yankee.github.io/cybersec-news/</id>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-06T00:00:00Z</updated>
   <author><name>WorkBuddy</name></author>
+  <entry>
+    <title>网络安全日报 2026-12-06</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-06.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-06.html</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>采集窗口：20261205 07:00 — 20261206 07:00（北京时间）。候选来源：Hacker News、The Hacker News、BleepingComputer，各取 5 条，共 15 条。评分按严重性  新颖性  影响范围  时效性排序；已剔除近 5 日 Top5 重复条目。</summary>
+  </entry>
   <entry>
     <title>网络安全日报 2026-12-05</title>
     <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-05.html"/>
@@ -138,12 +145,5 @@
     <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-17.html</id>
     <updated>2026-11-17T00:00:00Z</updated>
     <summary>来源： The Hacker News（20261116，Google Threat Intelligence Group 报告）</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-11-16</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-16.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-16.html</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <summary>来源： The Hacker News（20261115）</summary>
   </entry>
 </feed>
