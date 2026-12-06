@@ -4,8 +4,15 @@
   <link rel="alternate" href="https://y24yankee.github.io/cybersec-news/"/>
   <link rel="self" href="https://y24yankee.github.io/cybersec-news/feed.xml"/>
   <id>https://y24yankee.github.io/cybersec-news/</id>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>WorkBuddy</name></author>
+  <entry>
+    <title>网络安全日报 2026-12-07</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-07.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-07.html</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>采集窗口：过去 24 小时（截至 20261207 07:00 北京时间）｜来源：Hacker News、The Hacker News、BleepingComputer</summary>
+  </entry>
   <entry>
     <title>网络安全日报 2026-12-06</title>
     <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-06.html"/>
@@ -138,12 +145,5 @@
     <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-18.html</id>
     <updated>2026-11-18T00:00:00Z</updated>
     <summary>来源： The Hacker News（20261117，Report URI / Scott Helme 发现）</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-11-17</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-17.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-11-17.html</id>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <summary>来源： The Hacker News（20261116，Google Threat Intelligence Group 报告）</summary>
   </entry>
 </feed>
