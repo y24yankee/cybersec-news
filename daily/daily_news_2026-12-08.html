@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-08 | 网络安全新闻中心</title>
+<meta name="description" content="采集窗口：过去 24 小时（截至 20261208 07:00 北京时间）｜来源：Hacker News、The Hacker News、BleepingComputer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-08">
+<meta property="og:description" content="采集窗口：过去 24 小时（截至 20261208 07:00 北京时间）｜来源：Hacker News、The Hacker News、BleepingComputer">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-08.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-08">
+<meta name="twitter:description" content="采集窗口：过去 24 小时（截至 20261208 07:00 北京时间）｜来源：Hacker News、The Hacker News、BleepingComputer">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-08</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">1. 微软 Exchange OWA 零日 CVE-2026-145693 已在野利用，补丁尚未发布</a></li>
+<li><a href="#s2">2. DoorDash 泄露数据规模曝光：HIBP 核验约 2.739 亿个邮箱地址</a></li>
+<li><a href="#s3">3. HashiCorp 遭 GitHub CI 入侵，软件发布签名密钥疑似泄露</a></li>
+<li><a href="#s4">4. LLM 辅助攻击连破三家企业 Apereo CAS，窃取约 9,000 个 MFA 种子</a></li>
+<li><a href="#s5">5. TeamViewer 修复 CVSS 10.0 漏洞链，可未认证远程执行代码</a></li>
+<li><a href="#s6">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<blockquote>
+<p>采集窗口：过去 24 小时（截至 2026-12-08 07:00 北京时间）｜来源：Hacker News、The Hacker News、BleepingComputer
+评分口径：严重性 &gt; 新颖性 &gt; 影响范围 &gt; 时效性；微软补丁数据单独成板块，不参与新闻评分与排序。</p>
+</blockquote>
+<hr />
+<h2 id="s1">1. 微软 Exchange OWA 零日 CVE-2026-145693 已在野利用，补丁尚未发布</h2>
+<ul>
+<li><strong>评分：96 分</strong></li>
+<li><strong>来源：</strong> BleepingComputer / The Hacker News（2026-12-07）｜<a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">THN 原文</a>｜<a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/">BC 原文</a>｜<a href="https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588">微软公告</a></li>
+<li><strong>摘要：</strong> 微软 12 月 6 日（周日）披露，本地部署 Exchange Server 的 Outlook Web Access（OWA）存在此前未知的跨站脚本零日 CVE-2026-145693（CVSS 9.3），攻击者无需账号，只需发送特制邮件，受害者用 OWA 打开并满足特定交互条件后，恶意脚本即在其已认证邮件会话中执行，可读取或代发邮件。影响 Exchange Server Subscription Edition 全部更新级别，Exchange Online 不受影响；Exchange 2016/2019 虽同样易受攻击但已停止支持，微软明确表示不会提供修复、应视为"永久易受攻击"。目前无正式补丁，微软重新启用 5 月针对 CVE-2026-42897 的紧急缓解措施；由于 7 月更新曾要求管理员移除并阻止该缓解重新应用，管理员须用 <code>Get-ExchangeServer | Format-List Name,MitigationsApplied,MitigationsBlocked</code> 核查状态。Proofpoint 的 Gregory Lesnewich 报告了该漏洞，微软对攻击活动的全部说明仅为"已检测到利用"。</li>
+<li><strong>评分理由：</strong> 已确认在野利用、无补丁、无需认证、全球大量本地 Exchange 暴露，且旧版永久无解，属最高优先级事件。</li>
+</ul>
+<h2 id="s2">2. DoorDash 泄露数据规模曝光：HIBP 核验约 2.739 亿个邮箱地址</h2>
+<ul>
+<li><strong>评分：94 分</strong></li>
+<li><strong>来源：</strong> BleepingComputer / Hacker News（2026-12-07）｜<a href="https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/">BC 原文</a>｜<a href="https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/">TechCrunch 报道</a>｜<a href="https://news.ycombinator.com/item?id=50798640">HN 讨论</a></li>
+<li><strong>摘要：</strong> Have I Been Pwned（HIBP）获取并核验了据称来自 DoorDash 11 月入侵事件的数据，其中包含约 2.739 亿个唯一邮箱地址，56% 已存在于历史库、约 1.205 亿为首次暴露。DoorDash 12 月 3 日披露攻击者"使用 AI 工具"利用未指定漏洞窃取姓名、邮箱、电话、配送与放下地址，密码、支付卡与完整银行账户信息未涉及；新生勒索组织 The Cabal 于 12 月 4 日宣称负责并公布约 690 万行样本，声称持有逾 3 亿条消费者记录。DoorDash 未确认受影响人数，也未回应是否认可 HIBP 数字。</li>
+<li><strong>评分理由：</strong> 涉及数亿级用户联系信息与真实住址，AI 辅助攻击叠加勒索组织兜售，规模与后续诈骗风险极高。</li>
+</ul>
+<h2 id="s3">3. HashiCorp 遭 GitHub CI 入侵，软件发布签名密钥疑似泄露</h2>
+<ul>
+<li><strong>评分：93 分</strong></li>
+<li><strong>来源：</strong> BleepingComputer / Hacker News（2026-12-07）｜<a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/">BC 原文</a>｜<a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844">HashiCorp 官方公告</a>｜<a href="https://news.ycombinator.com/item?id=50800918">HN 讨论</a></li>
+<li><strong>摘要：</strong> HashiCorp 于 12 月 7 日发布 HCSEC-2026-64 公告，确认 12 月 5 日发现持续集成（CI）系统存在可疑活动，正在评估构建、签名与分发所用凭据是否被未授权访问，并滚动轮换受影响凭据、暂停新软件发布。Aikido Security 研究发现，攻击者利用两个 HashiCorp 机器人账号在约 12 个仓库（含 Vault、Packer、Consul、开发者门户及 AWS/Azure/Google Terraform Provider）推送伪装成文档检查的 GitHub Actions 工作流，将 CI/CD 密钥（含生产发布密钥、Signore 签名服务凭据、Artifact 与 Terraform Registry 发布令牌、Vercel API Token）编码后写入公开任务日志外传。官方称迄今未发现已发布版本被篡改，建议客户锁定 Terraform 依赖版本、仅用官方渠道，并暂缓自动升级。</li>
+<li><strong>评分理由：</strong> 供应链签名与发布凭据泄露直接威胁 Terraform/Vault 全生态完整性，潜在影响远超单一企业。</li>
+</ul>
+<h2 id="s4">4. LLM 辅助攻击连破三家企业 Apereo CAS，窃取约 9,000 个 MFA 种子</h2>
+<ul>
+<li><strong>评分：92 分</strong></li>
+<li><strong>来源：</strong> The Hacker News（2026-12-07）｜<a href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html">原文</a>｜<a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/">CrowdStrike 报告</a></li>
+<li><strong>摘要：</strong> CrowdStrike 披露，10 月 4 日至 9 日一名攻击者以"人工引导的智能体攻击"连续入侵美国物流公司、跨国保险公司与美国保险公司，目标均为开源单点登录系统 Apereo CAS；入口疑为 2026 年 9 月已修复但无 CVE 编号的 SpEL 注入漏洞，可通过构造主题头在未认证情况下实现 RCE。攻击者在第三次入侵中仅用主机现有工具、不到六分钟逆向 proprietary 加密类，并从 Oracle MFA 数据库外传约 9,000 个 TOTP 种子、Kerberos keytab、SAML 签名密钥与 OAuth/JWT 签名材料，植入名为 <code>root@blackfyre</code> 的 SSH 密钥，尝试内核提权、容器逃逸、LDAP/AD 侦察与 vCenter 登录。各次攻击间隔 8–21 分钟的停顿显示人工在关键阶段介入，手法一次比一次精细。</li>
+<li><strong>评分理由：</strong> AI 智能体把入侵速度提升至机器级并窃取 MFA 与签名密钥，手法新颖且对 SSO 基础设施威胁直接。</li>
+</ul>
+<h2 id="s5">5. TeamViewer 修复 CVSS 10.0 漏洞链，可未认证远程执行代码</h2>
+<ul>
+<li><strong>评分：91 分</strong></li>
+<li><strong>来源：</strong> The Hacker News / BleepingComputer（2026-12-07）｜<a href="https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html">THN 原文</a>｜<a href="https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/">BC 原文</a>｜<a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">官方公告</a></li>
+<li><strong>摘要：</strong> TeamViewer 12 月 7 日发布全平台安全更新，修复漏洞链 CVE-2026-125690（CVSS 3.1 满分 10.0，向量 AV:N/AC:L/PR:N/UI:N/S:C），未认证攻击者可通过网络、低复杂度且无需用户交互在受影响设备上执行代码。影响 TeamViewer Remote、Tensor 与 ONE，DEX、Frontline、Engage 不受影响；漏洞由独立研究员 12 月 4 日通过漏洞赏金计划报告，厂商暂缓披露技术细节，并称无在野利用或公开 PoC 迹象。作为过渡，服务端已限制受影响版本仅接受曾成功连接过的伙伴发起的新连接；桌面客户端修复版本为 15.84.7，移动端为 15.84.325/15.84.419 等，无法立即更新者应停止 TeamViewer 服务。</li>
+<li><strong>评分理由：</strong> 满分 CVSS、免认证低复杂度 RCE，且远程访问工具普遍部署于企业内网、历史常被勒索团伙滥用。</li>
+</ul>
+<hr />
+<h2 id="s6">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>新闻</th>
+<th>来源</th>
+<th>评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Exchange OWA 零日 CVE-2026-145693 在野利用、无补丁</td>
+<td>BleepingComputer / The Hacker News</td>
+<td>96</td>
+</tr>
+<tr>
+<td>2</td>
+<td>DoorDash 泄露 2.739 亿个邮箱地址获 HIBP 核验</td>
+<td>BleepingComputer / Hacker News</td>
+<td>94</td>
+</tr>
+<tr>
+<td>3</td>
+<td>HashiCorp GitHub CI 被入侵、发布签名密钥泄露</td>
+<td>BleepingComputer / Hacker News</td>
+<td>93</td>
+</tr>
+<tr>
+<td>4</td>
+<td>LLM 辅助攻击攻陷 Apereo CAS，窃约 9,000 个 MFA 种子</td>
+<td>The Hacker News</td>
+<td>92</td>
+</tr>
+<tr>
+<td>5</td>
+<td>TeamViewer CVE-2026-125690 CVSS 10.0 未认证 RCE 链</td>
+<td>The Hacker News / BleepingComputer</td>
+<td>91</td>
+</tr>
+<tr>
+<td>6</td>
+<td>约 200 万条 AI 提示词 canary 令牌实验暴露供应商泄露与提示词窃取</td>
+<td>Hacker News（Schneier / Dragos）</td>
+<td>88</td>
+</tr>
+<tr>
+<td>7</td>
+<td>NVIDIA GPU 驱动漏洞被利用入侵韩国 NHN Cloud 光州 AI 数据中心</td>
+<td>Hacker News</td>
+<td>87</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Apache Submarine CVE-2026-129817 CVSS 9.8 全版本受影响且无补丁计划</td>
+<td>The Hacker News</td>
+<td>86</td>
+</tr>
+<tr>
+<td>9</td>
+<td>美国国务院支付工具 SHIFTS 遭入侵下线</td>
+<td>Hacker News（NBC / Reuters）</td>
+<td>85</td>
+</tr>
+<tr>
+<td>10</td>
+<td>波兰总理称 NSO 对 Pegasus 收集的数据拥有完整访问权限</td>
+<td>The Hacker News</td>
+<td>84</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Patchwork 组织攻击 123 家机构，投放 BADNEWS 后门</td>
+<td>The Hacker News</td>
+<td>83</td>
+</tr>
+<tr>
+<td>12</td>
+<td>NSA 考虑限制 AI 驱动的密码学研究，Google/OpenAI/Anthropic 已暂停</td>
+<td>Hacker News（CNBC / Reuters）</td>
+<td>82</td>
+</tr>
+<tr>
+<td>13</td>
+<td>CISA 令联邦机构修复在野利用的 Azure APIM CVE-2026-139934</td>
+<td>BleepingComputer</td>
+<td>81</td>
+</tr>
+<tr>
+<td>14</td>
+<td>hex.pm 复盘 11 月入侵：研究员 AI 智能体误将 PoC 打向生产站</td>
+<td>Hacker News</td>
+<td>80</td>
+</tr>
+<tr>
+<td>15</td>
+<td>The Cabal 宣称对 DoorDash 负责并公布 690 万行样本</td>
+<td>BleepingComputer</td>
+<td>78</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>说明：BleepingComputer 自动化请求持续遭遇 Cloudflare 质询，其条目已通过 Digg、ThreatIntel、AEGLIX 等交叉报道核验精确直链，并以官方公告/可访问原文佐证；Hacker News 通过 Algolia API 采集 12-07 全天条目。The Hacker News 赞助内容（"The Detection Gap"）不构成独立新闻，未纳入候选。近 5 日 Top5 已报道项（BN254、二手路由器后门、Woolworths、ArtexPot、Liberty Mutual、CISA KEV 首次披露、OpenAI/Anthropic 密码学、G.SKILL、Veeam、Zimbra、Acronis 等）已主动去重。微软补丁数据未进入 Top5。</p>
+</blockquote>
+<hr />
+<p>本次共筛选 15 条新闻，最高分 96 分。</p>
+<p>📅 微软 12 月补丁日（Patch Tuesday）为太平洋时间 12 月 8 日上午 10:00（北京时间 12 月 9 日凌晨），正式补丁预计明晨发布；MSRC <code>updates</code> 目前<strong>无 <code>2026-Dec</code> 正式安全更新条目</strong>，本期不生成「微软补丁安全级别」板块，明日推送将带出正式板块。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-07.html">← 前一天 2026-12-07</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
