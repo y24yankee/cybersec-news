@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-10 | 网络安全新闻中心</title>
+<meta name="description" content="采集范围：Hacker News、The Hacker News、Bleeping Computer 过去 24 小时（1209）安全资讯；按严重性  新颖性  影响范围  时效性评分。微软补丁数据单列于文末独立板块，不参与新闻评分与 Top5 排序。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-10">
+<meta property="og:description" content="采集范围：Hacker News、The Hacker News、Bleeping Computer 过去 24 小时（1209）安全资讯；按严重性  新颖性  影响范围  时效性评分。微软补丁数据单列于文末独立板块，不参与新闻评分与 Top5 排序。">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-10.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-10">
+<meta name="twitter:description" content="采集范围：Hacker News、The Hacker News、Bleeping Computer 过去 24 小时（1209）安全资讯；按严重性  新颖性  影响范围  时效性评分。微软补丁数据单列于文末独立板块，不参与新闻评分与 Top5 排序。">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-10</h1>
+<blockquote>
+<p>采集范围：Hacker News、The Hacker News、Bleeping Computer 过去 24 小时（12-09）安全资讯；按严重性 &gt; 新颖性 &gt; 影响范围 &gt; 时效性评分。微软补丁数据单列于文末独立板块，不参与新闻评分与 Top5 排序。</p>
+</blockquote>
+<hr />
+<h2 id="s1">Top 5 新闻</h2>
+<h3 id="s2">1. 四个 gVisor 漏洞串联可实现容器沙箱逃逸并获取宿主机 root</h3>
+<ul>
+<li><strong>评分：92</strong> ｜ <strong>来源：</strong> The Hacker News（2026-12-09）</li>
+<li><strong>评分理由：</strong> 默认配置下即可完成沙箱逃逸直达宿主 root，且波及 Google GKE Sandbox、Cloud Run 等云隔离场景，严重性与影响范围兼备。</li>
+<li><strong>摘要：</strong> 漏洞发现平台 Xint 的研究人员披露，Google 开源沙箱 gVisor 的四个漏洞（三个位于默认系统调用拦截组件 systrap，一个位于 DirectFS）可串联利用，让恶意容器镜像突破隔离并以 root 权限在宿主机执行代码，测试中甚至拿到宿主根磁盘的读写权限，全程"无需特殊标志或额外配置"。影响版本为 release-20261019.0 至 release-20261109.0，建议升级至 release-20261130.0 或更高；由于 GKE Sandbox 与第一代 Cloud Run 执行环境同样基于 gVisor，风险外溢至托管云服务。四漏洞由 AI 驱动平台协助发现，目前尚无 CVE 编号与在野攻击报告，但研究人员称首个 DirectFS 补丁可被绕过、二次报告仍在审核。</li>
+<li><strong>原文链接：</strong> https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</li>
+</ul>
+<h3 id="s3">2. Emperador 勒索软件用微软签名驱动打造 SystemKiller 一夜清除 30 家安全厂商产品</h3>
+<ul>
+<li><strong>评分：91</strong> ｜ <strong>来源：</strong> Bleeping Computer（2026-12-09）</li>
+<li><strong>评分理由：</strong> 借合法微软签名驱动进入内核态、每 5 秒反复查杀安全进程，手法新颖且已在野攻击 63 名受害者，防护绕过能力突出。</li>
+<li><strong>摘要：</strong> Symantec 威胁猎手团队披露，RaaS 组织 Emperador（追踪编号 Imperialis）在至少三次攻击中使用此前从未公开的新工具 SystemKiller：它加载带有微软签名的合法内核驱动 KSLDriver.sys（BYOVD）获得内核权限，对照 1,210 个哈希进程名每 5 秒查杀一次并阻止重启，已识别出覆盖微软 Defender、CrowdStrike、SentinelOne、Sophos、ESET、卡巴斯基等至少 30 家厂商的 138 个目标。该团伙先攻破一家金融服务公司，再用窃得凭证横向进入同一集团的高科技企业，两处同时投放 Rust 编写的 ChaCha20 加密器（含 Windows/Linux 双版本），删除卷影副本与备份、关闭安全模式与任务管理器。泄漏站点已列出 63 名受害者，部分脚本疑似 AI 辅助生成但无确证。</li>
+<li><strong>原文链接：</strong> https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</li>
+</ul>
+<h3 id="s4">3. 新型 ICS 恶意软件 TURNTAG 篡改联网 PLC 的报警与安全设置，或致物理危害</h3>
+<ul>
+<li><strong>评分：90</strong> ｜ <strong>来源：</strong> The Hacker News（2026-12-09）</li>
+<li><strong>评分理由：</strong> 无需漏洞、无需凭证即可改写 300 多台 PLC 的安全阈值并制造物理风险，是第十个在野 ICS 恶意软件家族，危害与新颖性均属顶级。</li>
+<li><strong>摘要：</strong> Dragos 披露并命名了第十个在野 ICS 恶意软件 TURNTAG，归属于自 2026 年 3 月起针对暴露 OT/ICS 设备的 Struvite 组织（与亲伊朗 Cyber Aveng3rs 有重叠）。该工具用工业协议原生功能直接与 Rockwell CompactLogix PLC 交互，通过改写 PLC 标签"静音报警、把设备推向运行极限"——延长报警与故障定时器、强制旁路/停机位、把限值移出区间、关闭或重定向报警通知；在 7 月底约 300 台 PLC 上执行至少 21 次写操作，97% 目标至少一处值被改。控制器被改写后表面仍似正常运行，直到出现物理变化才被发现，对供水、污水、油气和制造场景构成健康与环境风险；启用 CIP Security 的控制器可阻挡该工具。</li>
+<li><strong>原文链接：</strong> https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html</li>
+</ul>
+<h3 id="s5">4. 攻击者投毒 WordPress 插件通知源，悄悄植入隐藏管理员账号</h3>
+<ul>
+<li><strong>评分：89</strong> ｜ <strong>来源：</strong> The Hacker News（2026-12-09）</li>
+<li><strong>评分理由：</strong> 不改一行插件源码、仅投毒厂商远程通知源即可在 wp-admin 建隐藏管理员，绕过文件完整性监控，供应链手法新颖且隐蔽性极强。</li>
+<li><strong>摘要：</strong> Wordfence 披露一起针对 ExtendThemes 生态的供应链攻击：攻击者未修改 WordPress.org 上的插件源码，而是污染了 8 款插件用于在后台展示推广通知的远程通知源，向其中注入恶意 JavaScript。当管理员打开 wp-admin 时，脚本并行执行两条攻击链——创建带 16 位密码的可见管理员账号，以及安装假插件"WP Object Cache Extension"、创建伪装成 support/backup 的第二个隐藏管理员，并写入 mu-plugins 目录的隐蔽后门以从用户查询和 Wordfence 管理员列表中隐藏该账号，凭据均回传 C2。首例确认妥协可追溯至 12 月 6 日，WordPress 官方已临时关闭其中 6 款插件的下载，Kubio 2.9.5.1 已修复远程通知消息。</li>
+<li><strong>原文链接：</strong> https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html</li>
+</ul>
+<h3 id="s6">5. 俄罗斯关联组织 Caspian Raven 对 36 家能源、国防与政府实体展开间谍活动</h3>
+<ul>
+<li><strong>评分：88</strong> ｜ <strong>来源：</strong> The Hacker News（2026-12-09）</li>
+<li><strong>评分理由：</strong> 国家级背景、36 个高价值实体已确认数据外泄，借助合法隧道工具长期潜伏，威胁等级与影响范围突出。</li>
+<li><strong>摘要：</strong> Check Point 披露由俄罗斯国家支持的间谍组织 Caspian Raven，自 4 月至 11 月初针对哈萨克斯坦、乌兹别克斯坦、亚美尼亚、阿塞拜疆、格鲁吉亚和土耳其的能源、国防、政府与航空领域共 36 个实体展开攻击。其手法结合密码喷洒、鱼叉钓鱼与合法隧道工具（反向 SSH、Plink、Cloudflare Tunnel）维持访问，用带 VBA 宏的 Word 模板向 96 个域名回传系统元数据并等待 C2 下发下一阶段，借助 EWS 邮箱下载器批量窃取 Exchange 邮箱邮件，再冒用失陷邮箱投递带毒文档。已在哈萨克斯坦两起案例中确认数据外泄，攻击活动与 TAG-110/UAC-0063（与 APT28 重叠）存在技术交集。</li>
+<li><strong>原文链接：</strong> https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html</li>
+</ul>
+<hr />
+<p><strong>本次共筛选 15 条新闻，最高分 92 分。</strong></p>
+<blockquote>
+<p>候选新闻评分总览（每源最多 5 条）：</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>新闻</th>
+<th>来源</th>
+<th>评分</th>
+<th>是否入选 Top5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>gVisor 四漏洞链逃逸沙箱获宿主 root</td>
+<td>THN</td>
+<td>92</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Emperador SystemKiller 借微软签名驱动清除安全软件</td>
+<td>BC</td>
+<td>91</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>3</td>
+<td>TURNTAG 篡改联网 PLC 安全设置</td>
+<td>THN</td>
+<td>90</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>4</td>
+<td>WordPress 通知源投毒植入隐藏管理员</td>
+<td>THN</td>
+<td>89</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>5</td>
+<td>俄罗斯 Caspian Raven 间谍活动攻击 36 实体</td>
+<td>THN</td>
+<td>88</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>6</td>
+<td>glibc 26 年老漏洞可致本地提权（CVE-2026-136270）</td>
+<td>THN</td>
+<td>87</td>
+<td>否</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Ivanti/SAP/WatchGuard 修复 3 个 CVSS 10.0 漏洞</td>
+<td>THN</td>
+<td>86</td>
+<td>否</td>
+</tr>
+<tr>
+<td>8</td>
+<td>ClickFix 诱导安装 OpenCode AI 代理窃取数据</td>
+<td>BC</td>
+<td>85</td>
+<td>否</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Anthropic 禁止用 Claude 开发破解密码学的新攻击</td>
+<td>HN / THN</td>
+<td>82</td>
+<td>否</td>
+</tr>
+<tr>
+<td>10</td>
+<td>研究称量子攻击可在加密货币出块时间内攻破 ECC</td>
+<td>HN</td>
+<td>78</td>
+<td>否</td>
+</tr>
+<tr>
+<td>11</td>
+<td>13 台 1450 量子比特计算机 21 秒破解比特币密钥</td>
+<td>HN</td>
+<td>76</td>
+<td>否</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Backblaze 跟踪像素将用户文件名回传 LinkedIn</td>
+<td>HN</td>
+<td>72</td>
+<td>否</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Nestlé 调查被勒索团伙声称入侵一事</td>
+<td>BC</td>
+<td>70</td>
+<td>否</td>
+</tr>
+<tr>
+<td>14</td>
+<td>NHN Cloud 因 NVIDIA 驱动漏洞致管理程序被入侵</td>
+<td>BC</td>
+<td>68</td>
+<td>否</td>
+</tr>
+<tr>
+<td>15</td>
+<td>微软修复 1,300+ 漏洞并警告 Exchange 零日</td>
+<td>HN</td>
+<td>—</td>
+<td>否（补丁聚合，转入文末板块）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>说明：NemesIIS（CVE-2026-142748）与 IIS2Bleed（CVE-2026-145705）均为本月微软补丁所修复的 CVE，按独立性规则不单列为 Top5 新闻，统一纳入文末补丁板块。</p>
+</blockquote>
+<hr />
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-09.html">← 前一天 2026-12-09</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
