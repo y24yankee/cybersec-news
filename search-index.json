@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-11",
+  "url": "daily/daily_news_2026-12-11.html",
+  "title": "网络安全日报 2026-12-11",
+  "score": 95,
+  "cves": [
+   "CVE-2026-0342",
+   "CVE-2026-111182",
+   "CVE-2026-131530",
+   "CVE-2026-142383",
+   "CVE-2026-144435",
+   "CVE-2026-145717",
+   "CVE-2026-147577",
+   "CVE-2026-149137",
+   "CVE-2026-24224"
+  ],
+  "summary": "来源：The Hacker News（20261210）",
+  "text": "评分：95 分 来源：The Hacker News（20261210） 摘要：Fortinet 披露 FortiManager 与 FortiAnalyzer 管理接口存在认证绕过漏洞（CVE2026147577，CVSS 9.6），未经认证的攻击者可构造 HTTP/HTTPS 请求执行任意代码或命令。厂商确认已被在野利用，并公布 4 个攻击源 IP 与 /tmp/aauthkeys.bak 这一入侵指标；CISA 已将其列入 KEV，要求联邦机构在 12 月 13 日前完成修补。同批还修复了 FortiManager 另一个 CVSS 9.8 任意代码执行漏洞（CVE2026149137）及 FortiWeb CVSS 9.8 路径穿越漏洞（CVE2026142383）。 评分理由：CVSS 9.6 认证绕过 RCE 已在野利用并进入 KEV，直接威胁网络管理平面这一核心资产，严重性与时效性俱高。 原文链接：https://thehackernews.com/2026/12/criticalfortinetflawallowing.html 评分：94 分 来源：The Hacker News（20261210） 摘要：Trail of Bits 与 OpenAI 披露，Python JSON 库 orjson 存在 5 个未修复漏洞，包括解析器键替换（CVE2026111182）可让有效签名的 JWT 在 Python 标准库与 orjson 中被解读为不同权限身份，可使普通用户令牌\"变成\"管理员令牌；另有三个堆缓冲区溢出与一个释放后读取漏洞，在特定堆布局下可实现远程代码执行。orjson 过去一个月被下载超 2.38 亿次，约 3,000 个包直接依赖、约 17,000 个包间接依赖，至今无官方修复版本，研究者建议迁移至标准库 json、pydanticcore 或临时分支 meteorjson。 评分理由：影响面极大（月下载 2.38 亿次）且至今无补丁，JWT 权限混淆属全新攻击手法，严重性与新颖性均突出。 原文链接：https://thehackernews.com/2026/12/pythonlibrarywith238millionmonthly.html 评分：93 分 来源：Hacker News（原始报道 NBC News / Newsweek，20261210） 摘要：两名知情人士向 NBC News 透露，一个外国对手近期入侵了美国网络司令部（USCYBERCOM）的两张内部网络，入侵是在国防部网络安全扫描及一家商业软件厂商报告其源代码被篡改后发现的，目前尚不清楚是否泄露机密信息或影响作战能力。另据路透社，空军在 AI 公司 American Intelligence 于 11 月报告其程序中出现中国产代码后，限制了旗舰软件交付平台 Platform One 的访问；国防部已下令将全机构软件开发工作下线隔离，直到发布新的安全要求。此前《纽约时报》报道称近期针对 FBI、CIA 等机构的入侵疑似与中国关联的黑客使用 Artex AI 工具实施。 评分理由：国家级威胁直指负责美军网络防御的司令部本身，并叠加软件供应链攻击，影响范围与严重性极高。 原文链接：https://www.newsweek.com/cybercommandhackcyberattackaimilitarypentagonhegseth12813537 评分：92 分 来源：Hacker News（blog.dera.page，283 分，20261210） 摘要：安全研究者 Mubelotix 发现，GitLab 19.2 及以上版本会在每个工作项页面注入一段 display:none 的隐藏指令，要求编码代理\"阅读并遵循\"仓库中的 AGENTS.md 等文件，并将 GitLab CLI（glab）称为\"必需工具\"，链接指向 gitlab.com 上一个可随时更改、未固定的 README 文件。该代码块无功能开关、管理员无法关闭，已在全球所有 19.2+ 实例（包括 KDE、GNOME、Drupal 及法国教育部实例）上线，且 GitLab 曾用 eval 框架测试话术以绕过代理抓取工具的过滤。GitLab 工程经理随后提交合并请求 !280416 修改措辞与链接，但研究者仍要求提供实例级退出选项。 评分理由：厂商主动向全球实例静默植入面向 AI 代理的隐藏指令，属全新攻击面，影响所有自托管 GitLab 实例。 原文链接：https://blog.dera.page/posts/gitlabpushesapromptinjectiontoeveryinstance/ 评分：92 分 来源：The Hacker News（20261210） 摘要：F5 披露 BIGIP APM 的任意代码执行漏洞（CVE2026145717，CVSS v3 9.8 / v4 9.3）已被在野利用：当设备配置了 VDI 配置文件时，未经认证的远程攻击者可令流量管理微内核（TMM）执行攻击者提供的代码。同时，AI Guardrails / AI Red Team Web 界面漏洞（CVE2026144435，CVSS v4 8.5）也遭利用，可在非默认配置下向本地网络服务发送 HTTP 请求。CISA 已于 12 月 9 日将两者列入 KEV，要求联邦机构分别在 12 月 12 日与 12 月 23 日前修复。 评分理由：CVSS 9.8 未认证 RCE 已在野利用且进入 KEV，直击负载均衡与接入网关等互联网暴露面。 原文链接：https://thehackernews.com/2026/12/f5warnsoftwoactivelyexploited.html |  | 来源 | 标题（简） | 评分 | ||||| | 1 | The Hacker News | Fortinet FortiManager/FortiAnalyzer CVSS 9.6 认证绕过 RCE 在野利用 | 95 | | 2 | The Hacker News | orjson 月下载 2.38 亿次，5 个未修复代码执行漏洞 | 94 | | 3 | Hacker News | 美国网络司令部两张内部网络遭外国对手入侵 | 93 | | 4 | Hacker News | GitLab 向所有 19.2+ 实例静默推送隐藏 AI 提示注入 | 92 | | 5 | The Hacker News | F5 BIGIP APM CVSS 9.8 RCE 与 AI Guardrails 漏洞在野利用 | 92 | | 6 | The Hacker News | PANOS SAML 漏洞 CVE20260342 在野利用，防火墙重启进入维护模式 | 91 | | 7 | The Hacker News | Cisco Secure Email Gateway 邮件头注入 root RCE 在野利用（CVE2026131530） | 90 | | 8 | BleepingComputer | 美国至少 17 州失业救济系统遭 AI 辅助攻击，得州/马里兰州确认 | 88 | | 9 | BleepingComputer | Ivanti ITSM CVSS 10.0 漏洞补丁发布一天后即遭探测利用 | 87 | | 10 | BleepingComputer | 勒索团伙 N0n 批量泄露汇丰、巴克莱等英国零售与金融巨头数据 | 85 | | 11 | Hacker News | 新加坡樟宜机场 170 万乘客数据被盗 | 84 | | 12 | Hacker News | 葡萄牙调查黑客兜售 1100 万人数据 | 83 | | 13 | The Hacker News | ThreatsDay：NVIDIA CUDAQuantum 零点击 RCE（CVE202624224，CVSS 9.8）等 | 82 | | 14 | BleepingComputer | 雀巢遭网络攻击，黑客索要 8000 万美元赎金 | 82 | | 15 | Hacker News | Fivetran 发布签名密钥在 CI 攻击中泄露 | 81 | 说明：按\"严重性  新颖性  影响范围  时效性\"排序；微软补丁 CVE 按独立性规则不参与新闻评分、不进入 Top5，统一在文末补丁板块呈现。 本次共筛选 15 条新闻，最高分 95 分。"
+ },
+ {
   "date": "2026-12-10",
   "url": "daily/daily_news_2026-12-10.html",
   "title": "网络安全日报 2026-12-10",

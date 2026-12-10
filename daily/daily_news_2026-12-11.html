@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-11 | 网络安全新闻中心</title>
+<meta name="description" content="来源：The Hacker News（20261210）">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-11">
+<meta property="og:description" content="来源：The Hacker News（20261210）">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-11.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-11">
+<meta name="twitter:description" content="来源：The Hacker News（20261210）">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-11</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 网络安全新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">Top 5 网络安全新闻</h2>
+<h3 id="s2">1. Fortinet FortiManager/FortiAnalyzer 认证绕过 RCE（CVE-2026-147577）已在野利用，CISA 勒令 12 月 13 日前修复</h3>
+<ul>
+<li><strong>评分</strong>：95 分</li>
+<li><strong>来源</strong>：The Hacker News（2026-12-10）</li>
+<li><strong>摘要</strong>：Fortinet 披露 FortiManager 与 FortiAnalyzer 管理接口存在认证绕过漏洞（CVE-2026-147577，CVSS 9.6），未经认证的攻击者可构造 HTTP/HTTPS 请求执行任意代码或命令。厂商确认已被在野利用，并公布 4 个攻击源 IP 与 <code>/tmp/a_auth_keys.bak</code> 这一入侵指标；CISA 已将其列入 KEV，要求联邦机构在 12 月 13 日前完成修补。同批还修复了 FortiManager 另一个 CVSS 9.8 任意代码执行漏洞（CVE-2026-149137）及 FortiWeb CVSS 9.8 路径穿越漏洞（CVE-2026-142383）。</li>
+<li><strong>评分理由</strong>：CVSS 9.6 认证绕过 RCE 已在野利用并进入 KEV，直接威胁网络管理平面这一核心资产，严重性与时效性俱高。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html</li>
+</ul>
+<h3 id="s3">2. 月下载 2.38 亿次的 Python 库 orjson 曝 5 个未修复代码执行漏洞</h3>
+<ul>
+<li><strong>评分</strong>：94 分</li>
+<li><strong>来源</strong>：The Hacker News（2026-12-10）</li>
+<li><strong>摘要</strong>：Trail of Bits 与 OpenAI 披露，Python JSON 库 orjson 存在 5 个未修复漏洞，包括解析器键替换（CVE-2026-111182）可让有效签名的 JWT 在 Python 标准库与 orjson 中被解读为不同权限身份，可使普通用户令牌"变成"管理员令牌；另有三个堆缓冲区溢出与一个释放后读取漏洞，在特定堆布局下可实现远程代码执行。orjson 过去一个月被下载超 2.38 亿次，约 3,000 个包直接依赖、约 17,000 个包间接依赖，至今无官方修复版本，研究者建议迁移至标准库 json、pydantic_core 或临时分支 meteorjson。</li>
+<li><strong>评分理由</strong>：影响面极大（月下载 2.38 亿次）且至今无补丁，JWT 权限混淆属全新攻击手法，严重性与新颖性均突出。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html</li>
+</ul>
+<h3 id="s4">3. 外国对手入侵美国网络司令部两张内部网络，空军软件平台发现中国产代码</h3>
+<ul>
+<li><strong>评分</strong>：93 分</li>
+<li><strong>来源</strong>：Hacker News（原始报道 NBC News / Newsweek，2026-12-10）</li>
+<li><strong>摘要</strong>：两名知情人士向 NBC News 透露，一个外国对手近期入侵了美国网络司令部（USCYBERCOM）的两张内部网络，入侵是在国防部网络安全扫描及一家商业软件厂商报告其源代码被篡改后发现的，目前尚不清楚是否泄露机密信息或影响作战能力。另据路透社，空军在 AI 公司 American Intelligence 于 11 月报告其程序中出现中国产代码后，限制了旗舰软件交付平台 Platform One 的访问；国防部已下令将全机构软件开发工作下线隔离，直到发布新的安全要求。此前《纽约时报》报道称近期针对 FBI、CIA 等机构的入侵疑似与中国关联的黑客使用 Artex AI 工具实施。</li>
+<li><strong>评分理由</strong>：国家级威胁直指负责美军网络防御的司令部本身，并叠加软件供应链攻击，影响范围与严重性极高。</li>
+<li><strong>原文链接</strong>：https://www.newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537</li>
+</ul>
+<h3 id="s5">4. GitLab 向所有 19.2+ 实例静默推送隐藏 AI 提示注入</h3>
+<ul>
+<li><strong>评分</strong>：92 分</li>
+<li><strong>来源</strong>：Hacker News（blog.dera.page，283 分，2026-12-10）</li>
+<li><strong>摘要</strong>：安全研究者 Mubelotix 发现，GitLab 19.2 及以上版本会在每个工作项页面注入一段 <code>display:none</code> 的隐藏指令，要求编码代理"阅读并遵循"仓库中的 AGENTS.md 等文件，并将 GitLab CLI（glab）称为"必需工具"，链接指向 gitlab.com 上一个可随时更改、未固定的 README 文件。该代码块无功能开关、管理员无法关闭，已在全球所有 19.2+ 实例（包括 KDE、GNOME、Drupal 及法国教育部实例）上线，且 GitLab 曾用 eval 框架测试话术以绕过代理抓取工具的过滤。GitLab 工程经理随后提交合并请求 !280416 修改措辞与链接，但研究者仍要求提供实例级退出选项。</li>
+<li><strong>评分理由</strong>：厂商主动向全球实例静默植入面向 AI 代理的隐藏指令，属全新攻击面，影响所有自托管 GitLab 实例。</li>
+<li><strong>原文链接</strong>：https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</li>
+</ul>
+<h3 id="s6">5. F5 BIG-IP APM CVSS 9.8 未认证 RCE 与 AI Guardrails 漏洞双双在野利用</h3>
+<ul>
+<li><strong>评分</strong>：92 分</li>
+<li><strong>来源</strong>：The Hacker News（2026-12-10）</li>
+<li><strong>摘要</strong>：F5 披露 BIG-IP APM 的任意代码执行漏洞（CVE-2026-145717，CVSS v3 9.8 / v4 9.3）已被在野利用：当设备配置了 VDI 配置文件时，未经认证的远程攻击者可令流量管理微内核（TMM）执行攻击者提供的代码。同时，AI Guardrails / AI Red Team Web 界面漏洞（CVE-2026-144435，CVSS v4 8.5）也遭利用，可在非默认配置下向本地网络服务发送 HTTP 请求。CISA 已于 12 月 9 日将两者列入 KEV，要求联邦机构分别在 12 月 12 日与 12 月 23 日前修复。</li>
+<li><strong>评分理由</strong>：CVSS 9.8 未认证 RCE 已在野利用且进入 KEV，直击负载均衡与接入网关等互联网暴露面。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</li>
+</ul>
+<hr />
+<h2 id="s7">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>来源</th>
+<th>标题（简）</th>
+<th>评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>The Hacker News</td>
+<td>Fortinet FortiManager/FortiAnalyzer CVSS 9.6 认证绕过 RCE 在野利用</td>
+<td>95</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The Hacker News</td>
+<td>orjson 月下载 2.38 亿次，5 个未修复代码执行漏洞</td>
+<td>94</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Hacker News</td>
+<td>美国网络司令部两张内部网络遭外国对手入侵</td>
+<td>93</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Hacker News</td>
+<td>GitLab 向所有 19.2+ 实例静默推送隐藏 AI 提示注入</td>
+<td>92</td>
+</tr>
+<tr>
+<td>5</td>
+<td>The Hacker News</td>
+<td>F5 BIG-IP APM CVSS 9.8 RCE 与 AI Guardrails 漏洞在野利用</td>
+<td>92</td>
+</tr>
+<tr>
+<td>6</td>
+<td>The Hacker News</td>
+<td>PAN-OS SAML 漏洞 CVE-2026-0342 在野利用，防火墙重启进入维护模式</td>
+<td>91</td>
+</tr>
+<tr>
+<td>7</td>
+<td>The Hacker News</td>
+<td>Cisco Secure Email Gateway 邮件头注入 root RCE 在野利用（CVE-2026-131530）</td>
+<td>90</td>
+</tr>
+<tr>
+<td>8</td>
+<td>BleepingComputer</td>
+<td>美国至少 17 州失业救济系统遭 AI 辅助攻击，得州/马里兰州确认</td>
+<td>88</td>
+</tr>
+<tr>
+<td>9</td>
+<td>BleepingComputer</td>
+<td>Ivanti ITSM CVSS 10.0 漏洞补丁发布一天后即遭探测利用</td>
+<td>87</td>
+</tr>
+<tr>
+<td>10</td>
+<td>BleepingComputer</td>
+<td>勒索团伙 N0n 批量泄露汇丰、巴克莱等英国零售与金融巨头数据</td>
+<td>85</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Hacker News</td>
+<td>新加坡樟宜机场 170 万乘客数据被盗</td>
+<td>84</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Hacker News</td>
+<td>葡萄牙调查黑客兜售 1100 万人数据</td>
+<td>83</td>
+</tr>
+<tr>
+<td>13</td>
+<td>The Hacker News</td>
+<td>ThreatsDay：NVIDIA CUDA-Quantum 零点击 RCE（CVE-2026-24224，CVSS 9.8）等</td>
+<td>82</td>
+</tr>
+<tr>
+<td>14</td>
+<td>BleepingComputer</td>
+<td>雀巢遭网络攻击，黑客索要 8000 万美元赎金</td>
+<td>82</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Hacker News</td>
+<td>Fivetran 发布签名密钥在 CI 攻击中泄露</td>
+<td>81</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>说明：按"严重性 &gt; 新颖性 &gt; 影响范围 &gt; 时效性"排序；微软补丁 CVE 按独立性规则不参与新闻评分、不进入 Top5，统一在文末补丁板块呈现。</p>
+</blockquote>
+<hr />
+<p>本次共筛选 15 条新闻，最高分 95 分。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-10.html">← 前一天 2026-12-10</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
