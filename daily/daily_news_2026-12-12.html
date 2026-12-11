@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-12 | 网络安全新闻中心</title>
+<meta name="description" content="来源：The Hacker News（20261211）">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-12">
+<meta property="og:description" content="来源：The Hacker News（20261211）">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-12.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-12">
+<meta name="twitter:description" content="来源：The Hacker News（20261211）">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-12</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 网络安全新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">Top 5 网络安全新闻</h2>
+<h3 id="s2">1. SharePoint 零日被中国背景间谍组织提前两个月利用，NetScaler 遭可抗固件升级的 bootkit 植入</h3>
+<ul>
+<li><strong>评分</strong>：95 分</li>
+<li><strong>来源</strong>：The Hacker News（2026-12-11）</li>
+<li><strong>摘要</strong>：Google 威胁情报组与 Mandiant 披露，疑似中国背景的间谍组织 Plume Castle（原 UNC6851）在微软于 7 月补丁日修复前约两个月，就已利用 SharePoint Server 漏洞 CVE-2026-56164 作为零日发动攻击，目标为北美与欧洲的电信、航空航天等行业。攻击链还攻陷连接后端 IIS 的 Citrix NetScaler 边界网关，部署可拦截 FreeBSD 启动过程、抵御固件升级的 FLASHHILL bootkit，以及纯内存运行的 COLDSTART 后利用框架，通过窃取 ASP.NET 密钥、WinRM 横向移动并篡改 IIS 日志长期驻留。标准打补丁或重启无法清除入侵，Citrix 已更新 IoC 扫描器，建议尽快检测并审计 NetScaler 配置。</li>
+<li><strong>评分理由</strong>：国家级间谍组织 + 零日 + 可抵御固件升级与重启的新型 bootkit，隐蔽性与持久性极为突出，严重性、新颖性均为当日最高。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html</li>
+</ul>
+<h3 id="s3">2. 攻击者利用 Vite 高危漏洞 CVE-2026-140097 在野投递 Havoc C2，shellcode 藏于"电池化学数据"</h3>
+<ul>
+<li><strong>评分</strong>：93 分</li>
+<li><strong>来源</strong>：The Hacker News（2026-12-11）</li>
+<li><strong>摘要</strong>：Palo Alto Networks Unit 42 发现，攻击者正利用前端构建工具 Vite 的 CVE-2026-140097（CVSS 9.1，不当转义可导致任意文件读取与远程代码执行）攻击暴露在公网的 dev server，投递 Rust 编译的加载器。该加载器把加密的下一阶段 shellcode 隐藏在伪造的电池化学数据 TSV 表中，内存解密后启动 Havoc Demon C2，通信流量伪装成 Kubernetes API 调用，并通过进程镂空注入合法的 dllhost.exe 进程。修复版本已于上月发布，同一基础设施还托管内核模式驱动投放器与混淆后的 GodPotato 本地提权工具。</li>
+<li><strong>评分理由</strong>：CVSS 9.1 漏洞已确认在野利用，隐写载荷 + 伪装 C2 + 进程镂空属新颖攻击链，直接威胁大量开发者主机与 CI 环境。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html</li>
+</ul>
+<h3 id="s4">3. GitHub 确认约 4,300 个内部仓库被窃，部分企业客户资料与 GHES 签名私钥外泄</h3>
+<ul>
+<li><strong>评分</strong>：90 分</li>
+<li><strong>来源</strong>：The Hacker News（2026-12-11）</li>
+<li><strong>摘要</strong>：GitHub 完成对 5 月安全事件的调查并通报受影响企业客户：攻击者共复制约 4,300 个内部仓库，比最初估计的约 3,800 个多出 500 个；第三方对副本内容的审查发现其中含有限的企业客户资料，主要是账户配置、支持交互、平台管理等运维信息，部分包含姓名与商务联系方式，但客户自有仓库和存储的数据未被触及。其中一个被复制的仓库含有 GitHub Enterprise Server 更新包签名私钥，已于 5 月脱离常规补丁周期轮换，目前未发现滥用迹象。事件源头为 42 个 @tanstack npm 包投毒，经 Nx Console 恶意版本窃取员工 GitHub CLI OAuth 令牌的连锁供应链攻击。</li>
+<li><strong>评分理由</strong>：全球最大开发者平台遭供应链连锁入侵，涉及 4,300 个内部仓库、客户数据与产品签名私钥，影响范围与信任冲击巨大。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</li>
+</ul>
+<h3 id="s5">4. 暴露的勒索服务器揭开 27 国 238 台 FortiGate 防火墙被接管，后门每日自动重建</h3>
+<ul>
+<li><strong>评分</strong>：89 分</li>
+<li><strong>来源</strong>：BleepingComputer（2026-12-10 23:15 UTC）</li>
+<li><strong>摘要</strong>：SOCRadar 威胁研究团队发现勒索团伙 Contracon 一台未设置认证的暂存服务器暴露于公网，其中含 27 个国家 238 台 Fortinet FortiGate 设备的 316 组管理员会话 cookie、60 份导出的配置文件，其中 18 份被植入名为 forticloud-sync 的 super_admin 后门账户，并通过 Automatically Syncing 自动化规则每天重建，改密码或升级固件均无法清除。攻击者利用窃取的凭据经 SSL-VPN / IPsec 进入企业内网，接管 AD、篡改 vCenter 虚拟磁盘并针对 Veeam 等备份系统准备利用，已确认 9 起入侵，并在一家纺织厂的 14 台 ESXi 主机上部署 Contracon 勒索载荷。</li>
+<li><strong>评分理由</strong>：边界安全设备被大规模持久化接管并直接衔接勒索攻击，横跨 27 国 238 台设备，后门可自我重建，严重性与影响范围均高。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/</li>
+</ul>
+<h3 id="s6">5. 泰国反对党领袖 iPhone 五次遭 Paragon 商业间谍软件入侵，可在重启与 iOS 升级后存活</h3>
+<ul>
+<li><strong>评分</strong>：88 分</li>
+<li><strong>来源</strong>：The Hacker News（2026-12-11）</li>
+<li><strong>摘要</strong>：多伦多大学 Citizen Lab 报告，泰国反对党人民党领袖 Natthaphong Ruengpanyawut 的 iPhone 在 2 月至 6 月间至少五次被 Paragon 公司制造的雇佣间谍软件入侵，时间点分别与选举集会、议会首次开会、宪法法院请愿、地方选举等政治节点吻合。其中 2 月的两次入侵修改了 iOS 系统文件，后续三次感染依赖这些改动，使部分功能（包括消息窃取）能在设备重启和 iOS 升级后继续存活，并可上传 Signal、WhatsApp 的聊天记录与通话历史。实验室未将攻击归因于任何特定客户，但在设备上发现了与攻击者关联的泰国电话号码。</li>
+<li><strong>评分理由</strong>：商业间谍软件定向攻击反对派领袖，且具备跨重启与系统升级存活的新型持久化能力，新颖性与政治影响敏感度高。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</li>
+</ul>
+<hr />
+<h2 id="s7">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>来源</th>
+<th>标题（简）</th>
+<th>评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>The Hacker News</td>
+<td>SharePoint 零日提前两个月被利用 + NetScaler 抗固件升级 bootkit</td>
+<td>95</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The Hacker News</td>
+<td>Vite CVE-2026-140097 在野投递 Havoc C2，shellcode 藏于电池数据表</td>
+<td>93</td>
+</tr>
+<tr>
+<td>3</td>
+<td>The Hacker News</td>
+<td>GitHub 约 4,300 个内部仓库被窃，客户数据与 GHES 签名私钥外泄</td>
+<td>90</td>
+</tr>
+<tr>
+<td>4</td>
+<td>BleepingComputer</td>
+<td>27 国 238 台 FortiGate 防火墙被勒索团伙接管，后门每日重建</td>
+<td>89</td>
+</tr>
+<tr>
+<td>5</td>
+<td>The Hacker News</td>
+<td>泰国反对党领袖 iPhone 五次遭 Paragon 间谍软件入侵并跨升级存活</td>
+<td>88</td>
+</tr>
+<tr>
+<td>6</td>
+<td>BleepingComputer</td>
+<td>Ryanair 第三方支付商 APEXX 泄露约 50 万乘客个人信息</td>
+<td>87</td>
+</tr>
+<tr>
+<td>7</td>
+<td>The Hacker News</td>
+<td>Citrix 修复六个 NetScaler 严重漏洞（最高 CVSS 9.4，可 RCE/绕过认证）</td>
+<td>86</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Hacker News</td>
+<td>微软 Windows 严重漏洞遭数十个攻击者大规模利用（Ars Technica）</td>
+<td>84（微软 CVE 相关，按独立性规则不进入 Top5，详见文末补丁板块）</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Hacker News</td>
+<td>德勤美国九月的网络事件导致薪资数据被窃（Bloomberg）</td>
+<td>82</td>
+</tr>
+<tr>
+<td>10</td>
+<td>BleepingComputer</td>
+<td>捷克政府因"非常严重"的网络攻击关闭 IT 系统</td>
+<td>81</td>
+</tr>
+<tr>
+<td>11</td>
+<td>BleepingComputer</td>
+<td>FL Studio 存在经特制 .flp 工程文件触发的代码执行漏洞</td>
+<td>80</td>
+</tr>
+<tr>
+<td>12</td>
+<td>BleepingComputer</td>
+<td>德国警方查封 Chaos 勒索站点，确认与 BlackSuit/Royal 同源</td>
+<td>79</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Hacker News</td>
+<td>马里兰州因针对政府机构的网络攻击宣布进入紧急状态</td>
+<td>78</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Hacker News</td>
+<td>Gumtree 披露数据安全事件</td>
+<td>76</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Hacker News</td>
+<td>HashiCorp：少量客户在此前入侵中受影响（后续通报）</td>
+<td>74</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>说明：按"严重性 &gt; 新颖性 &gt; 影响范围 &gt; 时效性"排序；近 5 日已上 Top5 的条目（Fortinet FortiManager、orjson、美国网络司令部、GitLab AI 提示注入、F5 BIG-IP APM、gVisor、Emperador、TURNTAG、WordPress 投毒、HashiCorp CI 首披等）已主动排除重复。微软补丁 CVE 与补丁严重级别数据不参与新闻评分、不进入 Top5，统一在文末补丁板块呈现。BleepingComputer 原站对自动化访问返回 Cloudflare 质询，其条目链接经聚合源与交叉报道核验后给出。</p>
+</blockquote>
+<hr />
+<p>本次共筛选 15 条新闻，最高分 95 分。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-11.html">← 前一天 2026-12-11</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
