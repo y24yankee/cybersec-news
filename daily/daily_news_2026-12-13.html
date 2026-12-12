@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-13 | 网络安全新闻中心</title>
+<meta name="description" content="检索窗口：过去 24 小时（20261212）｜来源：Hacker News、The Hacker News、Bleeping Computer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-13">
+<meta property="og:description" content="检索窗口：过去 24 小时（20261212）｜来源：Hacker News、The Hacker News、Bleeping Computer">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-13.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-13">
+<meta name="twitter:description" content="检索窗口：过去 24 小时（20261212）｜来源：Hacker News、The Hacker News、Bleeping Computer">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-13</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 新闻</a></li>
+<li><a href="#s7">候选评分总览（15 条：HN 5 / THN 5 / BC 5）</a></li>
+</ol>
+</nav>
+
+<blockquote>
+<p>检索窗口：过去 24 小时（2026-12-12）｜来源：Hacker News、The Hacker News、Bleeping Computer
+评分标准：严重性 &gt; 新颖性 &gt; 影响范围 &gt; 时效性（满分 100）。微软补丁数据不参与新闻评分、不进入 Top5。</p>
+</blockquote>
+<hr />
+<h2 id="s1">Top 5 新闻</h2>
+<h3 id="s2">1. Ledger 硬件钱包签名缺陷可推导私钥，8 款应用受影响 —— 92 分</h3>
+<ul>
+<li><strong>来源</strong>：The Hacker News（2026-12-12）</li>
+<li><strong>摘要</strong>：Ledger 披露其 SDK 在将硬件随机数映射到签名所需区间时存在偏置，"偏差虽小，但同一密钥签名足够多次后即可被推导还原私钥"。受影响范围包括使用 2.6.0 以下 Bitcoin App 的 Taproot（bc1p）账户，以及 Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi、Solar 另外 7 款应用；Galaxy Research 观察到单个地址约 55 次签名后密钥疑遭泄露，链上分析显示公开预警后已有数百个 Taproot 地址被清空。厂商要求用户先升级再转移资金，因为旧签名仍公开在链上，仅打补丁无法保护已签名的账户。</li>
+<li><strong>评分理由</strong>：涉及私钥直接泄露与已在野盗币，影响全球硬件钱包用户且证据确凿，严重性与时效性俱高。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</li>
+</ul>
+<h3 id="s3">2. 俄 Turla 组织 ShadowWraith 后门：内存中编译运行 C# 代码 —— 88 分</h3>
+<ul>
+<li><strong>来源</strong>：The Hacker News（2026-12-12，引微软威胁情报）</li>
+<li><strong>摘要</strong>：微软披露疑似隶属俄罗斯 Turla（微软代号 Secret Blizzard / 子集群 Storm-2453）的组织使用名为 ShadowWraith 的 Windows 后门，可将操作者下发的 C# 源码在受感染主机内存中即时编译执行，行为在植入后由攻击者决定而非固化在文件中。该后门对每条外传消息使用全新 32 字节 AES 密钥并用 RSA 封装、再叠加 XOR 混淆，主要目标为亚洲、中东与乌克兰的使领馆、政府部门和国防机构，用于长期窃取文档与邮件。</li>
+<li><strong>评分理由</strong>：国家级间谍组织 + 无文件内存编译与强混淆的新手法，隐蔽性高、检测与清除困难。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</li>
+</ul>
+<h3 id="s4">3. 捷克内政部遭"非常严重"网络攻击，全国 IT 系统整体下线 —— 86 分</h3>
+<ul>
+<li><strong>来源</strong>：Bleeping Computer（2026-12-12 持续报道）</li>
+<li><strong>摘要</strong>：捷克内政部因一起被部长形容为"非常猛烈且严重"的网络攻击，将整个 IT 系统离线以遏制扩散，公民门户、公共行政门户 PVS 与 eDoklady 数字身份证应用等均中断，居民身份证、护照与驾照办理在全国暂停。官方称因断网迅速，估计未发生数据外泄，警方、网络安全机构与情报部门正联合调查，攻击来源尚未确认；此前一天希腊数字治理部亦称 15 分钟内遭来自 1300 台机器的 2 万次入侵尝试，疑有 AI 参与。</li>
+<li><strong>评分理由</strong>：国家级关键基础设施被迫整体下线、影响全国政务与公民服务，叠加区域政府遭 AI 驱动攻击的背景。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/</li>
+</ul>
+<h3 id="s5">4. HashiCorp 确认 HCP Terraform 入侵波及客户，服务持续离线 —— 85 分</h3>
+<ul>
+<li><strong>来源</strong>：The Hacker News（2026-12-12）</li>
+<li><strong>摘要</strong>：IBM 旗下 HashiCorp 首次确认本周对 HCP Terraform（原 Terraform Cloud）服务的未授权访问已影响"一小部分"客户并已直接通知；该服务自周三起主动下线 containment，截至报道日仍显示全面中断且无恢复时间表。HCP Terraform 可存储 Terraform 状态文件、变量、云厂商凭据以及用户/团队/组织令牌，公司建议客户检查活动日志、锁定依赖、从官方渠道获取 Provider 并暂停自动升级。（此为托管服务入侵事件，与上周 12-08 报道的 CI 系统签名密钥泄露是两起不同事件。）</li>
+<li><strong>评分理由</strong>：云基础设施托管平台被入侵并可能涉及凭据与令牌，波及下游客户、供应链风险高，且事态仍在发展。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</li>
+</ul>
+<h3 id="s6">5. FL Studio 代码执行漏洞：打开工程文件即中招，横跨近 30 年所有版本 —— 82 分</h3>
+<ul>
+<li><strong>来源</strong>：Bleeping Computer（2026-12-11/12 报道，经交叉核验）</li>
+<li><strong>摘要</strong>：Image-Line 向用户发邮件催促升级 FL Studio 2026.2，修复一个位于共享位图解析器（被 FL Studio 本体及 BeepMap、Harmor 等插件复用）的代码执行漏洞——打开一个恶意构造的 .flp 工程文件或含相关插件的 .zip 压缩包即可在主机上执行任意代码。漏洞影响从 1997 年的 FruityLoops 2.7 到 2026.1 的全部版本，厂商称系 AI 辅助分析发现、且直到 2026 年末才见到恶意工程文件；BleepingComputer 表示尚未证实在野利用，但厂商破例邮件通知与撤下旧版安装包被视为可能有利用迹象。</li>
+<li><strong>评分理由</strong>：影响近三十年全部版本、触发条件极低（仅打开文件）、用户群体庞大，且疑似已在野。</li>
+<li><strong>原文链接</strong>：https://daily.dev/posts/fl-studio-tells-users-please-update-to-fix-code-execution-flaw-tuzddddk3</li>
+</ul>
+<hr />
+<h2 id="s7">候选评分总览（15 条：HN 5 / THN 5 / BC 5）</h2>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>新闻</th>
+<th>来源</th>
+<th>评分</th>
+<th>入选</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Ledger 签名缺陷私钥泄露（8 款应用）</td>
+<td>THN</td>
+<td>92</td>
+<td>✅ Top5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>俄 Turla ShadowWraith 内存编译 C# 后门</td>
+<td>THN</td>
+<td>88</td>
+<td>✅ Top5</td>
+</tr>
+<tr>
+<td>3</td>
+<td>捷克内政部 IT 系统整体下线</td>
+<td>BC</td>
+<td>86</td>
+<td>✅ Top5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>HashiCorp HCP Terraform 入侵波及客户</td>
+<td>THN</td>
+<td>85</td>
+<td>✅ Top5</td>
+</tr>
+<tr>
+<td>5</td>
+<td>FL Studio 跨 29 年代码执行漏洞</td>
+<td>BC</td>
+<td>82</td>
+<td>✅ Top5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>NemesIIS 攻击者用 ARTEX AI 框架搜刮 ASP.NET 机器密钥（CVE-2026-142748）</td>
+<td>THN</td>
+<td>81</td>
+<td>候选（关联本月补丁 CVE，按独立性规则不占 Top5，详见文末板块）</td>
+</tr>
+<tr>
+<td>7</td>
+<td>马里兰州就失业系统遭 AI 辅助攻击宣布紧急状态</td>
+<td>BC</td>
+<td>80</td>
+<td>候选（跨州政府支付系统攻击）</td>
+</tr>
+<tr>
+<td>8</td>
+<td>ShinyHunters 入侵 FBI 求职门户，10 万+ 受害者含白宫人员</td>
+<td>BC</td>
+<td>78</td>
+<td>候选（9 月事件的 12-12 国会披露）</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Cryptomus 遭制裁后更名 Enigmoss、改用僵尸网络式基础设施</td>
+<td>HN</td>
+<td>76</td>
+<td>候选</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Ryanair 约 50 万乘客数据经支付商 APEXX 泄露</td>
+<td>BC</td>
+<td>74</td>
+<td>候选</td>
+</tr>
+<tr>
+<td>11</td>
+<td>AI 智能体借 303 台显示器密钥破解 HDMI HDCP 2.x 加密</td>
+<td>HN</td>
+<td>72</td>
+<td>候选</td>
+</tr>
+<tr>
+<td>12</td>
+<td>plone GitHub 组织发生安全事件（强制推送）</td>
+<td>HN</td>
+<td>71</td>
+<td>候选</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Principal 投资公司遭勒索后 9 天仍未恢复客户系统</td>
+<td>BC</td>
+<td>68</td>
+<td>候选</td>
+</tr>
+<tr>
+<td>14</td>
+<td>美国两党提出立法阻止网络犯罪分子滥用 OS AI 黑客工具</td>
+<td>HN</td>
+<td>66</td>
+<td>候选</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Ask HN：老旧设备到底有多不安全？</td>
+<td>HN</td>
+<td>60</td>
+<td>候选（讨论贴，非事件）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>去重说明：已主动排除近 5 日已入 Top5 的条目（Exchange OWA 0day、DoorDash、HashiCorp CI 签名密钥首披、Apereo CAS、TeamViewer、531 网站 IDPI、Fortra、SHIFTS、Australia Post、Latitude.sh、gVisor、Emperador、TURNTAG、WordPress 投毒、Caspian Raven、Fortinet 147577、orjson、USCYBERCOM、GitLab AI 提示注入、F5 BIG-IP APM、SharePoint Plume Castle、NetScaler、Vite 140097、GitHub 4300 仓库、238 台 FortiGate、Paragon 间谍软件等）。微软补丁 CVE 级明细按独立性规则不进 Top5。BC 站点受 Cloudflare 质询，相关条目事实经交叉报道核验。</p>
+</blockquote>
+<hr />
+<p>本次共筛选 <strong>15</strong> 条新闻，最高分 <strong>92</strong> 分。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-12.html">← 前一天 2026-12-12</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
