@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-15 | 网络安全新闻中心</title>
+<meta name="description" content="采集窗口：过去 24 小时（20261214 全天 UTC）；来源：Hacker News、The Hacker News、Bleeping Computer。已剔除近 5 日重复选题（StormBamboo、美失业系统 AI 攻击、三星 10GB、EVE Online、Tracebit、Ledger、ShadowWr">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-15">
+<meta property="og:description" content="采集窗口：过去 24 小时（20261214 全天 UTC）；来源：Hacker News、The Hacker News、Bleeping Computer。已剔除近 5 日重复选题（StormBamboo、美失业系统 AI 攻击、三星 10GB、EVE Online、Tracebit、Ledger、ShadowWr">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-15.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-15">
+<meta name="twitter:description" content="采集窗口：过去 24 小时（20261214 全天 UTC）；来源：Hacker News、The Hacker News、Bleeping Computer。已剔除近 5 日重复选题（StormBamboo、美失业系统 AI 攻击、三星 10GB、EVE Online、Tracebit、Ledger、ShadowWr">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-15</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 新闻</a></li>
+<li><a href="#s7">全部候选新闻评分总览</a></li>
+</ol>
+</nav>
+
+<blockquote>
+<p>采集窗口：过去 24 小时（2026-12-14 全天 UTC）；来源：Hacker News、The Hacker News、Bleeping Computer。已剔除近 5 日重复选题（StormBamboo、美失业系统 AI 攻击、三星 10GB、EVE Online、Tracebit、Ledger、ShadowWraith、捷克内政部、HashiCorp HCP、FL Studio、SharePoint/NetScaler、Vite、GitHub 4300 仓库、238 台 FortiGate、Fortinet、orjson、GitLab、F5 等）。补丁/CVE 级数据不进入 Top5，见文末独立板块。</p>
+</blockquote>
+<h2 id="s1">Top 5 新闻</h2>
+<h3 id="s2">1. 美国安全公司 Kryptos Logic 被确认为 Predator 间谍软件零日供应商 — 96 分</h3>
+<ul>
+<li><strong>来源</strong>：Hacker News（180 分热度）／The Hacker News／Lighthouse Reports + Amnesty International Security Lab</li>
+<li><strong>摘要</strong>：Amnesty 安全实验室与 Lighthouse Reports 依据 2020 年以色列诉讼卷宗、代码中的毒品俚语代号（Smack/Crank/Molly）及 JSKit 利用框架编号，高置信度认定美国公司 Kryptos Logic 在 2021—2024 年间向 Intellexa 的 Predator 间谍软件提供 iOS/Android 零日利用链。已确认受害者包括希腊金融记者 Thanasis Koukakis 与埃及反对派人士 Ahmed Eltantawy；Kryptos Logic 承认与 Intellexa 有业务关系，称在知悉美国财政部制裁后终止合作，但未回应具体指控。这是首次将美国本土漏洞供应商与 Predator 全球滥用链直接关联。</li>
+<li><strong>原文链接</strong>：https://www.lighthousereports.com/investigation/hidden-exploits/ ｜ HN 讨论：https://news.ycombinator.com/item?id=50893491</li>
+<li><strong>评分理由</strong>：国家级间谍软件供应链归因 + 已确认记者与政治人物被植入，新颖性与影响范围俱佳。</li>
+</ul>
+<h3 id="s3">2. Microsoft 365「SoftSeal」缺陷让攻击者冒充 101 个品牌、约 1000 万封钓鱼邮件通过 SPF/DMARC/ARC — 95 分</h3>
+<ul>
+<li><strong>来源</strong>：The Hacker News（Guardio 研究）</li>
+<li><strong>摘要</strong>：攻击者利用自有 Microsoft 365 租户的入站连接器与 Exchange Online Protection「增强筛选」机制，将伪造 IP 写入邮件头，使 Exchange 误判为 SPF 通过并由微软以 ARC 签名背书，再经微软共享出站服务器投递，SPF、DMARC、ARC 全部校验通过。Guardio 两个月内在其客户处观察到约 5 万封，估算全网约 1000 万封，冒充 GitHub、Cisco、Accenture、Hilton、美国航空、UBS 等 101 个品牌；微软 12 月 6 日已带外修复并全球下发 Defender 拦截规则。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html</li>
+<li><strong>评分理由</strong>：绕过企业普遍信赖的三重邮件认证、波及上千万封邮件与全球品牌，影响面与新颖性极突出。</li>
+</ul>
+<h3 id="s4">3. 跨国执法「Dystopia 行动」捣毁 Akira 勒索软件基础设施：300+ 服务器、€300 万资金 — 93 分</h3>
+<ul>
+<li><strong>来源</strong>：Bleeping Computer</li>
+<li><strong>摘要</strong>：12 月 9 日，Europol/Eurojust 协调 13 国执法机构对 Akira 勒索团伙采取行动，查封或关停 300 余台服务器与域名、镜像取证 750 余台服务器、扣押逾 300 万欧元加密货币与现金，并在罗马尼亚逮捕一名 25 岁乌克兰籍「防弹主机」提供者。执法部门确认 Akira 相关受害机构超过 12,000 家、累计勒索约 3.55 亿欧元；但团伙数据泄露站仍在线，尚未完全停止运作。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/</li>
+<li><strong>评分理由</strong>：针对造成上万家机构受害、数亿欧元损失的顶级勒索组织的一次大规模跨国打击。</li>
+</ul>
+<h3 id="s5">4. 官方 Zotero MCP Server 发布版遭劫持，向 Windows/macOS 投递恶意软件 — 91 分</h3>
+<ul>
+<li><strong>来源</strong>：The Hacker News（StepSecurity / Socket / SafeDep 联合分析）</li>
+<li><strong>摘要</strong>：12 月 10 日，攻击者使用项目维护者被盗凭据通过官方 GitHub 发布流程推送 zotero-mcp-server 0.18.1，该包每周下载量超 1 万、GitHub 星标逾 6,400。恶意代码仅在用户执行合法子命令（如 zotero-mcp serve）时触发，Windows 端禁用 AMSI/ETW/WLDP 并释放剪贴板劫持与截屏载荷，macOS 端去除 Gatekeeper 隔离属性并执行远程 AppleScript；恶意版本已被 PyPI 隔离，安全版本为 0.18.0。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</li>
+<li><strong>评分理由</strong>：官方发布链与 AI 工具供应链被同时劫持，跨平台载荷且具备绕过沙箱设计。</li>
+</ul>
+<h3 id="s6">5. Mitel MiCollab 在野利用升级：第二、第三个攻击团伙借漏洞接管域控 — 90 分</h3>
+<ul>
+<li><strong>来源</strong>：The Hacker News（Lupovis 更新）</li>
+<li><strong>摘要</strong>：Mitel 在补丁发布前再次修订 MiCollab 加固脚本，确认 MiCollab 10.3.0.18 及更早版本、MiVB SVI R2.1.0.9 及更早版本的漏洞正被在野利用。Lupovis 于 12 月 13 日观测到与 11 月 Accenture 所报不同的第二伙攻击者，从 AWV 会议调度上传接口取得代码执行、读取主机密钥后获取域访问权，并使用 Zerologon、PetitPotam、PwnKit、Chisel 及 Veeam 备份读取工具；另有第三伙在尝试 NPoint 命令注入与会话 Cookie 爆破。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</li>
+<li><strong>评分理由</strong>：在野利用从单点入侵演化为多团伙域控接管，且官方补丁尚未就绪。</li>
+</ul>
+<h2 id="s7">全部候选新闻评分总览</h2>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>新闻</th>
+<th style="text-align: right;">评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HN</td>
+<td>Kryptos Logic 为 Predator 提供零日（HN 180 分）</td>
+<td style="text-align: right;">96</td>
+</tr>
+<tr>
+<td>THN</td>
+<td>Microsoft 365 SoftSeal 伪造 101 品牌邮件</td>
+<td style="text-align: right;">95</td>
+</tr>
+<tr>
+<td>BC</td>
+<td>Akira 勒索软件基础设施遭跨国查封</td>
+<td style="text-align: right;">93</td>
+</tr>
+<tr>
+<td>THN</td>
+<td>官方 Zotero MCP 发布版被劫持投毒</td>
+<td style="text-align: right;">91</td>
+</tr>
+<tr>
+<td>THN</td>
+<td>Mitel MiCollab 多团伙在野利用、域控接管</td>
+<td style="text-align: right;">90</td>
+</tr>
+<tr>
+<td>HN</td>
+<td>AI 驱动攻击波及 NASA/能源部等约 80 家美政府机构</td>
+<td style="text-align: right;">89</td>
+</tr>
+<tr>
+<td>HN</td>
+<td>英国指控俄罗斯对能源部门发动重大网络攻击</td>
+<td style="text-align: right;">87</td>
+</tr>
+<tr>
+<td>THN</td>
+<td>Etherscan 服务器因 NemesIIS / IIS2Bleed 被入侵</td>
+<td style="text-align: right;">86</td>
+</tr>
+<tr>
+<td>BC</td>
+<td>德勤美国员工薪资与个人数据遭未授权访问</td>
+<td style="text-align: right;">85</td>
+</tr>
+<tr>
+<td>HN</td>
+<td>Trezor 物流伙伴 Skladon 泄露扩大至 114,133 名客户</td>
+<td style="text-align: right;">84</td>
+</tr>
+<tr>
+<td>THN</td>
+<td>Mailbird Next 官方安装包与更新中被植入恶意软件</td>
+<td style="text-align: right;">82</td>
+</tr>
+<tr>
+<td>HN</td>
+<td>Cube-Root Attacks：新型密码学攻击研究</td>
+<td style="text-align: right;">72</td>
+</tr>
+<tr>
+<td>BC</td>
+<td>微软发布 Windows 11 蓝牙 HFP 带外修复（KB5143899 等）</td>
+<td style="text-align: right;">70</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>候选核验备注：Bleeping Computer 首页/文章页持续返回 Cloudflare 质询，Akira 与德勤两条使用其精确直链并经 Europol/Eurojust、Bloomberg 等多源核验；微软蓝牙带外修复条目以 BC 原文标题与 ThreatCluster 全文镜像核验，提供可访问镜像链接（https://threatcluster.io/article/microsoft-releases-emergency-fix-for-windows-bluetooth-issue-63e7cbfb）。本表共 13 条，各来源均未超过 5 条。</p>
+</blockquote>
+<p>本次共筛选 13 条新闻，最高分 96 分。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-14.html">← 前一天 2026-12-14</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
