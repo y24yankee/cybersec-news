@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-17 | 网络安全新闻中心</title>
+<meta name="description" content="采集窗口：过去 24 小时（20261216 至 1217 晨，北京时间）｜来源：Hacker News、The Hacker News、Bleeping Computer｜补丁板块数据源：微软 MSRC CVRF 正式文档">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-17">
+<meta property="og:description" content="采集窗口：过去 24 小时（20261216 至 1217 晨，北京时间）｜来源：Hacker News、The Hacker News、Bleeping Computer｜补丁板块数据源：微软 MSRC CVRF 正式文档">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-17.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-17">
+<meta name="twitter:description" content="采集窗口：过去 24 小时（20261216 至 1217 晨，北京时间）｜来源：Hacker News、The Hacker News、Bleeping Computer｜补丁板块数据源：微软 MSRC CVRF 正式文档">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-17</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 安全新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（13 条，Top5 为前 5 条）</a></li>
+</ol>
+</nav>
+
+<blockquote>
+<p>采集窗口：过去 24 小时（2026-12-16 至 12-17 晨，北京时间）｜来源：Hacker News、The Hacker News、Bleeping Computer｜补丁板块数据源：微软 MSRC CVRF 正式文档</p>
+</blockquote>
+<h2 id="s1">Top 5 安全新闻</h2>
+<h3 id="s2">1. Cisco ASA / FTD 防火墙 VPN 接口 CVSS 10.0 漏洞已在野利用，可无认证以 root 执行代码</h3>
+<ul>
+<li><strong>评分：96</strong></li>
+<li><strong>来源：</strong> Bleeping Computer / The Hacker News（2026-12-16）</li>
+<li><strong>摘要：</strong> Cisco 披露 Secure Firewall ASA 与 FTD 的 CVE-2026-131524（CVSS 10.0），位于启用远程访问 VPN 时运行的 VPN Web 服务器，未经认证的远程攻击者可构造 HTTP 请求以 root 执行任意代码或使设备崩溃。Cisco PSIRT 称 11 月即已发现真实攻击，但攻击者身份、受害规模与起始时间均未公布；修复实际早在 9 月加固版本中发布，而独立 CVE 与公告直到 12 月 16 日才给出，另 4 个 SSL VPN 漏洞还需更新到更新的修复版本。CISA 已将其加入 KEV，要求美国联邦民事机构在 12 月 19 日前修复，并做取证排查。</li>
+<li><strong>评分理由：</strong> 满分 CVSS、边缘防火墙无认证 root RCE、确认在野利用且补丁披露滞后数月，兼具严重性、影响范围与时效性。</li>
+<li><strong>原文链接：</strong> https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/ ｜ https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</li>
+</ul>
+<h3 id="s3">2. FBI 与多家安全厂商警告：AI 自主攻击平台正批量"清算技术债"，81 台美国政府服务器被植入 Web Shell</h3>
+<ul>
+<li><strong>评分：95</strong></li>
+<li><strong>来源：</strong> Hacker News（Krebs on Security，498 分，2026-12-15/16）</li>
+<li><strong>摘要：</strong> KrebsOnSecurity 汇总 FBI 与多家厂商的披露：ARTEX 及其 CyberStrikeAI、Cairn 等几十个开源分支，靠自然语言指令驱动多个 AI 智能体，快速串联暴露凭据、 misconfiguration 与未修补漏洞取得管理员权限，特别擅长攻击合作伙伴门户、移动后端与遗留服务等"边缘系统"。Infrawatch 记录到一名中文背景攻击者在微软补丁发布约 24 小时后，用 ARTEX 攻陷 81 台美国政府服务器并在 13 小时内植入 Web Shell；Hunt Intelligence 近 30 天追踪到近 12,000 个活跃 ARTEX 平台 IP，约 5%–10% 的攻击目标被成功突破。Huntress 观察到单起事件中智能体一小时内执行 270 余条命令、其中 82 条集中在 10 分钟内。</li>
+<li><strong>评分理由：</strong> 以全新量化证据揭示 AI 攻击平台把补丁窗口压缩到小时级，并已造成大规模政府服务器失陷，新颖性与影响范围均突出。</li>
+<li><strong>原文链接：</strong> https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</li>
+</ul>
+<h3 id="s4">3. Redis 确认遭入侵：两名工程师 GitHub 账户被劫持，Linux 软件包签名密钥触手可及，26 个客户数据库备份被窃</h3>
+<ul>
+<li><strong>评分：94</strong></li>
+<li><strong>来源：</strong> The Hacker News（2026-12-16）</li>
+<li><strong>摘要：</strong> 攻击者于 12 月 14 日利用两名 Redis 工程师的 GitHub 令牌，在约 15 分钟内向 9 个仓库推送 27 次提交（含 26 个窃取密钥的 Actions 工作流），其中两个触及存放 packages.redis.io APT 索引私钥的构建环境；该环境未限制分支与审批人，密钥轮换正在进行。Redis 12 月 16 日官方声明确认攻击：内部仓库凭据在构建日志中暴露，攻击者另用泄露的访问密钥取走 26 个入门级客户数据库的 8.4 MB 备份数据；已吊销令牌、轮换密钥并关闭 208 个仓库的 Actions。官方称未发现软件包或容器镜像被篡改，建议用户将版本固定到 12 月 14 日前、按摘要锁定镜像并留意签名密钥变更。</li>
+<li><strong>评分理由：</strong> 直指 Linux 发行版信任链上的签名私钥，叠加真实客户数据外泄，属于高危供应链事件且当日官方确认。</li>
+<li><strong>原文链接：</strong> https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html ｜ https://redis.io/blog/security-incident-redis-development-systems-122026/</li>
+</ul>
+<h3 id="s5">4. Linux "Dirty Wrap" 漏洞公开：非特权用户跨主流发行版提权至 root，并可从默认 Docker 容器逃逸到宿主机</h3>
+<ul>
+<li><strong>评分：93</strong></li>
+<li><strong>来源：</strong> The Hacker News（2026-12-16）</li>
+<li><strong>摘要：</strong> CVE-2026-145930 位于内核 kTLS（TLS 加密卸载）组件，可追溯到 2018 年 12 月的代码；攻击者仅需读取权限即可让内核覆写 /bin/su 的页缓存，下次执行 su 即获得 root shell，磁盘文件不受影响因而基于磁盘的完整性检查难以发现。研究员 Juan Agustin Niccolini 在 Ubuntu、Debian、RHEL、Fedora 等 6 个主流发行版默认配置下提权成功，并在宿主已加载 kTLS 模块时从无额外权限的默认 Docker 容器逃逸到宿主 root；PoC 已公开，目前无在野利用报告。修复已进入 6.1.195、6.6.165、6.12.122、6.18.68、7.3.9 等稳定内核，Debian bookworm 等发行版仍标记受影响，临时缓解可阻断 tls 模块加载。</li>
+<li><strong>评分理由：</strong> 新型页缓存写入手法、跨发行版稳定复现、容器逃逸与公开利用代码齐备，对共享主机和 K8s 节点威胁显著。</li>
+<li><strong>原文链接：</strong> https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</li>
+</ul>
+<h3 id="s6">5. 美国保险巨头 Allstate 公开承认数周内"几乎持续不断"遭 AI 驱动攻击，操作系统滚动停机波及客户服务</h3>
+<ul>
+<li><strong>评分：92</strong></li>
+<li><strong>来源：</strong> Hacker News（Allstate 官方声明，375 分，2026-12-15/16）</li>
+<li><strong>摘要：</strong> Allstate 董事长兼 CEO Tom Wilson 发布公开信称，过去数周公司遭 AI 工具"几乎持续不断"地攻击，目的在于入侵或瘫痪技术系统；为抵御攻击而进行的操作系统滚动更新/停机，其中部分支撑客户服务。公司称已启用理赔与客服备用方案，撤销滞纳金并恢复因故障失效的保单，若客户另有损失将予以补救，并呼吁对 AI 建立适当监管。该声明与 Krebs 所述 ARTEX 类平台集中攻击保险、银行与政府机构的趋势相互印证；目前未披露攻击者、数据是否被窃及具体受影响客户规模。</li>
+<li><strong>评分理由：</strong> 大型金融机构公开确认持续性 AI 攻击造成实际业务中断，影响面广且与当日最热安全事件直接呼应。</li>
+<li><strong>原文链接：</strong> https://www.allstate.com/serviceupdate</li>
+</ul>
+<h2 id="s7">候选新闻评分总览（13 条，Top5 为前 5 条）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题（来源）</th>
+<th>评分</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Cisco ASA/FTD CVSS 10.0 VPN RCE 在野利用（BC / THN）</td>
+<td>96</td>
+<td>已入 Top5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>AI 攻击平台批量清算技术债，81 台美政府服务器失陷（HN / Krebs）</td>
+<td>95</td>
+<td>已入 Top5</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Redis CI 入侵、包签名密钥风险、26 库备份外泄（THN）</td>
+<td>94</td>
+<td>已入 Top5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Linux Dirty Wrap kTLS 提权与容器逃逸（THN）</td>
+<td>93</td>
+<td>已入 Top5</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Allstate 承认持续遭 AI 攻击致滚动停机（HN）</td>
+<td>92</td>
+<td>已入 Top5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>SAP NetWeaver CVE-2026-120017（CVSS 10.0）在野利用，伪造 SAML 冒充 DDIC/SAP*（THN）</td>
+<td>91</td>
+<td>11 月已修补，攻击者一月内自研工具</td>
+</tr>
+<tr>
+<td>7</td>
+<td>CISA 将 vCenter CVE-2026-123903 与 ONLYOFFICE CVE-2026-142119 列入 KEV，69 秒窃取 SAML 签名私钥（THN）</td>
+<td>90</td>
+<td>AI 辅助攻击，补丁与密码重置无法消除 Golden SAML 风险</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Oracle24Shell：潜伏 24 年的 Oracle XML DB 预认证 RCE（CVE-2026-127507，CVSS 9.8）（BC）</td>
+<td>89</td>
+<td>默认配置可经 1521 触达，尚无在野利用</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Trend Micro 证实合作伙伴门户密码经 NemesIIS 泄露（BC）</td>
+<td>84</td>
+<td>日本资源服务器，密码已重置，未发现异常登录</td>
+</tr>
+<tr>
+<td>10</td>
+<td>CISA 称勒索团伙利用 VMware Tools 认证绕过 CVE-2023-20867（BC）</td>
+<td>82</td>
+<td>需先控制 ESXi 宿主，属旧漏洞新用途</td>
+</tr>
+<tr>
+<td>11</td>
+<td>加拿大阿尔伯塔省政府遭网络攻击，部长公开证实（HN / CBC）</td>
+<td>78</td>
+<td>影响范围未披露</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Resy 订位平台因系统"可疑活动"全线离线逾 7 小时（BC）</td>
+<td>77</td>
+<td>波及 2.5 万家餐厅与 ResyOS，未确认数据外泄</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Troy Hunt 发布 Pwned Rewind 数据泄露历史回顾服务（HN）</td>
+<td>72</td>
+<td>防御工具类，非攻击事件</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>未进入候选表的其他当日核验条目（各来源已达 5 条上限）：德国 BSI 借 Keenadu 后门推送警告、Pendlock 环境密钥化 Rust 后门、Julia CI 凭据泄露、RandReaper UEFI 擦除器、GitLab ExifTool 漏洞等。</p>
+<p>已主动降权/排除近 5 日 Top5 重复项：NemesIIS/IIS2Bleed 单独成条、Bex 供应链、HashiCorp CI、Akira 查封、Kryptos Logic、StormBamboo、Citrix NetScaler SVM、fastcore、比特币 Taproot、Ledger 等。微软补丁 CVE 与补丁聚合报道按独立性规则不进入 Top5。</p>
+</blockquote>
+<p>本次共筛选 <strong>13</strong> 条候选新闻（Hacker News 4、The Hacker News 4、Bleeping Computer 5；Cisco 事件为 BC/THN 同源报道，合并计 1 条），最高分 <strong>96</strong> 分。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-16.html">← 前一天 2026-12-16</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>

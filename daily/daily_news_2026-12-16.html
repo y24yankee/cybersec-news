@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-16 | 网络安全新闻中心</title>
+<meta name="description" content="数据源：Hacker News · The Hacker News · Bleeping Computer｜采集窗口：过去 24 小时（1215  1216）">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-16">
+<meta property="og:description" content="数据源：Hacker News · The Hacker News · Bleeping Computer｜采集窗口：过去 24 小时（1215  1216）">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-16.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-16">
+<meta name="twitter:description" content="数据源：Hacker News · The Hacker News · Bleeping Computer｜采集窗口：过去 24 小时（1215  1216）">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-16</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（共 15 条）</a></li>
+</ol>
+</nav>
+
+<blockquote>
+<p>数据源：Hacker News · The Hacker News · Bleeping Computer｜采集窗口：过去 24 小时（12-15 ~ 12-16）
+评分标准：严重性 &gt; 新颖性 &gt; 影响范围 &gt; 时效性（满分 100）；微软补丁数据不参与新闻评分，见文末独立板块。</p>
+</blockquote>
+<hr />
+<h2 id="s1">Top 5 新闻</h2>
+<h3 id="s2">1. 钓鱼套件 Hostile Harbor 自动化劫持 2,800 个微软 365 账户，18 秒建立持久化访问</h3>
+<ul>
+<li><strong>评分：94</strong> ｜ <strong>来源：Bleeping Computer</strong></li>
+<li><strong>摘要：</strong> 安全厂商 Huntress 披露，名为 Hostile Harbor 的中间人（AitM）钓鱼套件已在 265 个组织中自动化完成超过 2,800 起 Microsoft 365 账户接管，约 80% 的案例为全自动攻击链。攻击者从已被攻陷的商业联系人发送发票/电子签名诱饵，借助住宅代理绕过基于位置的访问控制；受害者批准 MFA 后，攻击者立即注册名为 NO_DEVICE 的 TOTP 验证器，最快 18 秒（中位数 3.5 分钟）即可在改密后仍保持访问。</li>
+<li><strong>评分理由：</strong> 工业化规模账户接管 + 18 秒绕过 MFA 建立持久化，严重性与影响范围均极高，且为 12-15 新披露。</li>
+<li><strong>原文链接：</strong> https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2800-microsoft-365-accounts-in-automated-attacks/</li>
+</ul>
+<h3 id="s3">2. 疑似 AI 智能体 6 小时内利用 Citrix NetScaler 严重漏洞窃取设备配置</h3>
+<ul>
+<li><strong>评分：93</strong> ｜ <strong>来源：The Hacker News</strong></li>
+<li><strong>摘要：</strong> 威胁情报公司 Defused Cyber 于 12-15 报告，检测到疑似 AI/智能体型攻击者在轮换 IP 上利用刚修补的 Citrix NetScaler SVM 漏洞 CVE-2026-141110（CVSS 9.4，未经认证可绕过身份验证访问受限资源）。该单一 AI 渗透测试智能体运行公开 PoC 后，持续 6 小时进行侦察、配置窃取、出口测试、绑定 shell 与篡改；Citrix 已于上周在 14.1-73.64、13.1-64.43 等版本中修复。</li>
+<li><strong>评分理由：</strong> CVSS 9.4 未认证绕过 + 补丁后数天内即遭自主智能体利用，把"打补丁到被利用"窗口压缩到以天计，新颖性与时效性强。</li>
+<li><strong>原文链接：</strong> https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</li>
+</ul>
+<h3 id="s4">3. Python 库 fastcore 严重漏洞披露近 5 个月仍无补丁，1,900 万月下载量受影响</h3>
+<ul>
+<li><strong>评分：92</strong> ｜ <strong>来源：Hacker News / Bleeping Computer</strong></li>
+<li><strong>摘要：</strong> fastcore 库中的严重路径遍历漏洞 CVE-2026-65320（CVSS 4.0 评分 9.2）在负责任披露近 5 个月后仍未修复，可运行的 PoC 已公开。该漏洞位于 fastcore.xtras 的 TAR 解压函数，可导致任意文件写入乃至远程代码执行；fastcore 月下载量超 1,900 万，被 Google Colab、Kaggle、fast.ai、ghapi 等广泛依赖， researcher 已提交修复但仍未合并（截至 12-14 已发布约 28 个版本仍未修补）。</li>
+<li><strong>评分理由：</strong> CVSS 9.2 高危 + 影响整个 ML/AI 生态链 + 长期无补丁且 PoC 公开，供应链影响范围大。</li>
+<li><strong>原文链接：</strong> https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/</li>
+</ul>
+<h3 id="s5">4. 签名缺陷使研究人员恢复 678 个比特币 Taproot 私钥，涉及约 103 BTC</h3>
+<ul>
+<li><strong>评分：91</strong> ｜ <strong>来源：The Hacker News</strong></li>
+<li><strong>摘要：</strong> 德国 Fraunhofer SIT、波鸿大学等机构研究人员分析近 3.1 亿个 Taproot 签名后发现，某签名软件生成的 nonce 存在"低 6 位全零"缺陷，据此恢复出 678 个私钥，这些密钥在去年 8 月共持有约 102.83 BTC。研究覆盖 107 亿签名、共恢复 41 万余把私钥，论文已被 NDSS 2027 接收；该缺陷与 Ledger 上周修复的 Taproot 签名问题特征高度吻合，但两者关联尚未被证实。</li>
+<li><strong>评分理由：</strong> 密码学实现缺陷可直接推导私钥并触及真实资金，新颖性极高；虽无在野盗窃报告，但数百万美元资产仍处风险中。</li>
+<li><strong>原文链接：</strong> https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html</li>
+</ul>
+<h3 id="s6">5. Bex 供应链攻击把公开 GitHub Actions 日志变成密钥外泄通道</h3>
+<ul>
+<li><strong>评分：90</strong> ｜ <strong>来源：The Hacker News</strong></li>
+<li><strong>摘要：</strong> Socket 与 StepSecurity 披露，开源自托管部署平台 Bex（约 2,000 star、219 fork）遭供应链攻击，攻击者以维护者身份直接向 main 提交恶意代码，在 4 个 CI 脚本中植入凭据窃取钩子，并修改仓库自身的日志脱敏器，把生产环境凭据与 Kubernetes Secret 打印到公开构建日志中。攻击分三阶段、历时约 2.5 小时，第二阶段完全不建立外联连接，用编码方式绕过 GitHub 的密钥掩码；研究人员建议将构建日志视为数据外泄通道，检索 EXFILB64:: 标记。</li>
+<li><strong>评分理由：</strong> "无需外联、借公开日志外泄"的手法新颖，直接命中 CI/CD 供应链信任模型，为 12-15 新披露事件。</li>
+<li><strong>原文链接：</strong> https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html</li>
+</ul>
+<hr />
+<h2 id="s7">候选新闻评分总览（共 15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>来源</th>
+<th>标题（简）</th>
+<th>评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>BC</td>
+<td>Hostile Harbor 钓鱼套件劫持 2,800 个 M365 账户，18 秒持久化</td>
+<td>94</td>
+</tr>
+<tr>
+<td>2</td>
+<td>THN</td>
+<td>疑似 AI 智能体 6 小时利用 Citrix NetScaler SVM 漏洞</td>
+<td>93</td>
+</tr>
+<tr>
+<td>3</td>
+<td>HN/BC</td>
+<td>Python fastcore 漏洞披露 5 个月无补丁（CVSS 9.2）</td>
+<td>92</td>
+</tr>
+<tr>
+<td>4</td>
+<td>THN</td>
+<td>签名缺陷恢复 678 个比特币 Taproot 私钥（103 BTC）</td>
+<td>91</td>
+</tr>
+<tr>
+<td>5</td>
+<td>THN</td>
+<td>Bex 供应链攻击借公开 Actions 日志外泄密钥</td>
+<td>90</td>
+</tr>
+<tr>
+<td>6</td>
+<td>微软/THN</td>
+<td>微软披露 agentic 攻击框架经 DEUTZ 软件更新链攻击数百企业</td>
+<td>89</td>
+</tr>
+<tr>
+<td>7</td>
+<td>BC</td>
+<td>NVD 公布 6 个 CVSS 10.0 路由器/VoIP 漏洞且公开利用</td>
+<td>86</td>
+</tr>
+<tr>
+<td>8</td>
+<td>THN</td>
+<td>19 个恶意 Firefox 扩展窃取企业银行凭据与一次性验证码</td>
+<td>85</td>
+</tr>
+<tr>
+<td>9</td>
+<td>BC</td>
+<td>Mailbird 官方安装程序与更新被植入恶意软件</td>
+<td>84</td>
+</tr>
+<tr>
+<td>10</td>
+<td>THN</td>
+<td>Etherscan 服务器遭 NemesIIS/IIS2Bleed 入侵</td>
+<td>82</td>
+</tr>
+<tr>
+<td>11</td>
+<td>THN</td>
+<td>Apple iOS 27.3 重新引入 iCloud Private Relay 真实 IP 泄露</td>
+<td>78</td>
+</tr>
+<tr>
+<td>12</td>
+<td>BC</td>
+<td>德勤员工薪资数据泄露（9 月事件）</td>
+<td>75</td>
+</tr>
+<tr>
+<td>13</td>
+<td>HN</td>
+<td>PickBucket：S3 实现漏洞可窃取私有文件</td>
+<td>74</td>
+</tr>
+<tr>
+<td>14</td>
+<td>HN</td>
+<td>白宫发布 NSPM-19 国家安全网络安全备忘录</td>
+<td>72</td>
+</tr>
+<tr>
+<td>15</td>
+<td>HN</td>
+<td>安全实验室 Irregular 融资 2 亿美元（涉"流氓智能体"事件）</td>
+<td>70</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>说明：近 5 日已上榜选题（NemesIIS/IIS2Bleed 系列、Akira 勒索查封、Kryptos Logic、M365 SoftSeal、Zotero MCP、Mitel MiCollab、Vite CVE-2026-140097、Tracebit、StormBamboo 等）已主动降权或排除，不重复进入 Top5；微软 CVE 按独立性规则不参与新闻评分。</p>
+</blockquote>
+<hr />
+<p>本次共筛选 <strong>15</strong> 条新闻，最高分 <strong>94</strong> 分。
+生成时间：2026-12-16 07:00（北京时间）</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-15.html">← 前一天 2026-12-15</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <a class="dn-next" href="daily_news_2026-12-17.html">后一天 2026-12-17 →</a>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
