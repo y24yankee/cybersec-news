@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-18",
+  "url": "daily/daily_news_2026-12-18.html",
+  "title": "网络安全日报 2026-12-18",
+  "score": null,
+  "cves": [
+   "CVE-2026-127227",
+   "CVE-2026-128988",
+   "CVE-2026-142383",
+   "CVE-2026-143945",
+   "CVE-2026-145678",
+   "CVE-2026-151754",
+   "CVE-2026-43284",
+   "CVE-2026-43499",
+   "CVE-2026-51936"
+  ],
+  "summary": "来源：The Hacker News（Citizen Lab 研究）",
+  "text": "来源：The Hacker News（Citizen Lab 研究） 评分理由：国家级间谍软件厂商 + 零点击 + 微信/Weixin 超 10 亿月活用户 + 已在野利用证据，严重性、新颖性与影响范围三项俱高。 摘要：多伦多大学 Citizen Lab 重建了一条针对安卓版微信的零点击攻击链，并将其关联到以色列间谍软件厂商 Candiru（自 2021 年起被列入美国贸易黑名单）；攻击者只需发送一个从未被接受的好友请求，目标日后打开或切回微信时恶意代码即在其进程内运行。该链由 6 个漏洞串成，包括服务端字段注入、两个 SQL 注入（其一为 SQLCipher 的 CVE202651936）、路径遍历和完整性校验缺陷，可替换应用内置 XWeb 组件；暴露服务器日志显示攻击曾指向以色列、芬兰、中国和也门的号码，但无法证实实际感染。腾讯已于 10 月完成服务端修复并发布 8.0.80 客户端，用户应升级至该版本或更高。 原文链接：https://thehackernews.com/2026/12/candirulinkedwechatexploitenabled.html 来源：Bleeping Computer（ESET 研究） 评分理由：首次在野利用 GhostLock 漏洞的新型恶意软件，133 个漏洞配置覆盖主流机型并针对加密钱包，手法新颖且攻击面广。 摘要：ESET 研究员 Lukáš Štefanko 发现新型安卓恶意软件 GhostBroker，经虚假投资平台 AuroraEx 分发（多为「杀猪盘」式投资诈骗），通过侧载安装，捆绑 133 个针对不同机型、固件和内核版本的漏洞配置，并利用 CVE202643499（GhostLock）与 CVE202643284（Dirty Frag）两个本地提权漏洞获取 root（重启前持续有效）。root 后它可在无需用户批准的情况下开启无障碍服务、设备管理员和屏幕录制，进行实时投屏与远程控制；同源 iOS 恶意软件 DarkSwordBroker 则伪装成免费 VPN「AuraTunnel」，窃取钥匙串、备忘录及 150 多个加密钱包应用数据。分发始于 10 月底，先针对中文用户后扩展至西方，ESET 称因邀请制分发实际感染数较少。 原文链接：https://www.bleepingcomputer.com/news/security/newghostbrokerandroidmalwareuses133exploitstorootdevices/ 来源：The Hacker News 评分理由：CVSS 9.8 未认证认证绕过 + 在野利用 + CISA KEV，且后门在打补丁后仍存活，严重性与新颖性均突出。 摘要：Fortinet FortiWeb 的 CVE2026142383（CVSS 9.8）是 GUI 组件路径遍历漏洞，可让远程未认证攻击者绕过认证并以管理员身份执行任意请求；补丁已于上周发布，但 Lava Security 蜜罐在 12 月 15 日即捕获在野利用，攻击者创建后门管理员账户，登录后不到两小时窃取设备配置、还原其中密码并登入 WAF 后的内部应用，还进行了 120 余次管理员口令猜测。CISA 已将该漏洞列入 KEV，要求联邦机构 12 月 19 日前修复；需注意升级只能关闭漏洞，无法清除已植入的后门账户，应同时下线管理接口并轮换密钥。 原文链接：https://thehackernews.com/2026/12/hackersexploitcriticalfortiwebflaw.html 来源：The Hacker News（Mandiant 披露） 评分理由：CVSS 9.2 未认证命令注入、已确认在野获取 root 并擦除日志，直击邮件安全网关这一关键基础设施。 摘要：攻击者利用 Barracuda Email Security Gateway（ESG）的 CVE2026151754（CVSS 9.2）获取 root 权限、植入持久化恶意文件并删除日志记录；这是一个无需登录的命令注入漏洞，可访问设备 Web 界面的远程攻击者通过向邮件日志组件注入特制文本，使设备在处理时以 Web 服务权限执行系统命令（Mandiant 称可能提权至 root）。9.4.0.033 之前的所有 ESG 固件受影响，Barracuda 已向受影响的「有限数量」设备推送补丁，但补丁不会清除已植入的恶意文件或配置改动；该漏洞尚未进入 CISA KEV，也未列入 11 月披露的另外两个 ESG 漏洞。 原文链接：https://thehackernews.com/2026/12/hackersexploitcriticalbarracudaflaw.html 来源：The Hacker News（OpenJS Foundation / Node.js 官方公告） 评分理由：CVSS 9.8 的运行时级内存破坏漏洞，影响广泛部署的 Node.js 26 LTS，且已有可复现的代码执行利用。 摘要：Node.js 26 内置的 JSON.parse() 存在 CVE2026143945（CVSS 9.8），是 V8 引擎中的 useafterfree 内存破坏漏洞，远程攻击者无需登录即可发送特制深层嵌套、格式错误的 JSON 使应用崩溃，一份由安全团队复现的私有利用还可在服务器上执行代码。所有 26.x 早于 26.15.1 的版本及 27.0.0alpha.0.3.0 之前构建受影响，Node.js 22/24 不受影响；官方要求升级至 26.15.1 并重启所有 Node.js 进程，前置 nginx 可阻断已演示的利用路径，目前尚无公开在野攻击迹象，也未进入 CISA KEV。该漏洞由研究者借助 Claude 与 Anthropic Research 发现并报告。 原文链接：https://thehackernews.com/2026/12/criticalnodejs26jsonparseflawcould.html |  | 标题（来源） | 评分 | 备注 | ||||| | 1 | Candiru 关联微信零点击漏洞，1B+ 用户（THN） | 95 | 已入 Top5 | | 2 | GhostBroker 安卓恶意软件 133 个漏洞利用（BC） | 94 | 已入 Top5 | | 3 | FortiWeb CVE2026142383 在野利用、后门存活（THN） | 93 | 已入 Top5 | | 4 | Barracuda ESG CVE2026151754 在野 root RCE（THN） | 91 | 已入 Top5 | | 5 | Node.js CVE2026143945 JSON.parse RCE（THN） | 90 | 已入 Top5 | | 6 | 美国司法部紧急警报系统遭 AI 辅助攻击入侵（THN / BC） | 89 | 与近 5 日 NemesIIS/ARTEX 攻击浪潮同源，避免重复未入 Top5 | | 7 | 1Password 自动填充侧信道泄露姓名、邮箱与卡号（HN） | 87 | 242 分；邮箱在默认设置下仍泄露 | | 8 | PgBouncer 1.26.2 一次修复 10 个 CVE，含 md5 密码可登录（HN） | 86 | 288 分；CVE2026145678 等 | | 9 | Keycloak 身份验证绕过 / 账户接管 CVE2026127227（HN） | 84 | 194 分，详情以 NVD 为准 | | 10 | SAP NetWeaver 最高严重性认证绕过漏洞在野利用（BC） | 83 | 11 月已修补，攻击者可冒充其他用户 | | 11 | PHP shell 转义绕过 CVE2026128988 命令注入（HN） | 82 | 212 分，遗留字符集场景 | | 12 | PHP 修复 Apache modphp 两个严重 RCE（BC / THN） | 80 | 未认证可远程执行代码 | | 13 | AI 代理「skill rotsquatting」供应链实验，48 小时 20 万次下载（THN） | 78 | 3,749 个悬空引用， Fortune 500 企业代理中招 | | 14 | 德国 BSI 借 Keenadu 后门向受害设备推送警告（BC） | 75 | 用 malware C2 通道反向通知 | | 15 | macOS securityd 将系统钥匙串主密钥交给任意进程（HN） | 70 | 研究披露，影响面待确认 | 已主动降权/排除近 5 日 Top5 重复项：Cisco ASA/FTD CVSS 10.0、AI 攻击平台清算技术债（81 台政府服务器）、Redis CI、Linux Dirty Wrap、Allstate、Hostile Harbor、Citrix NetScaler SVM、fastcore、比特币 Taproot、Bex 供应链、Kryptos Logic、M365 SoftSeal、Akira、Zotero MCP、Mitel MiCollab 等；微软 CVE（IIS2Bleed / NemesIIS 单项）按独立性规则不进入 Top5。 本次共筛选 15 条候选新闻（Hacker News 5、The Hacker News 5、Bleeping Computer 5），最高分 95 分。"
+ },
+ {
   "date": "2026-12-17",
   "url": "daily/daily_news_2026-12-17.html",
   "title": "网络安全日报 2026-12-17",
