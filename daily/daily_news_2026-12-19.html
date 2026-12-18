@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-19 | 网络安全新闻中心</title>
+<meta name="description" content="采集窗口：过去 24 小时（截至 20261219 07:00 北京时间）｜来源：Hacker News、The Hacker News、Bleeping Computer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-19">
+<meta property="og:description" content="采集窗口：过去 24 小时（截至 20261219 07:00 北京时间）｜来源：Hacker News、The Hacker News、Bleeping Computer">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-19.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-19">
+<meta name="twitter:description" content="采集窗口：过去 24 小时（截至 20261219 07:00 北京时间）｜来源：Hacker News、The Hacker News、Bleeping Computer">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-19</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 重点新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<blockquote>
+<p>采集窗口：过去 24 小时（截至 2026-12-19 07:00 北京时间）｜来源：Hacker News、The Hacker News、Bleeping Computer
+评分维度：严重性 &gt; 新颖性 &gt; 影响范围 &gt; 时效性（满分 100）｜补丁数据单独成章，不计入 Top5</p>
+</blockquote>
+<hr />
+<h2 id="s1">Top 5 重点新闻</h2>
+<h3 id="s2">1. ServiceNow AI Platform 严重沙箱逃逸漏洞已在补丁前遭利用（95 分）</h3>
+<ul>
+<li><strong>来源</strong>：The Hacker News（2026-12-18）</li>
+<li><strong>评分理由</strong>：未认证即可逃逸脚本沙箱执行任意代码、且厂商确认补丁前已有有限在野利用，严重性与现实威胁兼备。</li>
+<li><strong>摘要</strong>：ServiceNow 修复了 AI Platform 的三个漏洞，其中 CVE-2026-138442（CVSS 9.3）为沙箱逃逸缺陷，可让未认证用户绕过脚本沙箱限制在实例上执行任意代码。公司称"在修复前检测到有限利用"，已直接通知受影响客户，但未披露攻击起始时间与受影响组织数量。托管实例已由 ServiceNow 完成更新，Zurich/Australia/Brazil 各产品线自托管客户须尽快升级至对应补丁版本。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</li>
+</ul>
+<h3 id="s3">2. 英国税务局 HMRC 被黑，850 万人数据被窃却从未告知当事人（94 分）</h3>
+<ul>
+<li><strong>来源</strong>：Hacker News / The Record（2026-12-18，HN 290 分当日最热安全话题）</li>
+<li><strong>评分理由</strong>：影响 850 万人的大规模数据泄露叠加监管机构正式谴责，且六个已知漏洞长期未修复，影响范围与治理缺失双重突出。</li>
+<li><strong>摘要</strong>：英国信息专员办公室（ICO）12 月 18 日谴责 HMRC 未及时修补 Oracle WebLogic 漏洞 CVE-2017-10271——该机构 2023 年 3 月已知悉却判定风险"可接受"，五个月后攻击者借此入侵并多次窃取数据，直至 2024 年 1 月才由 NCSC 告知。被盗数据来自呼叫中心记录，包含 850 万人的姓名、地址及联系时间，但至今未通知当事人；HMRC 承认 ICO 全部结论，称正在淘汰老旧系统。</li>
+<li><strong>原文链接</strong>：https://therecord.media/british-tax-agency-hacked-and-never-told-victims</li>
+</ul>
+<h3 id="s4">3. LiteLLM 代理五大缺陷可致管理员接管与 AI 供应商密钥窃取（93 分）</h3>
+<ul>
+<li><strong>来源</strong>：The Hacker News（2026-12-18）</li>
+<li><strong>评分理由</strong>：AI 网关集中托管全部供应商密钥，一枚普通虚拟密钥即可提权至完全控制，新颖性和连锁影响突出；此前同类 SQL 注入漏洞曾在披露 36 小时内被在野利用。</li>
+<li><strong>摘要</strong>：LiteLLM 维护者披露五个安全公告，其中两项为严重级（CVSS 9.9 和 9.8）。攻击者仅凭任意有效虚拟密钥，即可利用 Content-Type 大小写差异让认证与路由对请求体解析不一致，将请求指向自建服务器从而窃取供应商 API 密钥，并读取主密钥、数据库 URL 与云凭证；另一条路径通过支出日志注入创建管理员账户。修复版本为 1.108.33、1.112.9、1.113.7、1.114.1，Vero Security 已公布可将 9.9 缺陷串联至编码代理 RCE 的概念验证。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html</li>
+</ul>
+<h3 id="s5">4. 1Password 入侵源头曝光：假面试植入恶意代码窃取客户账户数据（91 分）</h3>
+<ul>
+<li><strong>来源</strong>：Bleeping Computer（2026-12-18）</li>
+<li><strong>评分理由</strong>：以假招聘编程测试为跳板、借 AI 编码工具痕迹在 21 分钟内完成三次未审查部署，攻击手法新颖且波及知名密码管理器客户数据。</li>
+<li><strong>摘要</strong>：1Password 发布根因报告称，攻击者通过 LinkedIn 假招聘者向一名开发者发送含恶意代码的编程练习，11 月 14 日在其个人电脑运行后，经既有 SSH 连接窃取内部 GitHub 令牌。11 月 19 日攻击者将未审查提交打上发布标签，流水线在 21 分钟内三次部署恶意版本，下载了美国区 users 与 file_references 表的客户账户记录（含姓名、邮箱、SRP 参数及邀请令牌）。公司确认加密保险库及保护密钥未被访问，加拿大、欧洲等区账户未受影响，受影响客户通知已于 12 月 1 日完成。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</li>
+</ul>
+<h3 id="s6">5. SonicWall 警告 SMA1000 关键认证绕过漏洞遭定向攻击（90 分）</h3>
+<ul>
+<li><strong>来源</strong>：Bleeping Computer（2026-12-18）</li>
+<li><strong>评分理由</strong>：CVSS 9.8 未认证认证绕过已出现疑似在野利用，且该设备线 2026 年多次被零日攻陷并关联勒索软件，边缘网关风险集中。</li>
+<li><strong>摘要</strong>：SonicWall 警告攻击者正针对 SMA 1000 系列（6210/7210/8200v）管理控制台 REST API 的认证绕过漏洞 CVE-2026-152654（CVSS 9.8）发动攻击。若管理界面与 SSH 可达，远程未认证攻击者可劫持底层操作系统；公司称已发现"疑似利用尝试"，但客户系统受影响尚未确认。修复固件为 12.4.3-04052 及以上，Shadowserver 当前追踪到近 400 台暴露在外的 SMA1000；该系列产品今年已多次被零日攻陷并植入自定义恶意软件。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</li>
+</ul>
+<hr />
+<h2 id="s7">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题</th>
+<th>来源</th>
+<th>评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>ServiceNow AI Platform 沙箱逃逸 CVE-2026-138442 在野利用</td>
+<td>THN</td>
+<td>95</td>
+</tr>
+<tr>
+<td>2</td>
+<td>HMRC 被黑 850 万人数据被窃未告知</td>
+<td>HN</td>
+<td>94</td>
+</tr>
+<tr>
+<td>3</td>
+<td>LiteLLM 五大缺陷管理员接管与密钥窃取</td>
+<td>THN</td>
+<td>93</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1Password 假面试入侵根因报告</td>
+<td>BC</td>
+<td>91</td>
+</tr>
+<tr>
+<td>5</td>
+<td>SonicWall SMA1000 CVE-2026-152654 疑似在野利用</td>
+<td>BC</td>
+<td>90</td>
+</tr>
+<tr>
+<td>6</td>
+<td>伊朗黑客假冒 Atlantic Council/CBS News 投递 DotNetAgent 后门</td>
+<td>THN</td>
+<td>88</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Deloitte 近 39 万员工工资数据泄露</td>
+<td>BC</td>
+<td>88</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Apache Traffic Server 修复 39 漏洞含 2 个 CVSS 10.0</td>
+<td>THN</td>
+<td>87</td>
+</tr>
+<tr>
+<td>9</td>
+<td>SUOMIRAT Rust 后门具备蠕虫能力经 ClickFix 投递</td>
+<td>THN</td>
+<td>86</td>
+</tr>
+<tr>
+<td>10</td>
+<td>CISA 将 21 个在野利用漏洞纳入 KEV（PingAM/Barracuda/Drupal）</td>
+<td>THN</td>
+<td>85</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Booking.com 第三方身份验证商泄露证件数据</td>
+<td>BC</td>
+<td>84</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Artex "即插即用" AI 攻击工具被犯罪分子滥用</td>
+<td>HN</td>
+<td>83</td>
+</tr>
+<tr>
+<td>13</td>
+<td>比利时税务机关遭攻击 60 万人个人数据被窃</td>
+<td>HN</td>
+<td>82</td>
+</tr>
+<tr>
+<td>14</td>
+<td>FreshBooks 因安全威胁下线超 24 小时</td>
+<td>BC</td>
+<td>82</td>
+</tr>
+<tr>
+<td>15</td>
+<td>GitHub Apps 现信任 Actions 工作流作为凭证</td>
+<td>HN</td>
+<td>78</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>说明：近 5 日 Top5 已报道的 Redis CI 入侵、Barracuda ESG CVE-2026-151754、Node.js CVE-2026-143945、Mitel MiCollab、Candiru 微信零点击等主题已主动降权/排除；微软 CVE 单项按独立性规则不进入 Top5。</p>
+</blockquote>
+<hr />
+<p>本次共筛选 15 条新闻，最高分 95 分。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-18.html">← 前一天 2026-12-18</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>

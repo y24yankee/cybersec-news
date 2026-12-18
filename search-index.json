@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-19",
+  "url": "daily/daily_news_2026-12-19.html",
+  "title": "网络安全日报 2026-12-19",
+  "score": 95,
+  "cves": [
+   "CVE-2017-10271",
+   "CVE-2026-138442",
+   "CVE-2026-143945",
+   "CVE-2026-151754",
+   "CVE-2026-152654"
+  ],
+  "summary": "采集窗口：过去 24 小时（截至 20261219 07:00 北京时间）｜来源：Hacker News、The Hacker News、Bleeping Computer",
+  "text": "采集窗口：过去 24 小时（截至 20261219 07:00 北京时间）｜来源：Hacker News、The Hacker News、Bleeping Computer 评分维度：严重性  新颖性  影响范围  时效性（满分 100）｜补丁数据单独成章，不计入 Top5 来源：The Hacker News（20261218） 评分理由：未认证即可逃逸脚本沙箱执行任意代码、且厂商确认补丁前已有有限在野利用，严重性与现实威胁兼备。 摘要：ServiceNow 修复了 AI Platform 的三个漏洞，其中 CVE2026138442（CVSS 9.3）为沙箱逃逸缺陷，可让未认证用户绕过脚本沙箱限制在实例上执行任意代码。公司称\"在修复前检测到有限利用\"，已直接通知受影响客户，但未披露攻击起始时间与受影响组织数量。托管实例已由 ServiceNow 完成更新，Zurich/Australia/Brazil 各产品线自托管客户须尽快升级至对应补丁版本。 原文链接：https://thehackernews.com/2026/12/criticalservicenowaiplatformbug.html 来源：Hacker News / The Record（20261218，HN 290 分当日最热安全话题） 评分理由：影响 850 万人的大规模数据泄露叠加监管机构正式谴责，且六个已知漏洞长期未修复，影响范围与治理缺失双重突出。 摘要：英国信息专员办公室（ICO）12 月 18 日谴责 HMRC 未及时修补 Oracle WebLogic 漏洞 CVE201710271——该机构 2023 年 3 月已知悉却判定风险\"可接受\"，五个月后攻击者借此入侵并多次窃取数据，直至 2024 年 1 月才由 NCSC 告知。被盗数据来自呼叫中心记录，包含 850 万人的姓名、地址及联系时间，但至今未通知当事人；HMRC 承认 ICO 全部结论，称正在淘汰老旧系统。 原文链接：https://therecord.media/britishtaxagencyhackedandnevertoldvictims 来源：The Hacker News（20261218） 评分理由：AI 网关集中托管全部供应商密钥，一枚普通虚拟密钥即可提权至完全控制，新颖性和连锁影响突出；此前同类 SQL 注入漏洞曾在披露 36 小时内被在野利用。 摘要：LiteLLM 维护者披露五个安全公告，其中两项为严重级（CVSS 9.9 和 9.8）。攻击者仅凭任意有效虚拟密钥，即可利用 ContentType 大小写差异让认证与路由对请求体解析不一致，将请求指向自建服务器从而窃取供应商 API 密钥，并读取主密钥、数据库 URL 与云凭证；另一条路径通过支出日志注入创建管理员账户。修复版本为 1.108.33、1.112.9、1.113.7、1.114.1，Vero Security 已公布可将 9.9 缺陷串联至编码代理 RCE 的概念验证。 原文链接：https://thehackernews.com/2026/12/criticallitellmproxyflawsenable.html 来源：Bleeping Computer（20261218） 评分理由：以假招聘编程测试为跳板、借 AI 编码工具痕迹在 21 分钟内完成三次未审查部署，攻击手法新颖且波及知名密码管理器客户数据。 摘要：1Password 发布根因报告称，攻击者通过 LinkedIn 假招聘者向一名开发者发送含恶意代码的编程练习，11 月 14 日在其个人电脑运行后，经既有 SSH 连接窃取内部 GitHub 令牌。11 月 19 日攻击者将未审查提交打上发布标签，流水线在 21 分钟内三次部署恶意版本，下载了美国区 users 与 filereferences 表的客户账户记录（含姓名、邮箱、SRP 参数及邀请令牌）。公司确认加密保险库及保护密钥未被访问，加拿大、欧洲等区账户未受影响，受影响客户通知已于 12 月 1 日完成。 原文链接：https://www.bleepingcomputer.com/news/security/1passwordlinksnovembersecuritybreachtofakejobinterview/ 来源：Bleeping Computer（20261218） 评分理由：CVSS 9.8 未认证认证绕过已出现疑似在野利用，且该设备线 2026 年多次被零日攻陷并关联勒索软件，边缘网关风险集中。 摘要：SonicWall 警告攻击者正针对 SMA 1000 系列（6210/7210/8200v）管理控制台 REST API 的认证绕过漏洞 CVE2026152654（CVSS 9.8）发动攻击。若管理界面与 SSH 可达，远程未认证攻击者可劫持底层操作系统；公司称已发现\"疑似利用尝试\"，但客户系统受影响尚未确认。修复固件为 12.4.304052 及以上，Shadowserver 当前追踪到近 400 台暴露在外的 SMA1000；该系列产品今年已多次被零日攻陷并植入自定义恶意软件。 原文链接：https://www.bleepingcomputer.com/news/security/sonicwallwarnsofcriticalsma1000flawtargetedinattacks/ |  | 标题 | 来源 | 评分 | ||||| | 1 | ServiceNow AI Platform 沙箱逃逸 CVE2026138442 在野利用 | THN | 95 | | 2 | HMRC 被黑 850 万人数据被窃未告知 | HN | 94 | | 3 | LiteLLM 五大缺陷管理员接管与密钥窃取 | THN | 93 | | 4 | 1Password 假面试入侵根因报告 | BC | 91 | | 5 | SonicWall SMA1000 CVE2026152654 疑似在野利用 | BC | 90 | | 6 | 伊朗黑客假冒 Atlantic Council/CBS News 投递 DotNetAgent 后门 | THN | 88 | | 7 | Deloitte 近 39 万员工工资数据泄露 | BC | 88 | | 8 | Apache Traffic Server 修复 39 漏洞含 2 个 CVSS 10.0 | THN | 87 | | 9 | SUOMIRAT Rust 后门具备蠕虫能力经 ClickFix 投递 | THN | 86 | | 10 | CISA 将 21 个在野利用漏洞纳入 KEV（PingAM/Barracuda/Drupal） | THN | 85 | | 11 | Booking.com 第三方身份验证商泄露证件数据 | BC | 84 | | 12 | Artex \"即插即用\" AI 攻击工具被犯罪分子滥用 | HN | 83 | | 13 | 比利时税务机关遭攻击 60 万人个人数据被窃 | HN | 82 | | 14 | FreshBooks 因安全威胁下线超 24 小时 | BC | 82 | | 15 | GitHub Apps 现信任 Actions 工作流作为凭证 | HN | 78 | 说明：近 5 日 Top5 已报道的 Redis CI 入侵、Barracuda ESG CVE2026151754、Node.js CVE2026143945、Mitel MiCollab、Candiru 微信零点击等主题已主动降权/排除；微软 CVE 单项按独立性规则不进入 Top5。 本次共筛选 15 条新闻，最高分 95 分。"
+ },
+ {
   "date": "2026-12-18",
   "url": "daily/daily_news_2026-12-18.html",
   "title": "网络安全日报 2026-12-18",
