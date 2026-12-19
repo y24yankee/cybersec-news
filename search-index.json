@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-20",
+  "url": "daily/daily_news_2026-12-20.html",
+  "title": "网络安全日报 2026-12-20",
+  "score": 92,
+  "cves": [
+   "CVE-2026-152070",
+   "CVE-2026-152079",
+   "CVE-2026-98432"
+  ],
+  "summary": "检索窗口：过去 24 小时（20261219）｜来源：Hacker News、The Hacker News、Bleeping Computer",
+  "text": "检索窗口：过去 24 小时（20261219）｜来源：Hacker News、The Hacker News、Bleeping Computer 评分标准：严重性  新颖性  影响范围  时效性（满分 100）。补丁严重级别数据不计入新闻评分、不进入 Top5。 评分：92 分 来源： Bleeping Computer 摘要： 威胁行为者在 OpenAI Codex、Anthropic Claude Code、Bambu Studio、v2rayN 等项目的 Bug 报告下，用针对该 Bug 定制的\"我也遇到了、这样修复就好了\"回复诱导开发者粘贴一行 PowerShell 命令。该命令从分片拼出的 syslog[.]sbs 域名内存加载 runtime.exe（伪装成 Sysinternals WinObj），最终载荷尚未确定；研究员共发现 36 个账号发布的 50 条恶意评论、涉及 45 个仓库，至少一名 bug 提交者已执行。回复内容高度个性化，疑似 AI 生成。 原文链接： https://www.bleepingcomputer.com/news/security/fakefixesinopenaicodexclaudecodegithubissuespushmalware/ 评分理由：  AI 定制化的供应链社工手法新颖，命中开发者生态且已有真实受害者，波及 45 个仓库影响面广。 评分：90 分 来源： The Hacker News 摘要： Google Project Zero 研究员 Jann Horn 演示：通过单个普通 TCP 连接（利用 RSS 分片把同一连接分散到两个 CPU 核）即可触发 CVE202698432 的 IPv4 选项 useafterfree 竞态，无需开启 Multipath TCP。该漏洞自内核 4.4 起存在、CVSS 9.8，虽然 10 月已修复且实验未声称可实际利用，但意味着\"关闭 MPTCP 即安全\"的假设失效，所有接收入站 IPv4 TCP 的未打补丁主机都需重新排查。 原文链接： https://thehackernews.com/2026/12/googlefindsnewwaytotrigger.html 评分理由：  9.8 分严重漏洞叠加全新的触发路径，推翻既有缓解假设，影响跨度多年的海量 Linux 主机。 评分：89 分 来源： The Hacker News 摘要： CISA 于 12 月 18 日将 CVE2026152070（授权缺陷）与 CVE2026152079（OS 命令注入）纳入已知利用漏洞目录，两者均为 CVSS 8.8、可致本地提权，影响 cPanel/WHM 版 Acronis Backup 插件 1.9.3.1039 之前的版本，加拿大网络安全中心确认已在野利用。这是该产品自 9 月以来第 4 个进入 KEV 的漏洞；1.9.4 分支用户需临时降级到 1.9.3 HF5/HF6 打补丁。 原文链接： https://thehackernews.com/2026/12/hackersexploittwoacronisbackup.html 评分理由：  已被在野利用且进入 KEV，直接威胁大量 Linux 托管服务器的租户隔离边界。 评分：88 分 来源： The Hacker News 摘要： 研究员 Hussein Saleh 发现五款冒充 Meta Muse 的 iOS 应用通过苹果审核后，靠远程配置切换为真实 Facebook 登录页，在 App 内浏览器窗口截获会话令牌——由于令牌在真实登录完成、2FA 已消耗后生成，攻击者无需密码即可登录并接管用户的主页、广告账户及关联的 Instagram/WhatsApp。这些应用共用 supporturl.fly.dev 后端，指向一个工业化钓鱼服务，目前已被下架。 原文链接： https://thehackernews.com/2026/12/fivefakemetamuseappsonapplesapp.html 评分理由：  绕过 App Store 审核与 2FA 的会话劫持手法新颖，威胁面覆盖普通用户与企业广告资产。 评分：87 分 来源： Bleeping Computer 摘要： 波兰最大综合能源集团 Orlen 与最大电力公用事业之一 Tauron 先后遭入侵：Orlen 部分加油站银行卡支付中断约 8 小时才恢复燃油配送；Tauron 的销售子公司 IT 系统被未授权访问，公司已暂时关闭客服业务，初步调查显示攻击者可能已获取\"大量客户\"的个人信息，并建议客户锁定 PESEL 身份号码。波兰政府称两起事件\"较为严重\"，已启动国家级危机应对机制，暂未确认两者关联或责任归属。 原文链接： https://www.bleepingcomputer.com/news/security/polishenergygiantshitbycyberattacksdisruptinggasstationsales/ 评分理由：  关键基础设施遭袭、波及能源供应与数百万客户数据，政府启动危机机制凸显影响范围。 |  | 标题 | 来源 | 评分 | 入Top5 | |||||| | 1 | 攻击者借 GitHub \"热心修复\" 评论投放恶意软件 | BC | 92 | ✅ | | 2 | Google 找到无需 MPTCP 触发 Linux 内核 9.8 漏洞新路径 | THN | 90 | ✅ | | 3 | Acronis 备份插件两漏洞在野利用入 CISA KEV | THN | 89 | ✅ | | 4 | 五款假冒 Meta Muse App 绕过 2FA 劫持 Facebook | THN | 88 | ✅ | | 5 | 波兰两大能源巨头遭攻击、加油站刷卡瘫痪 | BC | 87 | ✅ | | 6 | Quest Diagnostics 泄露 245 万患者健康数据 | BC | 86 | — | | 7 | 新型 Rust 后门 SUOMIRAT 借 ClickFix 传播具蠕虫能力 | THN | 86 | — | | 8 | Konami 泄露 224 万账号、600 万条运输记录（追溯至 2003 年） | BC | 85 | — | | 9 | OpenAI Skydive 计算机控制代理带来新型安全难题 | HN/Axios | 84 | — | | 10 | 攻击者利用八个 Mitel MiCollab/MiVoice 漏洞（含 Critical RCE） | THN | 84 | — | | 11 | 1Password 浏览器扩展侧信道可泄露保险库数据给任意网站 | BC | 83 | — | | 12 | Linux 内核贡献者称手机遭国家级黑客入侵 | HN/LWN | 82 | — | | 13 | 南加州警官被指用 Flock 摄像头追踪妻子两年 | HN/LA Times | 80 | — | | 14 | AI 攻击激增推动美国网络保险理赔额创纪录 | HN/FT | 78 | — | | 15 | Manifold 开源 Chicane 用 Web 诱饵防御 AI 驱动攻击 | HN | 77 | — | 说明：已主动排除近 5 日 Top5 重复项（1Password 假面试入侵、Barracuda ESG 0day、Node.js、SonicWall SMA1000、ServiceNow、LiteLLM、Cisco ASA/FTD、Redis CI、Dirty Wrap 等）；微软 CVE 单项与补丁聚合头条按独立性规则未进 Top5。第 10、11 条因与近 5 日选题（Mitel MiCollab、1Password）同源而降权。 本次共筛选 15 条新闻，最高分 92 分。"
+ },
+ {
   "date": "2026-12-19",
   "url": "daily/daily_news_2026-12-19.html",
   "title": "网络安全日报 2026-12-19",
