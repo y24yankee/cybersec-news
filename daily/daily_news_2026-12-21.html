@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-21 | 网络安全新闻中心</title>
+<meta name="description" content="采集窗口：过去 24 小时（北京时间 1220 07:00 至 1221 07:00）。当日为周日，三源新增量整体偏低；The Hacker News 在过去 24 小时内无新文章（最新一批为 1219，多数已在此前日报覆盖），故其候选取自 1218～1219 尚未进入 Top5 的条目。所有条目均已核验原文或交叉报道">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-21">
+<meta property="og:description" content="采集窗口：过去 24 小时（北京时间 1220 07:00 至 1221 07:00）。当日为周日，三源新增量整体偏低；The Hacker News 在过去 24 小时内无新文章（最新一批为 1219，多数已在此前日报覆盖），故其候选取自 1218～1219 尚未进入 Top5 的条目。所有条目均已核验原文或交叉报道">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-21.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-21">
+<meta name="twitter:description" content="采集窗口：过去 24 小时（北京时间 1220 07:00 至 1221 07:00）。当日为周日，三源新增量整体偏低；The Hacker News 在过去 24 小时内无新文章（最新一批为 1219，多数已在此前日报覆盖），故其候选取自 1218～1219 尚未进入 Top5 的条目。所有条目均已核验原文或交叉报道">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-21</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<blockquote>
+<p>采集窗口：过去 24 小时（北京时间 12-20 07:00 至 12-21 07:00）。当日为周日，三源新增量整体偏低；The Hacker News 在过去 24 小时内无新文章（最新一批为 12-19，多数已在此前日报覆盖），故其候选取自 12-18～12-19 尚未进入 Top5 的条目。所有条目均已核验原文或交叉报道，并主动排除近 5 日 Top5 重复选题。</p>
+</blockquote>
+<h2 id="s1">Top 5 新闻</h2>
+<h3 id="s2">1. macOS syslogd 存在 UID 欺骗提权漏洞，普通进程可无提示写入任意文件并拿到 root</h3>
+<ul>
+<li><strong>评分：92</strong> — 全版本 macOS（10.13 至 27.2）受影响，本地提权到 root 且无需任何用户确认，UID 欺骗手法新颖，仅在 macOS 27.3 修复。</li>
+<li><strong>来源：</strong> Hacker News（seriot.ch 安全研究）</li>
+<li><strong>摘要：</strong> 研究员 Nicolas Seriot 披露，任何标准用户进程都可通过构造带伪造 <code>UID 0</code> 的 ASL 控制消息，诱导 root 日志守护进程 <code>syslogd</code> 向任意路径写入任意内容——利用点是 <code>syslogd</code> 从消息而非 Mach 审计令牌读取 UID，且键值查找只取首个匹配值。攻击者可短暂写入 <code>/etc/sudoers.d</code> 规则获得免密 root shell，App Sandbox 无法阻止。漏洞以 <code>CVE-2026-113929</code> 于 2026-12-14 修复，PoC 已公开。</li>
+<li><strong>原文链接：</strong> https://seriot.ch/security/macos_syslogd.html</li>
+</ul>
+<h3 id="s3">2. Lavazza 等数百个可信网站被植入 iPhone 零点击漏洞利用套件，窃取钥匙串与加密钱包</h3>
+<ul>
+<li><strong>评分：90</strong> — 零点击、无需下载即可攻击 iPhone，针对 iOS 18 及更早版本，覆盖 Lavazza 32 个国家站点并扩散至更多电商站，Zimperium 统计相关基础设施涉及 416 个网站。</li>
+<li><strong>来源：</strong> Hacker News（Scott Helme 发现 / Zimperium 研究）</li>
+<li><strong>摘要：</strong> 研究员 Scott Helme 于 12-19 发现 32 个 Lavazza 国家站点页面被注入第三方脚本，从 <code>lubodomdlya[.]com</code> 加载名为 "God's Seagull" 的 iOS 漏洞利用套件，内含 Coruna、DarkSword 载荷，静态分析显示其目标是 iOS 钥匙串及 MetaMask、Phantom、Coinbase Wallet、Exodus 等加密货币钱包。访问者无需点击或下载，脚本按设备 iOS 版本选择攻击链；12-20 该脚本又在 Vijay Sales、RaceTopPrint 等站点被发现。</li>
+<li><strong>原文链接：</strong> https://news.ycombinator.com/item?id=50978356</li>
+</ul>
+<h3 id="s4">3. 键盘厂商 Keychron 官网下载链接遭篡改，连续 5 天向用户投放恶意软件</h3>
+<ul>
+<li><strong>评分：86</strong> — 官方信任的分发渠道被劫持，供应链攻击影响面广，涉及固件刷写工具 QMK Toolbox，响应时间窗口长达 5 天且厂商未发布正式公告。</li>
+<li><strong>来源：</strong> Hacker News / Notebookcheck</li>
+<li><strong>摘要：</strong> Keychron 确认其官网 Launcher 提供的 Assist 与 QMK Toolbox 下载链接在 2026-12-05 至 12-09 期间被篡改，非正版安装包可能携带名为 <code>twake.exe</code> 的恶意程序，样本在 VirusTotal 被标记为恶意软件。事件由 Reddit 用户发现下载被安全工具拦截后才获得官方账号回应，Keychron 已公布正版与篡改版本的 SHA-256 哈希供用户比对，但未说明链接如何被攻陷，也未披露受影响人数。本月内 G.Skill 官网也发生过类似下载链接投毒。</li>
+<li><strong>原文链接：</strong> https://www.notebookcheck.net/Popular-keyboard-brand-issues-malware-warning-over-hijacked-official-download-links.1484078.0.html</li>
+</ul>
+<h3 id="s5">4. 俄罗斯背景黑客因攻击美国油气行业 ICS/SCADA 系统被判 100 个月监禁</h3>
+<ul>
+<li><strong>评分：84</strong> — 国家级背景组织攻击关键基础设施，涉及可导致火灾、爆炸与人员伤亡的意图，是罕见的成功定罪案例，时效性为当日。</li>
+<li><strong>来源：</strong> Bleeping Computer</li>
+<li><strong>摘要：</strong> 美国司法部通报，Artem Vladimirovich Revenskii（网名 "Digit"/"Digits"）因与俄政府支持的黑客组织 Sector16 合作，于 2025 年 2 至 10 月攻击美国及欧洲油气设施的工控系统（ICS/SCADA），被判 100 个月监禁。检方称其曾资助该组织并协助商业化，在推介材料中宣称可造成火灾、爆炸乃至人员伤亡；该组织在美国入侵了 4 至 7 套 SCADA 系统，包括北达科他州一处油气设施，并曾试图对乌克兰一处天然气设施造成至少 60 万美元损失。他还涉用窃取的凭证实施酒店预订欺诈。</li>
+<li><strong>原文链接：</strong> https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</li>
+</ul>
+<h3 id="s6">5. 印度马哈拉施特拉银行 OTP 系统遭入侵，约 9.25 亿卢比被盗</h3>
+<ul>
+<li><strong>评分：82</strong> — 针对银行认证链路的攻击造成约 9.25 亿卢比（约 1,100 万美元）实际资金损失，影响面大且属当日披露。</li>
+<li><strong>来源：</strong> Hacker News / Indian Express</li>
+<li><strong>摘要：</strong> 攻击者入侵印度马哈拉施特拉银行（Bank of Maharashtra）的 OTP 系统后实施诈骗，窃走约 9.25 亿卢比资金。该事件与银行方面披露的一起网络安全事件相关，暴露出短信一次性密码认证环节在资金转账场景中的薄弱环节。银行与执法部门正在调查，具体入侵路径与追赃情况尚待进一步披露。</li>
+<li><strong>原文链接：</strong> https://indianexpress.com/article/cities/pune/cyber-attack-bank-of-maharashtra-otp-system-hacked-bcci-mukhya-mantri-gram-sadak-yojana-11013166/</li>
+</ul>
+<h2 id="s7">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">#</th>
+<th>标题</th>
+<th>来源</th>
+<th style="text-align: right;">评分</th>
+<th style="text-align: center;">入Top5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>macOS syslogd UID 欺骗 root 提权（CVE-2026-113929）</td>
+<td>HN</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>Lavazza 等数百网站植入 iPhone 零点击漏洞套件</td>
+<td>HN</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>Keychron 官网下载链接被篡改投放恶意软件</td>
+<td>HN</td>
+<td style="text-align: right;">86</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>俄背景黑客攻击美国油气 ICS 被判 100 个月</td>
+<td>BC</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>印度马哈拉施特拉银行 OTP 系统被黑、损失 9.25 亿卢比</td>
+<td>HN</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>SUOMIRAT：Rust 编写、具蠕虫能力的新后门借 ClickFix 传播</td>
+<td>THN</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td>17 年历史的 macOS <code>install -C</code> bug 可令 CA 证书包"读起来为空"</td>
+<td>HN</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td>Konami 数据泄露波及 224 万账号，可追溯至 2003 年</td>
+<td>BC</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td>八个 Mitel MiCollab/MiVoice 漏洞遭在野利用</td>
+<td>THN</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td>疑似伊朗黑客伪造大西洋理事会与 CBS News 站点投递后门</td>
+<td>THN</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td>Quest Diagnostics 泄露 245 万患者健康数据</td>
+<td>BC</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td>Apache Traffic Server 修复 39 个漏洞，含两个 CVSS 10.0</td>
+<td>THN</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">13</td>
+<td>Deloitte 数据泄露暴露近 39 万名员工薪资记录</td>
+<td>BC</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">14</td>
+<td>VMware 严重漏洞可实现虚拟机逃逸与宿主机代码执行</td>
+<td>THN</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">15</td>
+<td>1Password 浏览器扩展侧信道可向任意网站泄露保险库数据</td>
+<td>BC</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: center;">—</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>评分口径：严重性 &gt; 新颖性 &gt; 影响范围 &gt; 时效性。微软补丁严重级别数据不参与新闻评分、不进入 Top5。近 5 日 Top5 重复项（如 GitHub 假修复投递恶意软件、Google 触发 Linux 内核 9.8 漏洞新路径、Acronis 插件在野利用、假冒 Meta Muse App、波兰能源巨头遭攻击、TURNTAG 水系统攻击、ServiceNow、LiteLLM、SonicWall SMA1000 等）已主动降权或排除。</p>
+</blockquote>
+<p>本次共筛选 15 条新闻，最高分 92 分。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-20.html">← 前一天 2026-12-20</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>

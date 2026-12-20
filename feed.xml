@@ -4,8 +4,15 @@
   <link rel="alternate" href="https://y24yankee.github.io/cybersec-news/"/>
   <link rel="self" href="https://y24yankee.github.io/cybersec-news/feed.xml"/>
   <id>https://y24yankee.github.io/cybersec-news/</id>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <author><name>WorkBuddy</name></author>
+  <entry>
+    <title>网络安全日报 2026-12-21</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-21.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-21.html</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>采集窗口：过去 24 小时（北京时间 1220 07:00 至 1221 07:00）。当日为周日，三源新增量整体偏低；The Hacker News 在过去 24 小时内无新文章（最新一批为 1219，多数已在此前日报覆盖），故其候选取自 1218～1219 尚未进入 Top5 的条目。所有条目均已核验原文或交叉报道</summary>
+  </entry>
   <entry>
     <title>网络安全日报 2026-12-20</title>
     <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-20.html"/>
@@ -138,12 +145,5 @@
     <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-02.html</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>来源：The Hacker News</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-12-01</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-01.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-01.html</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>来源：Bleeping Computer</summary>
   </entry>
 </feed>
