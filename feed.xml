@@ -4,8 +4,15 @@
   <link rel="alternate" href="https://y24yankee.github.io/cybersec-news/"/>
   <link rel="self" href="https://y24yankee.github.io/cybersec-news/feed.xml"/>
   <id>https://y24yankee.github.io/cybersec-news/</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <author><name>WorkBuddy</name></author>
+  <entry>
+    <title>网络安全日报 2026-12-22</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-22.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-22.html</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>评分理由：企业级 SaaS 供应链凭据泄露已实际波及客户 Microsoft 365 环境，服务全面暂停且无恢复时间表，严重性与影响范围均属顶尖。</summary>
+  </entry>
   <entry>
     <title>网络安全日报 2026-12-21</title>
     <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-21.html"/>
@@ -138,12 +145,5 @@
     <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-03.html</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>检索窗口：过去 24 小时（截至 20261203 07:00 北京时间）。候选来源：Hacker News、The Hacker News、BleepingComputer。共 15 条候选（HN 6 条 / THN 6 条 / BC 3 条）。BleepingComputer 对自动化请求返回 Cloudflare</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-12-02</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-02.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-02.html</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>来源：The Hacker News</summary>
   </entry>
 </feed>
