@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-23 | 网络安全新闻中心</title>
+<meta name="description" content="评分理由：攻击者利用微软委托管理权限与临时访问通行证绕过 MFA，直接触及下游 53 家合作伙伴及终端客户的 Microsoft 365/Entra ID 租户，供应链影响面与持久性风险极高。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-23">
+<meta property="og:description" content="评分理由：攻击者利用微软委托管理权限与临时访问通行证绕过 MFA，直接触及下游 53 家合作伙伴及终端客户的 Microsoft 365/Entra ID 租户，供应链影响面与持久性风险极高。">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-23.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-23">
+<meta name="twitter:description" content="评分理由：攻击者利用微软委托管理权限与临时访问通行证绕过 MFA，直接触及下游 53 家合作伙伴及终端客户的 Microsoft 365/Entra ID 租户，供应链影响面与持久性风险极高。">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-23</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 网络安全新闻</a></li>
+<li><a href="#s7">全部候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">Top 5 网络安全新闻</h2>
+<h3 id="s2">1. 澳洲最大科技分销商 Dicker Data 微软 CSP 管理环境被入侵，TAP 绕过 MFA 波及 62 个租户</h3>
+<ul>
+<li><strong>评分</strong>：96 分</li>
+<li><strong>评分理由</strong>：攻击者利用微软委托管理权限与临时访问通行证绕过 MFA，直接触及下游 53 家合作伙伴及终端客户的 Microsoft 365/Entra ID 租户，供应链影响面与持久性风险极高。</li>
+<li><strong>来源</strong>：Bleeping Computer（2026-12-22）</li>
+<li><strong>摘要</strong>：Dicker Data 确认攻击者于 12 月 19–20 日使用窃取的凭据登录其 Microsoft Cloud Solution Provider（CSP）管理环境，并借「临时访问通行证（Temporary Access Pass）」绕过各租户强制启用的 MFA，进而利用委派管理员权限在受影响租户中创建用户、赋予管理员权限、重置密码。事件涉及 62 个由 53 家合作伙伴管理的租户，攻击者可能已通过流氓管理员账户或应用注册建立持久化访问。公司已吊销会话、轮换凭据、暂停 TAP 创建并发布 IoC（含 <code>38.179.74.0/24</code>、<code>149.126.93.0/24</code>、<code>154.64.155.0/24</code> 等 IP 及 <code>zz</code>/<code>zed</code>/<code>gdapops</code> 开头用户名），建议所有合作伙伴审计租户。值得注意的是，这些 IoC 与同日 ClickDimensions 应用密钥滥用事件高度重合，疑似同一攻击团伙。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</li>
+</ul>
+<h3 id="s3">2. 美国邮政 USPS 确认遭网络攻击，勒索团伙 The Cabal 宣称窃取客户、员工与财务数据</h3>
+<ul>
+<li><strong>评分</strong>：94 分</li>
+<li><strong>评分理由</strong>：美国联邦关键基础设施在圣诞配送高峰遭入侵并被数据勒索，声称泄露含约 5,700 条明文密码的凭据，影响范围与时效性突出。</li>
+<li><strong>来源</strong>：Bleeping Computer（2026-12-22）</li>
+<li><strong>摘要</strong>：USPS 向 BleepingComputer 证实已发现并处置一起安全事件，称事件已得到控制、系统保持运行，目前「没有迹象显示针对邮政企业范围的大规模攻击」，但未确认是否有数据被盗。新晋勒索团伙 The Cabal 于 12 月 19 日将 USPS 列上勒索站点，宣称窃取了客户记录、地址、员工名录、邮资交易、支票付款记录及数千条用户凭据（其中约 5,700 条为明文密码），并索要赎金以换取 7.7 MB 样本档案。该团伙近期还宣称对 DoorDash（约 2.74 亿邮箱）与雀巢（约 100 万邮箱）事件负责；尚不清楚 USPS 事件是否与近期针对美国政府机构的 AI 驱动攻击浪潮相关。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</li>
+</ul>
+<h3 id="s4">3. Apple 修复疑似已在定向攻击中利用的 iPhone 零日漏洞（CVE-2026-145459）</h3>
+<ul>
+<li><strong>评分</strong>：93 分</li>
+<li><strong>评分理由</strong>：已被用于「极其精密」定向攻击的 MobileBackup 零日，由 Citizen Lab 研究员发现，高度指向雇佣军间谍软件，且同批修复了另一处 BoringSSL 证书校验高危漏洞。</li>
+<li><strong>来源</strong>：The Hacker News（2026-12-22）</li>
+<li><strong>摘要</strong>：Apple 发布 iOS/iPadOS 27.3.1 等全平台更新，修复 CVE-2026-145459（CVSS 7.0）：MobileBackup 处理恶意构造的 SQLite 数据库时可导致任意代码执行，Apple 承认该漏洞「可能已在针对特定个人的极其精密攻击中被利用」，发现者为 OpenAI 的 Maddie Stone 与多伦多大学 Citizen Lab 的 Bill Marczak，暗示可能与针对民间社会的商业间谍软件有关。同批还修复了导致 Private Relay 开启时泄露 IP 的 WebKit 漏洞 CVE-2026-145443，以及被研究员形容为「影响堪比 Goto Fail、自 2018 年起潜伏」的 BoringSSL 证书校验缺陷 CVE-2026-114015（CVSS 8.1，可致中间人劫持）。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</li>
+</ul>
+<h3 id="s5">4. W3C 通过公开 HTML Validator 严重漏洞（CVSS 9.8）遭入侵，账户密码哈希与员工邮箱被窃</h3>
+<ul>
+<li><strong>评分</strong>：92 分</li>
+<li><strong>评分理由</strong>：公开免认证 RCE 漏洞（GHSA-h42g-x9f9-rgvr，CVSS 9.8）被实际利用攻入互联网标准组织内网并潜伏 32 小时，且所有自托管 Nu HTML Checker 实例均面临同类风险。</li>
+<li><strong>来源</strong>：The Hacker News（2026-12-22）</li>
+<li><strong>摘要</strong>：万维网联盟（W3C）披露，攻击者上周借其公开 HTML Validator 背后的 Nu HTML Checker 漏洞（GHSA-h42g-x9f9-rgvr，CVSS 9.8，无需登录即可通过 Schematron 调用 Saxon 的 Java 扩展执行系统命令）攻入内网，利用沿途发现的 SSH 密钥与系统密码横向移动，在内部活动 32 小时后被发现切断。攻击者复制了账户密码哈希目录，读取或复制了多名员工与董事会邮箱，成员记录、内部文档、源码与配置系统均在其可达范围内；W3C 已重置所有账户密码并更换全部系统凭据，验证服务及另外 5 项检查服务仍离线。维护者已发布 26.12.22 修复版（移除 Schematron 支持与 Saxon 依赖），呼吁所有自托管实例升级并排查入侵迹象。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</li>
+</ul>
+<h3 id="s6">5. PyMilvus 官方发布流程遭滥用，PyPI 短暂投放云与 AI 开发者凭据窃取器</h3>
+<ul>
+<li><strong>评分</strong>：90 分</li>
+<li><strong>评分理由</strong>：借项目自有 CI 合并机器人与 PyPI Trusted Publishing 机制投毒，精准瞄准云凭证及 Claude Code、Gemini CLI 等 AI 开发工具凭据，供应链攻击手法新颖且针对当前热点生态。</li>
+<li><strong>来源</strong>：The Hacker News（2026-12-22）</li>
+<li><strong>摘要</strong>：Milvus 向量数据库官方 Python SDK PyMilvus 的 3.0.6 版本于 12 月 22 日在 PyPI 上线约 30 分钟后被移除。溯源显示攻击源自项目 GitHub 自动化账号 <code>sre-ci-robot</code> 的一次提交，在 <code>pymilvus/__init__.py</code> 中伪装成「模块初始化更新」加入 160 余行代码，借现有发布工作流与 Trusted Publishing 机制上传恶意包。载荷在 <code>import pymilvus</code> 时自动运行，目标是云凭据、源码仓库令牌、环境变量及 Claude Code、Gemini CLI、OpenCode、OpenClaw 的认证材料；因凭据收集逻辑存在 bug，代码在发送前崩溃，未实际外泄数据。安全版本为 3.0.5，建议用户核对依赖清单、重建环境并轮换可能暴露的凭据。同日 SafeDep 还披露 Open Interpreter 的 CI 被以类似手法窃取 22 项密钥。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</li>
+</ul>
+<hr />
+<h2 id="s7">全部候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>来源</th>
+<th>标题</th>
+<th>评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>BC</td>
+<td>Dicker Data 微软 CSP 环境被入侵，TAP 绕过 MFA 波及 62 租户</td>
+<td>96</td>
+</tr>
+<tr>
+<td>2</td>
+<td>BC</td>
+<td>USPS 确认遭网络攻击，The Cabal 宣称窃取客户与员工数据</td>
+<td>94</td>
+</tr>
+<tr>
+<td>3</td>
+<td>THN</td>
+<td>Apple 修复疑似在定向攻击中利用的 iPhone 零日 CVE-2026-145459</td>
+<td>93</td>
+</tr>
+<tr>
+<td>4</td>
+<td>THN</td>
+<td>W3C 因 Nu HTML Checker CVSS 9.8 漏洞遭入侵，密码哈希被窃</td>
+<td>92</td>
+</tr>
+<tr>
+<td>5</td>
+<td>THN</td>
+<td>PyMilvus 3.0.6 发布管线遭滥用投放云与 AI 开发者凭据窃取器</td>
+<td>90</td>
+</tr>
+<tr>
+<td>6</td>
+<td>HN</td>
+<td>OpenWrt 25.12.7 修复 13 年历史未认证 root RCE（CVSS 9.8）</td>
+<td>89</td>
+</tr>
+<tr>
+<td>7</td>
+<td>THN</td>
+<td>ClickDimensions 因 18 个租户应用密钥遭滥用临时下线</td>
+<td>88</td>
+</tr>
+<tr>
+<td>8</td>
+<td>BC</td>
+<td>美国起诉 ShinyHunters 成员运营 BreachForums（60+ 受害企业）</td>
+<td>87</td>
+</tr>
+<tr>
+<td>9</td>
+<td>THN</td>
+<td>Demon Cookies AitM 钓鱼套件绕过 MFA 接管 M365</td>
+<td>86</td>
+</tr>
+<tr>
+<td>10</td>
+<td>HN</td>
+<td>Compiler Explorer 遭双 Linux 内核漏洞攻击，AI 辅助入侵复盘</td>
+<td>84</td>
+</tr>
+<tr>
+<td>11</td>
+<td>HN</td>
+<td>Forgejo Actions 未修补漏洞披露，Codeberg 暂停平台 Actions</td>
+<td>78</td>
+</tr>
+<tr>
+<td>12</td>
+<td>HN</td>
+<td>德国通过法案要求留存全部互联网用户连接记录 3 个月</td>
+<td>74</td>
+</tr>
+<tr>
+<td>13</td>
+<td>BC</td>
+<td>德国警方调查用 AI 智能体搭建暗网毒品平台 Prime Market 的少年</td>
+<td>72</td>
+</tr>
+<tr>
+<td>14</td>
+<td>BC</td>
+<td>Archetyp 暗网市场管理员被判 9 年监禁</td>
+<td>70</td>
+</tr>
+<tr>
+<td>15</td>
+<td>HN</td>
+<td>微软 CEO 撰文抨击前沿 AI 实验室制造网络安全危机</td>
+<td>68</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>其他核验但未入表：Anthropic/OpenAI 发布攻击性网络能力更强的新模型、Yazio 2,650 万用户数据泄露、Eurostar 数据泄露等（各来源 5 条上限或超出 24 小时窗口）。近 5 日 Top5 重复项（Ivanti 云 ITSM、skills.sh 恶意 AI 技能、Keycloak、Google Messages RCS、HMRC 8.5M、Lavazza iPhone 零点击套件等）已主动降权/排除；微软单个 CVE 与补丁聚合头条按独立性规则未进 Top5。</p>
+</blockquote>
+<hr />
+<p>本次共筛选 15 条新闻，最高分 96 分</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-22.html">← 前一天 2026-12-22</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>

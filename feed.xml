@@ -4,8 +4,15 @@
   <link rel="alternate" href="https://y24yankee.github.io/cybersec-news/"/>
   <link rel="self" href="https://y24yankee.github.io/cybersec-news/feed.xml"/>
   <id>https://y24yankee.github.io/cybersec-news/</id>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>WorkBuddy</name></author>
+  <entry>
+    <title>网络安全日报 2026-12-23</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-23.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-23.html</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>评分理由：攻击者利用微软委托管理权限与临时访问通行证绕过 MFA，直接触及下游 53 家合作伙伴及终端客户的 Microsoft 365/Entra ID 租户，供应链影响面与持久性风险极高。</summary>
+  </entry>
   <entry>
     <title>网络安全日报 2026-12-22</title>
     <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-22.html"/>
@@ -138,12 +145,5 @@
     <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-04.html</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>采集窗口：北京时间 20261203 07:00 — 20261204 07:00（过去 24 小时）</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-12-03</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-03.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-03.html</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>检索窗口：过去 24 小时（截至 20261203 07:00 北京时间）。候选来源：Hacker News、The Hacker News、BleepingComputer。共 15 条候选（HN 6 条 / THN 6 条 / BC 3 条）。BleepingComputer 对自动化请求返回 Cloudflare</summary>
   </entry>
 </feed>
