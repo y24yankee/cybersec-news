@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-24",
+  "url": "daily/daily_news_2026-12-24.html",
+  "title": "网络安全日报 2026-12-24",
+  "score": 96,
+  "cves": [
+   "CVE-2026-125812",
+   "CVE-2026-138442",
+   "CVE-2026-142621",
+   "CVE-2026-145459",
+   "CVE-2026-146388",
+   "CVE-2026-146391",
+   "CVE-2026-155101",
+   "CVE-2026-157425",
+   "CVE-2026-157519"
+  ],
+  "summary": "评分理由：agentic 攻击框架（AOF）被直接用于大规模污染可信下载源，波及 36 个域名、超 12.9 万个游戏页面与 18,792 篇帖子，且攻击者自身基础设施泄露 3,060 余个文件揭示完整作案链路，兼具新颖性与影响面。",
+  "text": "评分：96 分 评分理由：agentic 攻击框架（AOF）被直接用于大规模污染可信下载源，波及 36 个域名、超 12.9 万个游戏页面与 18,792 篇帖子，且攻击者自身基础设施泄露 3,060 余个文件揭示完整作案链路，兼具新颖性与影响面。 来源：The Hacker News（20261223） 摘要：Censys 披露，一名俄语操作者借助开源多智能体 AI 渗透框架 PentestCode，以简短俄语指令驱动 AI 代理入侵 Vimm's Lair、MyRealGames、Ziperto、Windows10Download、ETS2World 五家网站，并将下载链接替换为伪装成正规安装包的 setupinstaler.exe（远程访问木马）。具体手法包括 SQL 注入、后台授权绕过上传 WebShell、利用 WP Rocket CVE2026125812（CVSS 9.8）等；其中 Vimm's Lair 的 129,444 个游戏页面被植入跳转脚本，Ziperto 18,792 篇帖子与 Windows10Download 13,442 条软件列表被篡改，攻击者还建立数据库触发器以对抗清理。载荷会配置 Microsoft Defender 排除项、提权并标记自身为关键进程以防查杀，另确认 SoftDeluxe 与 MemuPlay 的用户账户及密码哈希被复制。 原文链接：https://thehackernews.com/2026/12/attackerusesaitohijackfivegaming.html 评分：95 分 评分理由：国家级最大银行（约 260 万客户）数字服务中断三天并触发政府应急机制、延长报税期限，与近期 AI 驱动攻击激增直接关联，现实影响与时效性极高。 来源：Hacker News / Reuters（20261223） 摘要：葡萄牙国有最大银行 Caixa Geral de Depósitos（CGD）于 12 月 20 日检测到攻击后 precautionary 关闭官网与手机银行 App，卡片支付、Multibanco ATM 与 MB WAY 仍可用；葡萄牙国家网络安全中心（CNCS）称暂未发现客户账户或数据泄露证据，但政府因数字支付受阻将报税截止日延至 12 月 24 日。12 月 22 日，葡萄牙最高网络空间安全委员会将国家网络危机办公室置于「警戒模式」（Alert Mode，三级响应中的第二级），理由为「AI 工具显著加速漏洞发现与利用，速度快于防御响应」，全国日均网络事件已超 100 起；央行行长同时建议民众预备 2–3 天现金，CNCS 警告谨防借停电/停机实施诈骗。 原文链接：https://live.euronext.com/en/financialnews/portugalputscybercrisisofficealertaidrivenattackssurge 评分：94 分 评分理由：默认允许自助注册的实例上，未认证远程攻击者可借 Unicode 大小写折叠缺陷接管最高权限 Global Owner，CVSS 9.8 且目前官方尚未公布修复版本，风险紧迫。 来源：The Hacker News（20261223） 摘要：MongoDB 披露 CVE2026155101（CVSS 3.1 9.8 / CVSS 4.0 9.3），源于密码重置功能对 Unicode 大小写字符处理不一致，使「casefold twin」账户的重置令牌可设置另一账户（含最高权限 Global Owner）的密码；两个当前稳定下载版 8.0.29 与 9.0.3 均在受影响范围内，且截至披露日官方安全公告、CVE 记录与下载页均未列出修复版本。CISA 评估称暂未发现已知在野利用，但攻击可被自动化；管理员应立即核查 mms.user.invitationOnly 注册策略并审计 PASSWORDRESET 与 PASSWORDUPDATEDAUDIT 日志。 原文链接：https://thehackernews.com/2026/12/criticalmongodbopsmanagerflawlets.html 评分：93 分 评分理由：通过 Clarip 与 TransPerfect OneLink 等合法第三方脚本投毒，绕过对目标站点的直接防护，受害者包括数字证书机构 DigiCert 与大型零售商，且已追溯出 Gap、Lowe's、Fandango 等一批历史目标。 来源：Bleeping Computer（20261223） 摘要：Sansec 溯源发现，自 6 月活跃、10 月转向供应链攻击的团伙 QuickFetch，于 12 月 21 日篡改隐私软件商 Clarip 托管的两份脚本，波及 Barnes & Noble、SparkNotes、Paper Source、Music & Arts 与 Musician's Friend；12 月 22 日又在 DigiCert 购物车中通过 TransPerfect 的 OneLink 翻译服务注入支付卡窃取器，抓取卡号、有效期、CVV 及姓名地址等，用 RSA 公钥加密后经 WebRTC 外传。通过复用 RSA 密钥、C2 与批量注册域名，Sansec 关联出 Fandango、Gap、Lowe's、Spectrum、The Children's Place 等历史受害方，并发现针对 StubHub、Samsonite、Jersey Mike's 等的攻击准备。 原文链接：https://www.bleepingcomputer.com/news/security/digicertbarnesandnoblesitescompromisedtostealcreditcards/ 评分：92 分 评分理由：单日 548 个 CVE 创近期高位，其中 TUN 驱动 UAF 可致非特权用户任意读取内核内存、iSCSI 未认证可远程触发内核崩溃，且 Debian 安全内核尚未修复，影响广泛。 来源：The Hacker News（20261223） 摘要：Linux 内核项目于 12 月 22 日一次性公告 548 个 CVE（较前两周合计多 71%），核心为 TUN 虚拟网络驱动漏洞 CVE2026146388：关闭设备文件后残留释放后指针，可令允许创建用户/网络命名空间与虚拟设备的非特权本地用户读取任意地址 8 字节内核内存，缺陷可追溯至 2012 年的 Linux 3.6。同批还有 TAP 驱动 CVE2026146391、iSCSI target 登录协商竞态 CVE2026157425（无需凭据即可令存储服务器内核崩溃）及 perf 侧信道 CVE2026157519；上游稳定版已修复，但 Debian 12/13 安全内核截至发稿仍未纳入 TUN 与 iSCSI 修复，且 6.1/6.6/6.12/6.18 分支的配套锁补丁尚未进入正式发行版。 原文链接：https://thehackernews.com/2026/12/548linuxkernelcveslandinoneday.html | 排名 | 来源 | 标题 | 评分 | ||||| | 1 | THN | AI 渗透框架 PentestCode 劫持 5 家游戏/软件下载站投放木马 | 96 | | 2 | HN | 葡萄牙最大银行 CGD 遭攻击，国家网络危机办公室进入警戒模式 | 95 | | 3 | THN | MongoDB Ops Manager CVE2026155101 未认证重置 Global Owner 密码 | 94 | | 4 | BC | QuickFetch 污染第三方脚本，DigiCert 与 Barnes & Noble 遭盗卡 | 93 | | 5 | THN | Linux 内核单日 548 个 CVE，14 年历史 TUN 任意内核内存读取 | 92 | | 6 | THN | DNSSEC 验证缺陷可令 BIND/Knot/PowerDNS 为伪造域名打上认证标记 | 91 | | 7 | HN | SyncJack：Sysbox 容器逃逸攻陷 Daytona AI 云主机与跨租户密钥 | 90 | | 8 | THN | Grafana CVE2026142621（CVSS 9.2）Viewer 可致任意代码执行 | 89 | | 9 | HN | 土耳其加密交易所 Paribu 热钱包 12 分钟被转走约 1,360 万美元 | 88 | | 10 | BC | Casio 因第三方 Yotpo 泄露 135 万条客户记录 | 87 | | 11 | HN | 美国司法部起诉 ShinyHunters 成员与 BreachForums 创始人 | 86 | | 12 | BC | InfraTrust：12 月 4,499 个基础设施漏洞，AI 代理加速在野利用 | 85 | | 13 | BC | itch.io 披露早期用户数据泄露，约 4.3 万账户旧密码被禁用 | 84 | | 14 | HN | Endor Labs 在 PewDiePie 的 Odysseus AI 工作区发现 2 项漏洞 | 82 | | 15 | BC | Voya Financial 门户被入侵，数千名理财顾问个人信息泄露 | 80 | 其他核验但未入表：WA Sync 窃取 WhatsApp Web 会话与浏览器密码、Scylla Cloud 攻击者用已删除 Jenkins 凭据二次入侵、DarkSword 借 9 家新闻站投放 iPhone 零点击漏洞链、Anthropic OSS Scanner 修复 21,337 个漏洞、澳洲政府机构圣诞期间主动下线、Nomad Bridge 洗钱认罪等（各来源 5 条上限或近 5 日 Top5 重复项降权）。近 5 日 Top5 重复项（W3C、ServiceNow CVE2026138442、Ivanti 云 ITSM、Redis CI、Apple CVE2026145459、Lavazza iPhone 零点击套件、skills.sh 恶意技能、AI IDE 零点击 RCE 等）已主动排除；微软单个 CVE 与补丁聚合头条按独立性规则未进 Top5。 本次共筛选 15 条新闻，最高分 96 分"
+ },
+ {
   "date": "2026-12-23",
   "url": "daily/daily_news_2026-12-23.html",
   "title": "网络安全日报 2026-12-23",
