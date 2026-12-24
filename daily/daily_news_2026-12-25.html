@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-25 | 网络安全新闻中心</title>
+<meta name="description" content="评分：97 分｜评分理由：潜伏超过一年、以隐藏哈希触发 root 任意代码执行的教科书级上游供应链后门，新颖性与严重性均极高，且当日由 Google Security 在 osssecurity 公开。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-25">
+<meta property="og:description" content="评分：97 分｜评分理由：潜伏超过一年、以隐藏哈希触发 root 任意代码执行的教科书级上游供应链后门，新颖性与严重性均极高，且当日由 Google Security 在 osssecurity 公开。">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-25.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-25">
+<meta name="twitter:description" content="评分：97 分｜评分理由：潜伏超过一年、以隐藏哈希触发 root 任意代码执行的教科书级上游供应链后门，新颖性与严重性均极高，且当日由 Google Security 在 osssecurity 公开。">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-25</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">今日 Top 5 安全新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">今日 Top 5 安全新闻</h2>
+<h3 id="s2">1. Debian anacron 上游潜伏超一年的 root 后门被 Google 安全团队披露</h3>
+<ul>
+<li><strong>评分</strong>：97 分｜评分理由：潜伏超过一年、以隐藏哈希触发 root 任意代码执行的教科书级上游供应链后门，新颖性与严重性均极高，且当日由 Google Security 在 oss-security 公开。</li>
+<li><strong>来源</strong>：Hacker News（oss-security / Openwall，154 分热议）</li>
+<li><strong>摘要</strong>：Google 安全团队在审计 Debian 软件包时，发现 anacron 2.3-46 至 2.3-53 版本中被植入后门，该后门藏在一个用于「修复哈希校验 bug」的提交里，把触发用的 SHA256 哈希伪装在错误提示字符串中。攻击者只需在 /tmp 下放置一个匹配特定哈希、大小为 4KB 的临时文件，即可借 anacron 以 root 权限执行 4KB 载荷；研究员已本地复现成功，怀疑其为后续任意代码执行的 stager。该后门自 2025 年 12 月即进入上游，波及所有使用受影响 Debian anacron 包的发行版，12 月 23 日已通报 Debian 安全团队。</li>
+<li><strong>原文链接</strong>：https://www.openwall.com/lists/oss-security/2026/12/24/12</li>
+</ul>
+<h3 id="s3">2. Trellix HX 三个严重漏洞遭在野利用，含 CVSS 10.0 未认证命令执行</h3>
+<ul>
+<li><strong>评分</strong>：96 分｜评分理由：三枚无需认证即可利用的严重漏洞已被确认在野利用并进入 EU KEV，其中 CVSS 10.0 的 SSRF 可直接接管暴露于互联网的安全设备控制台。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：荷兰国家网络安全中心（NCSC-NL）与 Trellix 警告，Trellix HX 设备中的三个严重漏洞已遭实际利用，全部无需身份验证：CVE-2026-107101 与 CVE-2026-107105（均为 CVSS 9.2）为认证绕过，CVE-2026-13403（CVSS 10.0）为 SSRF，可让未认证攻击者在 HX 控制台执行任意命令。三者可组合接管面向公网的 HX 设备，Trellix 已确认 12 月 5 日起出现少量客户的零日利用，并已发布 HX-DMZ HF1 补丁；相关漏洞已于 12 月 16 日纳入欧盟 KEV 目录。官方建议立即断网打补丁、轮换 PKI 密钥并限制管理端口 3000 与 WebUI/SSH 访问来源。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</li>
+</ul>
+<h3 id="s4">3. PaperCut NG/MF 遭 AI 生成多漏洞链定向在野利用，补丁延至 12 月 28 日</h3>
+<ul>
+<li><strong>评分</strong>：95 分｜评分理由：AI 辅助构造的复杂零日漏洞链已被定向利用，而厂商正值假期人员削减、修复要等到 12 月 28 日，时间窗口与实战风险叠加。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：PaperCut 警告，攻击者正利用 AI 生成的多步骤攻击链，在野定向攻击暴露于公网的 NG/MF 打印管理服务器；公司称已收到安全情报机构及 Anthropic 安全研究实验室的保密通报，后者用 Claude 模型复现了攻击链。目前厂商尚未公开 CVE 编号、受影响范围与失陷数量，修复版本 26.0.8 与 25.0.15 计划于 12 月 28 日 23:00 UTC 发布，24 及更早版本无法回端口径。PaperCut 要求客户在打补丁前阻断公网访问（含反向代理）并排查异常管理员账号、插件文件、日志篡改与异常外连等失陷指标，这是数月内第二波针对其产品的 AI 辅助攻击。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</li>
+</ul>
+<h3 id="s5">4. 「PartyLine」窃卡行动污染 8 国 300 余个支付页面，波及税务与社保门户</h3>
+<ul>
+<li><strong>评分</strong>：94 分｜评分理由：单一部署横跨 8 国 300+ 支付页、以 WebRTC 信道绕过 CSP 且已产生逾 169 万次加载器请求，影响面与隐蔽手法均属高位。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：Guardio Labs 披露，此前在美国数十家报纸结账页发现的窃卡器实为更大规模行动「PartyLine」的一部分，已蔓延至 8 个国家逾 300 个支付页面，涵盖停车罚款、水电费、县房产税、社保、监狱电话充值及 220 多家家具店的支付入口。攻击者在受信任的第三方脚本（GitHub/jsDelivr、UserWay 无障碍组件、RenCommerce、ArrowPOS 等）中插入一行加载器，通过 WebRTC 数据通道（UDP 40000 端口）动态下发 2.7KB 窃卡器，规避 CSP 与常规 Web 流量检测；仅在 11 月 10 日至 12 月 18 日间加载器即被请求超过 169 万次。Guardio 指出 PartyLine 与 Sansec 追踪的 QuickFetch 属不同团伙，但共用同一 WebRTC 窃卡手法，说明该攻击范式正在快速扩散。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</li>
+</ul>
+<h3 id="s6">5. 微软通报未修复的 SMB 3.1.1 签名绕过漏洞 CVE-2026-126983</h3>
+<ul>
+<li><strong>评分</strong>：93 分｜评分理由：协议级 nonce 复用缺陷同时影响 Windows 与 Samba，可让中间人无凭据伪造签名读写文件，目前 Windows 侧仍无补丁，影响范围广。</li>
+<li><strong>来源</strong>：BleepingComputer</li>
+<li><strong>摘要</strong>：微软发布安全公告 ADV260003，警告 Windows 11（23H2–26H2）与 Windows Server 2022/2025 存在未修复的 SMB 3.1.1 漏洞 CVE-2026-126983（CVSS 7.4，Samba 评为 8.1）：AES-GMAC 签名的 nonce 由消息 ID 派生，在 SMB Multichannel 会话绑定时消息 ID 重置而签名密钥不变，导致同一密钥与 nonce 被重复使用，中间人可恢复密钥材料并伪造有效签名。攻击者无需服务器账号即可读取、篡改或删除登录用户可访问的任何共享文件，目前尚无在野利用报告，但 Samba 已于 12 月 10 日先行发布 4.25.3/4.24.10/4.23.14 修复。微软给出三种临时缓解：强制 SMB 加密（RDMA 环境唯一可用）、从签名算法顺序中移除 AES-GMAC、或禁用 SMB Multichannel，并建议限制 TCP 445 仅信任网段访问。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</li>
+</ul>
+<h2 id="s7">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>来源</th>
+<th>评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Debian anacron 上游潜伏超一年的 root 后门（Google Security 披露）</td>
+<td>Hacker News</td>
+<td>97</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Trellix HX 三严重漏洞在野利用，含 CVSS 10.0 未认证命令执行</td>
+<td>The Hacker News</td>
+<td>96</td>
+</tr>
+<tr>
+<td>3</td>
+<td>PaperCut NG/MF 遭 AI 生成多漏洞链定向在野利用</td>
+<td>The Hacker News</td>
+<td>95</td>
+</tr>
+<tr>
+<td>4</td>
+<td>「PartyLine」窃卡行动污染 8 国 300+ 支付页面</td>
+<td>The Hacker News</td>
+<td>94</td>
+</tr>
+<tr>
+<td>5</td>
+<td>微软未修复 SMB 签名绕过漏洞 CVE-2026-126983</td>
+<td>BleepingComputer</td>
+<td>93</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Quantum CatDV / Movable Type 四漏洞入 CISA KEV，CatDV 0day 在野</td>
+<td>The Hacker News</td>
+<td>92</td>
+</tr>
+<tr>
+<td>7</td>
+<td>JFrog 揭露 40+ Hugging Face 仓库成 AI 基础设施攻击试验场</td>
+<td>The Hacker News</td>
+<td>91</td>
+</tr>
+<tr>
+<td>8</td>
+<td>KFC Japan 第三方云分析服务被黑，最多 1745 万客户信息或泄露</td>
+<td>BleepingComputer</td>
+<td>90</td>
+</tr>
+<tr>
+<td>9</td>
+<td>新加坡 NHG Health 泄露 110 万人数据，卫生部长称疑用 AI 工具</td>
+<td>BleepingComputer</td>
+<td>89</td>
+</tr>
+<tr>
+<td>10</td>
+<td>立陶宛国防部及军队服务器受全球微软漏洞波及</td>
+<td>Hacker News</td>
+<td>86</td>
+</tr>
+<tr>
+<td>11</td>
+<td>恶意 Qwen4 模型借聊天模板向编程智能体投送 RAT 与门罗矿工</td>
+<td>Hacker News</td>
+<td>84</td>
+</tr>
+<tr>
+<td>12</td>
+<td>微软剖析攻击者在野 AOF 对话：30 美元 5 天攻 25 家金融机构</td>
+<td>Hacker News</td>
+<td>83</td>
+</tr>
+<tr>
+<td>13</td>
+<td>MongoDB Ops Manager 严重漏洞可未认证重置 Global Owner 密码（近 5 日 Top5 重复，降权）</td>
+<td>BleepingComputer</td>
+<td>82</td>
+</tr>
+<tr>
+<td>14</td>
+<td>InfraTrust 警告 AI 代理加速利用 Fortinet/F5/Cisco 等边缘设备漏洞</td>
+<td>BleepingComputer</td>
+<td>80</td>
+</tr>
+<tr>
+<td>15</td>
+<td>澳大利亚多部门圣诞期间下线在线服务以抵御攻击（ASD 接报 1,089 起）</td>
+<td>Hacker News</td>
+<td>78</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>说明：近 5 日已进入 Top5 的 MongoDB Ops Manager（CVE-2026-155101）、QuickFetch 窃卡、AI 劫持游戏下载站等已主动降权或排除；未入选的其余候选链接可按需查阅各来源当日页面。</p>
+</blockquote>
+<p>本次共筛选 15 条新闻，最高分 97 分</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-24.html">← 前一天 2026-12-24</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
