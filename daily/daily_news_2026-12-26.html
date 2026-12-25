@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-26 | 网络安全新闻中心</title>
+<meta name="description" content="评分理由：平台核心资金逻辑被实际利用导致大额企业资金失窃，严重性与影响范围均极高，且属 24 小时内新披露。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-26">
+<meta property="og:description" content="评分理由：平台核心资金逻辑被实际利用导致大额企业资金失窃，严重性与影响范围均极高，且属 24 小时内新披露。">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-26.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-26">
+<meta name="twitter:description" content="评分理由：平台核心资金逻辑被实际利用导致大额企业资金失窃，严重性与影响范围均极高，且属 24 小时内新披露。">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-26</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">今日 Top 5 安全新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">今日 Top 5 安全新闻</h2>
+<h3 id="s2">1. Coinbase 存款处理逻辑漏洞被利用，公司资金遭窃取（外部报道约 8,000 万美元）</h3>
+<ul>
+<li><strong>评分</strong>：96 分</li>
+<li><strong>评分理由</strong>：平台核心资金逻辑被实际利用导致大额企业资金失窃，严重性与影响范围均极高，且属 24 小时内新披露。</li>
+<li><strong>来源</strong>：Hacker News（原文：crypto.news）</li>
+<li><strong>摘要</strong>：Coinbase 于 12 月 25 日证实，攻击者利用其平台存款处理流程中的一处软件漏洞窃取了「少量」公司自有资金，并强调未接触系统或客户账户、客户资金不受影响。此前链上监测报道称数小时内有近 8,000 万美元加密资产被异常转出并兑换为约 3.8 万枚 ETH 与 1,870 万枚 DAI，但 Coinbase 未证实该金额。漏洞已修补，公司正追查责任人并尝试追回资金，具体缺陷细节尚未公开。</li>
+<li><strong>原文链接</strong>：https://crypto.news/coinbase-confirms-corporate-funds-theft/</li>
+</ul>
+<h3 id="s3">2. Eclipse Adoptium 签名密钥泄露，Temurin 17 Marketplace 下载链接被换成外部主机</h3>
+<ul>
+<li><strong>评分</strong>：95 分</li>
+<li><strong>评分理由</strong>：软件供应链核心签名密钥失窃并用于签发被篡改的官方下载列表，波及市占率最高的 Java 发行版之一，新颖性与影响范围突出。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：攻击者利用泄露的 Eclipse Adoptium 机器人账户与 Marketplace 签名密钥，在 12 月 24 日约 4 分钟内把 Temurin 17 Linux x64 的 Marketplace 下载链接改为外部 HTTP 主机 <code>93ymtz.dnslog[.]cn</code>，且替换后的列表带有可验证的项目官方签名。SafeDep 与 StepSecurity 发现 CI 密钥被以十进制数字形式打印进公开 GitHub Actions 日志，导致签名密钥、Artifactory/Docker Hub/Jenkins 凭据等外泄；项目已轮换全部受影响密钥并下线下载 API，暂未发现发布文件被改动，但按校验和仍会拒绝外部主机返回内容。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</li>
+</ul>
+<h3 id="s4">3. Adminer 修复 CVSS 9.8 预认证 RCE，但官方 Docker 镜像 <code>latest</code> 仍指向漏洞版本</h3>
+<ul>
+<li><strong>评分</strong>：94 分</li>
+<li><strong>评分理由</strong>：预认证远程代码执行且附带可用 PoC，官方镜像累计下载超 1 亿次却尚未更新标签，暴露面广、修复滞后风险高。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：Adminer 发布 6.3.4 修复一个通过 PostgreSQL 连接代码与登录页触发的预认证 RCE（维护者自评 CVSS 9.8，编号 GHSA-ppcf-545x-q33p）：因在校验登录前先建立数据库连接，攻击者可在数据库名中植入 NUL 字节并借 <code>sslkey</code> 选项让 OpenSSL 加载随请求上传的共享库执行代码。所有 6.3.3 及更早版本均受影响，而 Docker Hub 官方镜像 <code>latest</code> 标签在公告发布后仍指向 6.3.2，且公告包含可用 PoC；目前尚无真实攻击报告，建议重建容器并核查含 <code>%00</code> 的访问日志。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</li>
+</ul>
+<h3 id="s5">4. ZeroTier 披露数据安全事件，托管控制器密钥或泄露、可能被注入私网设备</h3>
+<ul>
+<li><strong>评分</strong>：93 分</li>
+<li><strong>评分理由</strong>：SDN 控制平面遭未授权访问且托管控制器密钥可能外泄，可导致用户私有网络被篡改或加入未授权设备，严重性高。</li>
+<li><strong>来源</strong>：Hacker News（原文：ZeroTier 官方状态页）</li>
+<li><strong>摘要</strong>：ZeroTier 于 12 月 25 日发布重大安全通告，称 12 月 18 日至 22 日间其内网、数据库、有限账单数据及可能的代码仓库遭未授权访问，12 月 21 日发现后已轮换全部凭据与密钥、修补漏洞并部署新服务器。公司无法确认 ZeroTier 托管控制器密钥是否被读取，但指出一旦泄露，攻击者可修改用户网络配置、向私有网络添加未授权设备；虽然网络流量仍为端到端加密，官方仍建议用户重建所有托管网络、重置 MFA 并审计账户活动。</li>
+<li><strong>原文链接</strong>：https://status.zerotier.com/posts/details/PEAUZTB</li>
+</ul>
+<h3 id="s6">5. 攻击者劫持印尼大学 OPNsense 防火墙，大规模扫描逾 35 万个 WordPress 站点</h3>
+<ul>
+<li><strong>评分</strong>：92 分</li>
+<li><strong>评分理由</strong>：借用高校防火墙作攻击基础设施并借助 AI 辅助批量利用 14 个 2026 年新漏洞，扫描规模大、手法新颖且具追踪价值。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：Censys 披露，攻击者自 12 月 22 日起把印尼大学网络内一台 FreeBSD 版 OPNsense 防火墙当作攻击基础设施，托管工作目录、Web Shell 载荷与回调监听器，单轮扫描逾 35.1 万个 WordPress 站点（另扫描 Forminator 5.4 万、File Manager 约 2.5 万），利用 14 个 2026 年披露漏洞及无 CVE 插件缺陷投放 Alfa Team Web Shell，已确认在 5 家机构的 6 个站点成功植入。暴露的 1,103 个文件中 424 个为 Python 脚本，部分编译扫描器路径指向开源 AI 编程代理 OpenCode，显示明显的 AI 辅助特征；构建路径时区与伊朗标准时间重合，归因尚不明确。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</li>
+</ul>
+<h2 id="s7">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>来源</th>
+<th>评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Coinbase 存款处理漏洞被利用致公司资金被盗（报道约 8,000 万美元）</td>
+<td>Hacker News</td>
+<td>96</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Eclipse Adoptium 签名密钥泄露，Temurin 17 Marketplace 链接被篡改</td>
+<td>The Hacker News</td>
+<td>95</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Adminer 预认证 RCE（CVSS 9.8）修复，官方 Docker 镜像仍带漏洞版本</td>
+<td>The Hacker News</td>
+<td>94</td>
+</tr>
+<tr>
+<td>4</td>
+<td>ZeroTier 数据安全事件：托管控制器密钥或泄露，私网可被注入设备</td>
+<td>Hacker News</td>
+<td>93</td>
+</tr>
+<tr>
+<td>5</td>
+<td>劫持印尼大学 OPNsense 防火墙扫描 35 万余 WordPress 站点</td>
+<td>The Hacker News</td>
+<td>92</td>
+</tr>
+<tr>
+<td>6</td>
+<td>iOS 证书缺陷可近场无点击诱使 iPhone 打开 AirDrop PDF（CVE-2026-114015）</td>
+<td>The Hacker News</td>
+<td>91</td>
+</tr>
+<tr>
+<td>7</td>
+<td>法国 ANSSI 确认罚款缴纳系统遭入侵，273 万条罚单与 112 万条部分卡记录外泄</td>
+<td>Hacker News</td>
+<td>90</td>
+</tr>
+<tr>
+<td>8</td>
+<td>KFC Japan 第三方云分析服务被黑，最多 1,745 万客户信息或泄露</td>
+<td>BleepingComputer</td>
+<td>90</td>
+</tr>
+<tr>
+<td>9</td>
+<td>新加坡 NHG Health 泄露 110 万人数据，卫生部长称疑用 AI 工具</td>
+<td>BleepingComputer</td>
+<td>89</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Lazarus 改用重写版 BLINDINGCAN 后门，可解密 Chrome/Edge 密码</td>
+<td>The Hacker News</td>
+<td>88</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Casio 受第三方 Yotpo 泄露波及，135 万条客户记录或外泄</td>
+<td>BleepingComputer</td>
+<td>84</td>
+</tr>
+<tr>
+<td>12</td>
+<td>印度 Bank of Baroda 否认「5TB 数据泄露」，称系 7 月旧事件</td>
+<td>Hacker News</td>
+<td>80</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Nomad Bridge 1.9 亿美元窃案洗钱嫌疑人认罪</td>
+<td>BleepingComputer</td>
+<td>80</td>
+</tr>
+<tr>
+<td>14</td>
+<td>荷兰 KLM 员工个人信息因制服供应商系统被黑而泄露</td>
+<td>Hacker News</td>
+<td>78</td>
+</tr>
+<tr>
+<td>15</td>
+<td>澳大利亚多部门圣诞期间下线在线服务以抵御攻击</td>
+<td>BleepingComputer</td>
+<td>78</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>说明：近 5 日已进入 Top5 的 anacron 后门、Trellix HX、PaperCut、PartyLine、微软 SMB 签名绕过、MongoDB Ops Manager、QuickFetch 窃卡等已主动降权或排除；HN 当日 478 分的「NixOS 笔记本后门」原帖发布于 10 月 27 日，超出 24 小时窗口未纳入；微软 CVE 单项与补丁聚合头条按独立性规则未进 Top5。</p>
+</blockquote>
+<p>本次共筛选 15 条新闻，最高分 96 分</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-25.html">← 前一天 2026-12-25</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
