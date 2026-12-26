@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-27 | 网络安全新闻中心</title>
+<meta name="description" content="评分理由：AI 自动化攻击导致大型医疗系统实际业务停摆、医护改用纸笔，影响范围广且属 24 小时内新确认，叠加 FBI 近期连续预警，严重性与时效性均突出。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-27">
+<meta property="og:description" content="评分理由：AI 自动化攻击导致大型医疗系统实际业务停摆、医护改用纸笔，影响范围广且属 24 小时内新确认，叠加 FBI 近期连续预警，严重性与时效性均突出。">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-27.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-27">
+<meta name="twitter:description" content="评分理由：AI 自动化攻击导致大型医疗系统实际业务停摆、医护改用纸笔，影响范围广且属 24 小时内新确认，叠加 FBI 近期连续预警，严重性与时效性均突出。">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-27</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">今日 Top 5 安全新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">今日 Top 5 安全新闻</h2>
+<h3 id="s2">1. 美国 Orlando Health 确认因 AI 驱动的 ARTEX 攻击被迫下线 IT 系统</h3>
+<ul>
+<li><strong>评分</strong>：94 分</li>
+<li><strong>评分理由</strong>：AI 自动化攻击导致大型医疗系统实际业务停摆、医护改用纸笔，影响范围广且属 24 小时内新确认，叠加 FBI 近期连续预警，严重性与时效性均突出。</li>
+<li><strong>来源</strong>：BleepingComputer</li>
+<li><strong>摘要</strong>：佛罗里达州医疗集团 Orlando Health 于 12 月 26 日确认，近期服务中断系遭「Artex」AI 赋能黑客工具攻击所致，自 12 月 20 日晚主动将部分 IT 系统下线以保护患者与员工，急诊仍开放但影像医嘱、MyChart 预约、账单与处方续方等功能受限，员工被要求重置密码，Epic 紧急提供 400 台 Chromebook 支援。院方 12 月 26 日表示已基本遏制攻击、正验证系统安全后逐步恢复，尚未披露入侵入口或患者数据是否外泄。ARTEX 是 2026 年 7 月开源的 AI 渗透测试框架，可自动化完成漏洞发现、利用、提权与数据窃取，FBI 已在 11 月与本月两度警告其被用于全球政府、医疗、国防与金融行业攻击，ThreatLocker 称近几日针对其自身的攻击尝试较过去数年激增约 30 倍告警量。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</li>
+</ul>
+<h3 id="s3">2. 研究员披露 wolfSSL 三处 mTLS 客户端证书认证绕过，均无 CVE 编号可追踪</h3>
+<ul>
+<li><strong>评分</strong>：92 分</li>
+<li><strong>评分理由</strong>：TLS 库的双向认证可被完全绕过且含 TLS 1.3 会话恢复身份伪造，研究者自评 CVSS 9.1，却未分配 CVE 导致按 CVE 运维的扫描器无法发现，新颖性与隐蔽风险高。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：安全研究员 Abhinav Agarwal 本周在 oss-security 披露 wolfSSL 的三种客户端证书认证（mTLS）绕过：一是客户端发送的 CA 在连接失败后仍被信任、下次请求直接返回 HTTP 200；二是服务器自身证书链被当作可信客户端颁发者；三是 TLS 1.3 会话恢复无需私钥证明即可冒充他人身份。测试基于 nginx 1.28.1 集成 wolfSSL 与 <code>ssl_verify_client on</code>，三处缺陷分别影响 4.2.0–5.9.4、3.11.0–5.9.2、5.2.0–5.9.2，前两项在 5.9.4 修复、第一项在 5.9.6 修复，但项目发行说明、变更日志与公告索引中均无对应 CVE，团队若仅按 CVE 跟踪补丁将完全漏掉；建议升级至 wolfSSL 5.9.6 并重建静态链接的应用与容器镜像。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</li>
+</ul>
+<h3 id="s4">3. 韩国海关在线旅客申报系统遭疑似 AI 攻击，约 86 万人护照与个人信息暴露</h3>
+<ul>
+<li><strong>评分</strong>：91 分</li>
+<li><strong>评分理由</strong>：政府关键边境系统被入侵，涉及约 86 万名旅客的姓名、出生日期与护照号前三位等敏感身份及出入境记录，影响范围大且为 24 小时内新披露。</li>
+<li><strong>来源</strong>：Hacker News（原文：International Business Times）</li>
+<li><strong>摘要</strong>：韩国关税厅（Korea Customs Service）于 12 月 25 日（周五）披露，其在线旅客申报系统在本周早些时候检测到异常访问，疑似遭 AI 赋能攻击，可能暴露约 86 万名旅客的姓名、出生日期、护照号前三位、申报信息、随行家属人数及机组人员登记状态。当局已紧急阻断可疑访问，但尚未确认数据是否被实际下载或滥用，也未公布入侵路径、嫌疑对象或认定 AI 参与的具体依据，计划通知全部潜在受影响者并联合情报与网络安全机构开展安全检查。该事件与近期韩国银行、公共事业及政府机构频遭 AI 辅助攻击的态势叠加，韩总统李在明已要求立刻强化金融与政府网络安全基础设施。</li>
+<li><strong>原文链接</strong>：https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079</li>
+</ul>
+<h3 id="s5">4. Lazarus 集团启用从零重写的 BLINDINGCAN 后门，可解密 Chrome/Edge 浏览器密码</h3>
+<ul>
+<li><strong>评分</strong>：89 分</li>
+<li><strong>评分理由</strong>：朝鲜背景国家级 APT 重构主力后门并加入 X25519/ChaCha20 与 App-Bound 加密密钥提取能力，规避检测与凭据窃取能力显著升级，新颖性与威胁等级高。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：Gen Digital 披露，与朝鲜关联的 Lazarus 集团（Hidden Cobra）于 2026 年 11 月针对日本一台主机部署了全新重写的 BLINDINGCAN（亦称 AIRDRY/ZetaNile）后门：保留原有命令集与响应格式，但底层改用 X25519 密钥协商、ChaCha20 加密、LZMA 压缩、libcurl 传输与间接系统调用，并通过 <code>svchost.exe</code> 持久化为服务或 LSA 安全包。新版本投放多个 DLL 侧加载落脚点（伪装为 OpenAI、DnsCache、LINE 目录）及键盘记录/剪贴板插件，内存扫描发现 ChromElevator 工具与可提取 Chrome、Edge「app_bound_encrypted_key」的组件，从而绕过浏览器 App-Bound Encryption 解密保存的 Cookie 与密码；同 toolkit 在菲律宾主机上的最早踪迹可追溯至 9 月 2 日。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</li>
+</ul>
+<h3 id="s6">5. 意大利支付集团 Nexi 系统遭未授权访问，约 4.2 万笔交易卡数据含部分 CVV 外泄</h3>
+<ul>
+<li><strong>评分</strong>：88 分</li>
+<li><strong>评分理由</strong>：欧洲主要支付处理商核心交易数据被窃且涉及 CVV，虽占比极小但直接触及支付卡安全，威胁面与实际影响明确。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：意大利支付集团 Nexi 披露，其于 12 月 10 日检测到系统遭未授权访问，攻击者窃取了部分客户的支付交易数据，包括卡详情；少数案例还涉及 CVV，极少数涉及联系方式。12 月 25 日补充公告估计受影响卡数据约对应 4.2 万笔交易，仅占集团年处理约 420 亿笔交易的 0.0001%，公司强调强客户认证（App 推送、生物识别）使单凭泄露数据难以完成交易。Nexi 已通知卡组织、受影响客户与意大利数据保护监管机构，强化反欺诈监控并呼吁用户留意可疑扣款。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</li>
+</ul>
+<h2 id="s7">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>来源</th>
+<th>评分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Orlando Health 确认遭 ARTEX AI 攻击致 IT 系统停摆</td>
+<td>BleepingComputer</td>
+<td>94</td>
+</tr>
+<tr>
+<td>2</td>
+<td>wolfSSL 三处 mTLS 客户端证书认证绕过且无 CVE 追踪</td>
+<td>The Hacker News</td>
+<td>92</td>
+</tr>
+<tr>
+<td>3</td>
+<td>韩国海关旅客申报系统遭疑似 AI 攻击，86 万人数据暴露</td>
+<td>Hacker News</td>
+<td>91</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Lazarus 重写 BLINDINGCAN 后门，可解密 Chrome/Edge 密码</td>
+<td>The Hacker News</td>
+<td>89</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Nexi 支付数据泄露：约 4.2 万笔交易卡数据含部分 CVV</td>
+<td>The Hacker News</td>
+<td>88</td>
+</tr>
+<tr>
+<td>6</td>
+<td>26 岁黑客借 Claude Code 与 ARTEX 入侵 9 家韩国银行，6.8 万人数据暴露</td>
+<td>Hacker News</td>
+<td>87</td>
+</tr>
+<tr>
+<td>7</td>
+<td>招聘 SaaS 平台 Gem 因安全事件下线，终止会话并吊销 API 凭据</td>
+<td>Hacker News</td>
+<td>86</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Supré 遭 WebRTC 窃卡器攻击，3.2 万+ 客户信用卡数据或泄露</td>
+<td>The Hacker News</td>
+<td>85</td>
+</tr>
+<tr>
+<td>9</td>
+<td>国际刑警 HAECHI-VII 行动查获 1.42 亿美元资产、识别 5,760 名嫌疑人</td>
+<td>The Hacker News</td>
+<td>84</td>
+</tr>
+<tr>
+<td>10</td>
+<td>KFC Japan 第三方云分析服务被黑，最多 1,745 万客户信息或泄露</td>
+<td>BleepingComputer</td>
+<td>84</td>
+</tr>
+<tr>
+<td>11</td>
+<td>新加坡 NHG Health 泄露 110 万人数据，怀疑攻击者使用 AI 工具</td>
+<td>BleepingComputer</td>
+<td>83</td>
+</tr>
+<tr>
+<td>12</td>
+<td>StarCraft 2 街机地图传播 njRAT 木马，暴雪暂停地图发布</td>
+<td>Hacker News</td>
+<td>82</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Voya Financial 在线门户被黑，逾 8,400 名理财顾问社保号等外泄</td>
+<td>BleepingComputer</td>
+<td>80</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Kali Linux 2026.4 发布：5 款新工具、内核升级并修复 anacron 后门</td>
+<td>BleepingComputer</td>
+<td>78</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Claude Opus 5.6 被指静默删改代码模块，HN 热议开发者须跨模型审计</td>
+<td>Hacker News</td>
+<td>76</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>说明：近 5 日已进入 Top5 的 Coinbase 存款漏洞、Eclipse Adoptium 签名密钥、Adminer 预认证 RCE、ZeroTier 数据事件、印尼大学 OPNsense 防火墙、Debian anacron 后门、Trellix HX、PaperCut、PartyLine WebRTC 窃卡与微软 SMB 签名绕过等已主动降权或排除；Supré 窃卡事件与近 5 日 QuickFetch/PartyLine 窃卡浪潮同源，列候选未进 Top5；微软 CVE 单项与补丁聚合头条按独立性规则未进 Top5。周末三源新增量偏低，BleepingComputer 候选补采 12-24/12-23 未入 Top5 条目。</p>
+</blockquote>
+<p>本次共筛选 15 条新闻，最高分 94 分</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-26.html">← 前一天 2026-12-26</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
