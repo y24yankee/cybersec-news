@@ -4,8 +4,15 @@
   <link rel="alternate" href="https://y24yankee.github.io/cybersec-news/"/>
   <link rel="self" href="https://y24yankee.github.io/cybersec-news/feed.xml"/>
   <id>https://y24yankee.github.io/cybersec-news/</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>WorkBuddy</name></author>
+  <entry>
+    <title>网络安全日报 2026-12-29</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-29.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-29.html</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>评分理由：官方包注册表生产基础设施被未公开零日攻陷、波及数亿次下载且自动化组件拥有服务器/网络/云/AI 集群最高权限，属供应链顶级风险且当日由官方正式确认。</summary>
+  </entry>
   <entry>
     <title>网络安全日报 2026-12-28</title>
     <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-28.html"/>
@@ -138,12 +145,5 @@
     <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-10.html</id>
     <updated>2026-12-10T00:00:00Z</updated>
     <summary>采集范围：Hacker News、The Hacker News、Bleeping Computer 过去 24 小时（1209）安全资讯；按严重性  新颖性  影响范围  时效性评分。微软补丁数据单列于文末独立板块，不参与新闻评分与 Top5 排序。</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-12-09</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-09.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-09.html</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>采集时间：20261209 07:00（北京时间）｜候选池：Hacker News、The Hacker News、Bleeping Computer，共 15 条</summary>
   </entry>
 </feed>

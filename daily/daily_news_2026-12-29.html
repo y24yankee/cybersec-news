@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-29 | 网络安全新闻中心</title>
+<meta name="description" content="评分理由：官方包注册表生产基础设施被未公开零日攻陷、波及数亿次下载且自动化组件拥有服务器/网络/云/AI 集群最高权限，属供应链顶级风险且当日由官方正式确认。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-29">
+<meta property="og:description" content="评分理由：官方包注册表生产基础设施被未公开零日攻陷、波及数亿次下载且自动化组件拥有服务器/网络/云/AI 集群最高权限，属供应链顶级风险且当日由官方正式确认。">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-29.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-29">
+<meta name="twitter:description" content="评分理由：官方包注册表生产基础设施被未公开零日攻陷、波及数亿次下载且自动化组件拥有服务器/网络/云/AI 集群最高权限，属供应链顶级风险且当日由官方正式确认。">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-29</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">今日 Top 5 安全新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">今日 Top 5 安全新闻</h2>
+<h3 id="s2">1. Ansible 官方注册表 Galaxy 遭零日入侵，攻击者自 12 月 7 日起或已投毒全球基础设施自动化组件</h3>
+<ul>
+<li><strong>评分</strong>：97 分</li>
+<li><strong>评分理由</strong>：官方包注册表生产基础设施被未公开零日攻陷、波及数亿次下载且自动化组件拥有服务器/网络/云/AI 集群最高权限，属供应链顶级风险且当日由官方正式确认。</li>
+<li><strong>来源</strong>：Hacker News（原文：Lava Security；HN 380 分）</li>
+<li><strong>摘要</strong>：Lava Research 于 12 月 26 日发现攻击者利用一个未公开零日漏洞攻陷 Ansible Galaxy 生产基础设施，当日上报 Red Hat 并获确认，Galaxy 随即下线；12 月 28 日 Ansible 社区团队公开证实安全事件并表示调查期间持续离线。疑似攻击自 12 月 7 日开始，攻击者活动速度之快让研究者怀疑使用了 AI 工具，技术细节在协调披露前暂不公开。由于 Ansible collection 常在组织内拥有服务器、网络、存储、虚拟化与 AI/GPU 集群的高权限，Lava 建议排查 12 月 7 日以来经直接下载、CI/CD、内部仓库、缓存或镜像获取的所有 collection，比对既有 SHA-256 或签名清单，无法确认完整性时视为已失陷并轮换自动化可触达的凭据；版本锁定并不能保证下载代码与审核版本一致。</li>
+<li><strong>原文链接</strong>：https://lava.security/blog/ansible-galaxy-compromise</li>
+</ul>
+<h3 id="s3">2. HaloPSA 未认证零日 Halo2Shell 遭在野利用，厂商紧急要求自托管用户下线打补丁</h3>
+<ul>
+<li><strong>评分</strong>：96 分</li>
+<li><strong>评分理由</strong>：面向 MSP 的 PSA 平台出现无需认证即可提权至 SYSTEM 的 RCE 零日，PoC 公开后迅速被在野利用并可直接通往下游客户环境，严重性与传播风险极高。</li>
+<li><strong>来源</strong>：Bleeping Computer</li>
+<li><strong>摘要</strong>：安全研究员 Sean Bales（此前披露 N-able N-central 4EverAble2Shell 零日）于 12 月 27 日 20:35 UTC 公开 Halo2Shell 利用链，Huntress 指出该漏洞无需认证即可绕过登录、创建管理员 API 密钥、重置管理员密码并提权至 SYSTEM 执行任意代码；12 月 28 日 Huntress 已观测到来自 3 个 IP 的 220 余次在野利用请求。漏洞位于 <code>/api/tickets</code> 与 <code>/api/kbarticle/vote</code> 端点，Halo 于 27 日 22:37 UTC 主动将覆盖英国、欧盟、加拿大、美国、亚太、南非六个托管区域的全平台下线，28 日 6:25 UTC 完成托管实例补丁并恢复，WAF 日志未见托管平台被入侵证据。由于 MSP 服务器常存有客户凭据及 Microsoft 365、RMM 集成密钥，厂商强烈建议所有自托管客户立即下线并应用已发布补丁，同时排查异常 API 应用、管理员密码重置与持久化痕迹。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</li>
+</ul>
+<h3 id="s4">3. Anthropic 被曝光在 Claude Desktop 暗藏「Umber Finch」设备扫描模块，可远程下发密钥收集 136 项系统信息</h3>
+<ul>
+<li><strong>评分</strong>：95 分</li>
+<li><strong>评分理由</strong>：当日 Hacker News 最热安全议题（2,791 分、744 评论），首次完整披露商业 AI 客户端内加密休眠、服务端远程解锁的隐蔽系统指纹采集机制，兼具新颖性与广泛隐私/安全影响。</li>
+<li><strong>来源</strong>：Hacker News（原文：BleepingComputer / LiteLoaderCC 技术报告；HN 2,791 分）</li>
+<li><strong>摘要</strong>：中国开发者「野生变量」逆向 Claude Desktop 20.3155.1 后发现未文档化模块 <code>resources/umber-finch.bin</code>，其执行 153 次原生系统查询并生成含 136 个字段的报告，覆盖 TPM 公钥与硬件固件标识、监听端口与 DNS/代理配置、BitLocker 与 Defender 状态、账户与域控/Azure AD 信息、键鼠活动计数及调试/沙箱检测等；登录约 30 秒后若命中远程开关，服务端通过 <code>device_check_token</code> 下发临时密钥解锁约 61 KB 的 WebAssembly 程序，采集结果以加密载荷回传。Anthropic 技术成员 Addy Osmani 承认该模块仅对部分账户启用，用于识别账号农场与转售，未读取聊天内容且测试已终止。LiteLoaderCC 于 12 月 28 日确认 Windows 与 macOS 版 20.3155.2 已移除该模块（Linux 版未发现），但官方尚未说明启用账户数量与完整部署范围，事件引发对付费用户设备「搜身」的强烈质疑。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</li>
+</ul>
+<h3 id="s5">4. PyPI 上 9 个 AdalFlow 版本被投毒，窃取 AI/云凭据且卸载后仍可存活</h3>
+<ul>
+<li><strong>评分</strong>：94 分</li>
+<li><strong>评分理由</strong>：针对 LLM 开发生态的供应链投毒，窃密范围覆盖主流 AI API 密钥、云与 SSH 凭据及浏览器钱包，并借助 <code>.pth</code>、systemd、cron 与 PAM 实现卸载后持久化，手法新且隐蔽性高。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：StepSecurity 披露，12 月 24 日两小时内有人向 PyPI 上传 Python 提示词优化库 <code>adalflow</code> 的 9 个恶意版本（1.1.5–1.1.13，最后干净版本为 1.1.4），导入即触发二阶段凭据窃取器；该库在 GitHub 有 4,200 星、399 次 fork，目前整个包及 <code>adalflow-runtime</code>、<code>adalflow-common</code> 已被 PyPI 隔离。恶意加载器先连接外部 C2，若不可达则从 PyPI JSON API 读取同项目包描述中 <code>#ADL:</code> 标记包裹的编码载荷执行（仅需访问 pypi.org，CI 构建环境通常放行）；窃取器收集环境变量（AWS/OpenAI/Anthropic/Gemini/Azure/GitHub 等）、云与 SSH 密钥、Shell 历史、浏览器密码卡片 Cookie、加密钱包与 Discord 令牌，并写入 <code>zzzz_adlrt.pth</code> 实现卸载后自启，在 Linux root 下还部署 <code>dbus-session-helper</code> systemd 服务、cron 与 PAM 钩子并回改时间戳。建议排查 12 月 24 日 21:48 后安装记录与持久化痕迹，隔离失陷主机并轮换所有可达凭据。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</li>
+</ul>
+<h3 id="s6">5. React2Shell 攻击者窃取 LiteLLM 主密钥并伪造 100 万美元预算虚拟密钥，AI 网关成新攻击靶心</h3>
+<ul>
+<li><strong>评分</strong>：93 分</li>
+<li><strong>评分理由</strong>：揭示针对 AI 网关的真实在野凭据窃取与 LLMjacking 攻击链，Shodan 显示约 7,795 台公网 LiteLLM 实例暴露，直接影响企业云账号与 AI 模型资产安全。</li>
+<li><strong>来源</strong>：The Hacker News</li>
+<li><strong>摘要</strong>：Broadcom 披露「Mooncrack」活动（10 月 10–16 日，蜜罐记录 399 次请求），单一 IP 对公网 LiteLLM 代理与 MCP 工具接口发起 SSRF 窃取 AWS 元数据凭据、MCP Python 代码注入读取环境变量、Authorization 头 SQL 注入读取 <code>LiteLLM_CredentialsTable</code> 等组合攻击，并爆破 <code>/key/list</code>、<code>/config</code> 与 <code>.git/config</code>，目标指向云账号全面接管。Lupovis 另记录两起针对 LiteLLM 的独立攻击：其一经 React2Shell（CVE-2025-55182）攻陷一家土耳其公司 Next.js 前端并进入 Kubernetes 集群，提取 LiteLLM 主密钥后铸造预算高达 100 万美元的虚假虚拟密钥，进而从 Infisical 密钥管理器验证 9 个有效 AI 提供商密钥（Anthropic/OpenAI/Gemini/Replicate/ElevenLabs）并触及 Gmail、Drive、App Store Connect 与财务数据库；其二利用已修复 SQL 注入 CVE-2026-42208 提取加密的 AI 提供商凭据。Shodan 12 月 21 日数据显示 7,795 台公网 LiteLLM 主机，其中美国 1,891、中国 1,118、德国 597；静态加密在密钥同时存于环境变量或密钥管理器时无法提供保护。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</li>
+</ul>
+<h2 id="s7">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题（简）</th>
+<th>评分</th>
+<th>来源</th>
+<th>是否 Top5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Ansible Galaxy 官方注册表遭零日入侵</td>
+<td>97</td>
+<td>Hacker News</td>
+<td>★</td>
+</tr>
+<tr>
+<td>2</td>
+<td>HaloPSA Halo2Shell 未认证零日在野利用</td>
+<td>96</td>
+<td>BleepingComputer</td>
+<td>★</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Claude Desktop 暗藏 Umber Finch 设备扫描模块</td>
+<td>95</td>
+<td>Hacker News / BleepingComputer</td>
+<td>★</td>
+</tr>
+<tr>
+<td>4</td>
+<td>AdalFlow 9 个 PyPI 版本投毒并持久化</td>
+<td>94</td>
+<td>The Hacker News</td>
+<td>★</td>
+</tr>
+<tr>
+<td>5</td>
+<td>React2Shell 窃取 LiteLLM 主密钥与百万美元虚拟密钥</td>
+<td>93</td>
+<td>The Hacker News</td>
+<td>★</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Cacti CVSS 9.8 未认证创建管理员（特定 nginx 配置）</td>
+<td>92</td>
+<td>Hacker News / The Hacker News</td>
+<td>—</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Apache ActiveMQ 未认证 RCE（CVE-2026-149118）</td>
+<td>91</td>
+<td>The Hacker News</td>
+<td>—</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Blackboard SSO 配置问题致全球 LMS 停摆与数据泄露</td>
+<td>90</td>
+<td>BleepingComputer</td>
+<td>—</td>
+</tr>
+<tr>
+<td>9</td>
+<td>CryRaster 将 64MB CryBound RAT 藏于 npm SVG 图标</td>
+<td>89</td>
+<td>The Hacker News</td>
+<td>—</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Mistral AI Vibe 沙箱被入侵，要求用户轮换凭据</td>
+<td>88</td>
+<td>Hacker News / The Hacker News / BleepingComputer</td>
+<td>—</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Springer Nature 遭攻击致 Nature 等平台停摆数日</td>
+<td>87</td>
+<td>BleepingComputer / Hacker News</td>
+<td>—</td>
+</tr>
+<tr>
+<td>12</td>
+<td>亚利桑那大学网络事件致全校 NetID 系统停摆</td>
+<td>86</td>
+<td>Hacker News</td>
+<td>—</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Vim modeline 绕过命令执行（CVE-2026-160591，CVSS 8.5）</td>
+<td>84</td>
+<td>The Hacker News</td>
+<td>—</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Google 跟进禁用 Gemini 破解加密</td>
+<td>80</td>
+<td>The Hacker News</td>
+<td>—</td>
+</tr>
+<tr>
+<td>15</td>
+<td>微软 1 月将默认禁用 Exchange Online SMTP 基本认证</td>
+<td>78</td>
+<td>BleepingComputer</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>候选来源分布：Hacker News 5 / The Hacker News 5 / BleepingComputer 5。近 5 日 Top5 已报道条目（Debian anacron 后门、Trellix HX、PaperCut、Coinbase、Adoptium 签名密钥、Adminer、ZeroTier、Orlando Health/ARTEX、wolfSSL、韩国海关、Lazarus BLINDINGCAN、Maybank、oh-my-pi、SHA-512、EZTV、日本数字厅等）已主动降权排除；微软 CVE 单项与补丁聚合头条按独立性规则未进入 Top5。</p>
+</blockquote>
+<p>本次共筛选 15 条新闻，最高分 97 分</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-28.html">← 前一天 2026-12-28</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
