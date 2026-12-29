@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2026-12-30 | 网络安全新闻中心</title>
+<meta name="description" content="评分：97 分（严重性高——旗舰 AI 模型源代码遭外泄并触发 SEC 重大网络安全事件披露；新颖性高——攻击目标直指 AI 模型知识产权；影响范围广——Alphabet 级企业、全行业 AI 模型盗窃潮；时效性满分——Google 于 12 月 29 日正式确认，HN 单帖 1429 分）">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2026-12-30">
+<meta property="og:description" content="评分：97 分（严重性高——旗舰 AI 模型源代码遭外泄并触发 SEC 重大网络安全事件披露；新颖性高——攻击目标直指 AI 模型知识产权；影响范围广——Alphabet 级企业、全行业 AI 模型盗窃潮；时效性满分——Google 于 12 月 29 日正式确认，HN 单帖 1429 分）">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-30.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2026-12-30">
+<meta name="twitter:description" content="评分：97 分（严重性高——旗舰 AI 模型源代码遭外泄并触发 SEC 重大网络安全事件披露；新颖性高——攻击目标直指 AI 模型知识产权；影响范围广——Alphabet 级企业、全行业 AI 模型盗窃潮；时效性满分——Google 于 12 月 29 日正式确认，HN 单帖 1429 分）">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2026-12-30</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 网络安全新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（15 条）</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">Top 5 网络安全新闻</h2>
+<h3 id="s2">1. Google 确认圣诞期间遭入侵，Gemini 4 两款 AI 模型代码被窃取</h3>
+<ul>
+<li><strong>评分</strong>：97 分（严重性高——旗舰 AI 模型源代码遭外泄并触发 SEC 重大网络安全事件披露；新颖性高——攻击目标直指 AI 模型知识产权；影响范围广——Alphabet 级企业、全行业 AI 模型盗窃潮；时效性满分——Google 于 12 月 29 日正式确认，HN 单帖 1429 分）</li>
+<li><strong>来源</strong>：Hacker News / Google Security Blog（https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/）</li>
+<li><strong>摘要</strong>：Google 于 12 月 29 日披露，12 月 24 日至 25 日攻击者利用涉及员工凭据的漏洞侵入一个托管 Gemini 模型的独立云测试环境，窃取了已公开发布的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的代码副本。Google 称已阻断攻击者访问，未发现模型被篡改、内部人员参与或客户/用户/训练数据被访问，也未波及未发布的新一代模型，目前正与执法机构合作调查。 Alphabet 已向 SEC 提交 8-K 重大网络安全事件报告，FBI 介入调查；Google 同时指出近期针对 AI 公司模型代码的窃取与蒸馏攻击显著增多。</li>
+<li><strong>原文链接</strong>：https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</li>
+</ul>
+<h3 id="s3">2. ByteDance UI-TARS 满分 RCE 漏洞（CVE-2026-81735）遭在野利用，npm 包仍未修复</h3>
+<ul>
+<li><strong>评分</strong>：96 分（严重性满分——CVSS 10.0 未认证任意命令执行且已进入 CISA KEV；新颖性高——AI Agent MCP 服务默认监听全网卡且无认证；影响范围大——GitHub 4 万星、4000+ fork，npm 最新 1.2.4 仍含漏洞；时效性满分——12 月 29 日多家媒体与 VulnCheck 披露在野利用）</li>
+<li><strong>来源</strong>：The Hacker News（https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html）</li>
+<li><strong>摘要</strong>：ByteDance 开源 GUI 自动化 AI Agent 项目 UI-TARS 的 CVE-2026-81735 已被攻击者实际利用：以 HTTP 模式启动的 MCP 服务会监听所有网络接口且完全无认证，可达者可以运行服务器用户权限的任意 shell 命令。Pluto Security 于 6 月报告后，ByteDance 在 7 月 1 日仅修复了 GitHub 源码、11 月 9 日归档项目，却从未向 npm 发布修复，导致 12 月 28 日安装 <code>@latest</code> 仍拿到易受攻击的 1.2.4；VulnCheck 已在 12 月 26 日将其纳入 KEV。另有一个 DNS rebinding 漏洞 GHSA-h392-jwjc-v348 至今未修，建议将 MCP 服务切换至 stdio 模式并轮换相关凭据。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</li>
+</ul>
+<h3 id="s4">3. ConfusedTCP：Linux 默认配置下远程未认证内核内存破坏，实验室条件下实现 RCE</h3>
+<ul>
+<li><strong>评分</strong>：95 分（严重性极高——远程未认证可致内核崩溃乃至代码执行；新颖性高——IPv4 ICMP 错误与 IPv6 socket 类型混淆，波及 2012 年以来十余年内核；影响范围极广——所有同时支持 IPv4/IPv6 的 Linux 服务器，6.12/6.6/6.1 稳定分支尚无补丁；时效性满分——12 月 29 日 oss-security 公开）</li>
+<li><strong>来源</strong>：Hacker News / oss-security（https://www.openwall.com/lists/oss-security/2026/12/29/9）</li>
+<li><strong>摘要</strong>：研究者 Juan Agustin Niccolini 于 12 月 29 日披露 CVE-2026-157840「ConfusedTCP」：Linux IP/TCP 栈处理 IPv4 ICMP 错误时未校验目标 socket 是否为 IPv6，伪造引用 <code>127.0.0.6</code> 的「需要分片」错误可令 IPv6 socket 保存 IPv4 路由，随后越界读取并被当作指针递增，造成内核内存破坏。攻击者需先暴力猜测哈希碰撞或 SYN cookie（约 40GB–1.2TB 流量），但在绑定 <code>::</code> 的 L2TP 隧道场景下无需猜测即可确定性触发；已在生产条件复现远程内核 panic，在关闭 KASLR 的实验室条件下 80 分钟覆写 <code>core_pattern</code> 实现 root 代码执行。修复已进入 7.4、7.3.11、6.18.71，6.12、6.6、6.1 稳定分支仍无补丁，可临时用 iptables 阻断相关 ICMPv4 包或设置 <code>net.ipv4.ip_no_pmtu_disc=2</code> 缓解。</li>
+<li><strong>原文链接</strong>：https://www.openwall.com/lists/oss-security/2026/12/29/9</li>
+</ul>
+<h3 id="s5">4. Citrix Endpoint Management 云环境被入侵，客户凭据与 API 密钥外泄</h3>
+<ul>
+<li><strong>评分</strong>：94 分（严重性高——攻击者窃取服务凭据、客户数据库与备份；新颖性中——利用 Apache Axis CVE-2026-90436 并与上月 N-central 零日攻击手法关联；影响范围广——CEM 管理企业移动设备与桌面，涉及 AD/Entra ID、Wi-Fi/VPN 密码与设备证书；时效性满分——12 月 29 日官方公告）</li>
+<li><strong>来源</strong>：BleepingComputer（https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/）</li>
+<li><strong>摘要</strong>：Citrix 于 12 月 29 日披露，攻击者在 12 月 24 日利用 Apache Axis 漏洞 CVE-2026-90436 攻入 Citrix Endpoint Management（CEM，原 XenMobile）云生产环境，复制了客户数据，包括用户名、邮箱、手机号、设备定位历史，以及服务中配置的凭据、令牌、证书和密钥。Citrix 已撤销攻击者访问、在新服务器上重建 CEM 云环境、轮换托管密钥并发布 XenMobile Server 补丁，但未公布受影响客户数量，建议所有 CEM 云客户轮换访问令牌与 API 密钥、重置 AD/Microsoft Entra ID 凭据及设备策略密码，并警惕针对性钓鱼。同一 Axis 漏洞上月曾与 N-able N-central 零日被串联利用。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/</li>
+</ul>
+<h3 id="s6">5. mailcow 默认 SOGo 漏洞遭在野利用，未认证即可读取服务器上全部邮箱</h3>
+<ul>
+<li><strong>评分</strong>：93 分（严重性高——无需登录读取容器文件即可借 Dovecot 主凭据访问全部邮箱；新颖性高——补丁静默潜伏 SOGo 公开源码三周，版本号检查无法识别缺口；影响范围广——mailcow 默认启用 SOGo，SOGo 上游至今无修复版本；时效性满分——12 月 29 日项目方警告在野攻击）</li>
+<li><strong>来源</strong>：The Hacker News（https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html）</li>
+<li><strong>摘要</strong>：开源邮件套件 mailcow 警告攻击者正在利用其默认启用的 SOGo Webmail 漏洞：未认证攻击者可读取 SOGo 容器内文件，借助 SOGo 持有的 Dovecot 内部主凭据（可登录任意邮箱）进而访问服务器上的每一个邮箱。唯一修复版本为 12 月 28 日发布的 mailcow 2026-12b，本月早前的 2026-12 与 2026-12a 均未包含修复，且修复版与漏洞版同样显示 SOGo 5.12.14，版本号检查无法发现缺口；SOGo 维护方 Alinto 尚未发布任何含修复的正式版本，mailcow 之外的 SOGo 部署仍无官方补丁。管理员应立即更新至 2026-12b、轮换手写的 <code>DOVECOT_MASTER_PASS</code>，或临时关闭 SOGo 服务/应用 nginx 规则缓解。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</li>
+</ul>
+<hr />
+<h2 id="s7">候选新闻评分总览（15 条）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>来源</th>
+<th>标题</th>
+<th>评分</th>
+<th>简要理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Hacker News</td>
+<td>Google 确认 Gemini 4 模型代码被窃取</td>
+<td>97</td>
+<td>旗舰 AI 模型源代码外泄并触发 SEC 8-K，HN 1429 分</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The Hacker News</td>
+<td>ByteDance UI-TARS CVSS 10.0 RCE 在野利用</td>
+<td>96</td>
+<td>满分未认证 RCE，npm 未修且已入 KEV</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Hacker News</td>
+<td>ConfusedTCP Linux 远程内核内存破坏 CVE-2026-157840</td>
+<td>95</td>
+<td>默认配置远程未认证可致内核 panic / RCE，多稳定分支无补丁</td>
+</tr>
+<tr>
+<td>4</td>
+<td>BleepingComputer</td>
+<td>Citrix Endpoint Management 云入侵致凭据泄露</td>
+<td>94</td>
+<td>企业 MDM 云被攻破，凭据、令牌、证书与定位数据外泄</td>
+</tr>
+<tr>
+<td>5</td>
+<td>The Hacker News</td>
+<td>mailcow SOGo 漏洞在野利用可读取全部邮箱</td>
+<td>93</td>
+<td>未认证读容器文件借主凭据接管全部邮箱，上游仍无修复</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Hacker News</td>
+<td>glibc 26 年老漏洞本地无密码 root 提权 CVE-2026-136270</td>
+<td>92</td>
+<td>影响主流 Linux 发行版，但因 12/8 已修复时效性略降</td>
+</tr>
+<tr>
+<td>7</td>
+<td>The Hacker News</td>
+<td>BunkerBuster Linux 内核 IPv6 防火墙绕过 CVE-2026-157642</td>
+<td>91</td>
+<td>可绕过本机防火墙访问被阻断 SSH，主流发行版尚未提供修复内核</td>
+</tr>
+<tr>
+<td>8</td>
+<td>The Hacker News</td>
+<td>QEMU vhost-net VM 逃逸 CVE-2026-137688 迫使 VPS 断电重启</td>
+<td>90</td>
+<td>客户机管理员可在宿主机执行代码，netcup 强制断电重启</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Hacker News</td>
+<td>法国不动产登记数据遭窃，黑客宣称 8100 万条记录</td>
+<td>91</td>
+<td>含约 3500 万登录凭据，规模巨大但数字待官方确认</td>
+</tr>
+<tr>
+<td>10</td>
+<td>The Hacker News</td>
+<td>Laravel Livewire 严重漏洞可致未认证 PHP 代码执行</td>
+<td>88</td>
+<td>GHSA-cj62-77f8-5j8p，可泄露 APP_KEY 并 RCE，暂无在野报告</td>
+</tr>
+<tr>
+<td>11</td>
+<td>BleepingComputer</td>
+<td>怀俄明州因连续网络攻击宣布进入紧急状态</td>
+<td>87</td>
+<td>波及 25+ 州，州政府数据被窃并动员国民警卫队</td>
+</tr>
+<tr>
+<td>12</td>
+<td>BleepingComputer</td>
+<td>CISA 确认 SonicWall SMA1000 认证绕过已在野利用</td>
+<td>86</td>
+<td>CVE-2026-152654 入 KEV；与 12/19 报道同源，主动降权</td>
+</tr>
+<tr>
+<td>13</td>
+<td>BleepingComputer</td>
+<td>PaperCut 紧急修复 7 个零日利用漏洞</td>
+<td>85</td>
+<td>串联最多 4 漏洞 RCE；与 12/25 Top5 同源，主动降权</td>
+</tr>
+<tr>
+<td>14</td>
+<td>BleepingComputer</td>
+<td>iOS 27 Connectivity Assist 可绕过 Defender 网页拦截</td>
+<td>84</td>
+<td>苹果新特性致企业 Web Protection 失效，暂无修复时间表</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Hacker News</td>
+<td>比利时两家私人银行因网络威胁暂停网银服务</td>
+<td>84</td>
+<td>Degroof Petercam 与 Nagelmackers 主动下线，暂未见数据泄露</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>去重说明：近 5 日 Top5 已报道的 Ansible Galaxy 注册表入侵、HaloPSA Halo2Shell、Claude Desktop Umber Finch 模块、AdalFlow PyPI 投毒、React2Shell/LiteLLM、PaperCut、SonicWall SMA1000、Coinbase、Adoptium 等已主动排除或降权，不重复进入 Top5。</p>
+</blockquote>
+<hr />
+<p>本次共筛选 15 条新闻，最高分 97 分。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-29.html">← 前一天 2026-12-29</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
