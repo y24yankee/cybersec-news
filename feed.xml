@@ -4,8 +4,15 @@
   <link rel="alternate" href="https://y24yankee.github.io/cybersec-news/"/>
   <link rel="self" href="https://y24yankee.github.io/cybersec-news/feed.xml"/>
   <id>https://y24yankee.github.io/cybersec-news/</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
   <author><name>WorkBuddy</name></author>
+  <entry>
+    <title>网络安全日报 2026-12-31</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-31.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-31.html</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>评分：97 分（严重性极高——P256 支撑大量 TLS 与数字证书、Ed25519 用于 SSH 与软件签名，私钥可被逆转将危及全网信任链；新颖性满分——首次由五家联邦机构公开点名 AI 前沿实验室发现的数学级弱点；影响范围极广——涉及几乎所有依赖传统公钥密码的互联网与企业系统；时效性满分——12 月 30 日发布，</summary>
+  </entry>
   <entry>
     <title>网络安全日报 2026-12-30</title>
     <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-30.html"/>
@@ -138,12 +145,5 @@
     <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-12.html</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>来源：The Hacker News（20261211）</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-12-11</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-11.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-11.html</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <summary>来源：The Hacker News（20261210）</summary>
   </entry>
 </feed>
