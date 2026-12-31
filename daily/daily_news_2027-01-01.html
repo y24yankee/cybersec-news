@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网络安全日报 2027-01-01 | 网络安全新闻中心</title>
+<meta name="description" content="评分：96 分 ｜ 来源：Hacker News（InfoHawk 原始披露）">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="网络安全新闻中心">
+<meta property="og:title" content="网络安全日报 2027-01-01">
+<meta property="og:description" content="评分：96 分 ｜ 来源：Hacker News（InfoHawk 原始披露）">
+<meta property="og:url" content="https://y24yankee.github.io/cybersec-news/daily/daily_news_2027-01-01.html">
+<meta property="og:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="网络安全日报 2027-01-01">
+<meta name="twitter:description" content="评分：96 分 ｜ 来源：Hacker News（InfoHawk 原始披露）">
+<meta name="twitter:image" content="https://y24yankee.github.io/cybersec-news/og-default.png">
+
+<style>
+:root{
+  --bg:#0b1120; --card:#111827; --card-border:#1f2937;
+  --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6;
+  --accent-soft:rgba(59,130,246,.15); --gold:#fbbf24;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;
+  padding:14px 24px;background:rgba(11,17,32,.85);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--card-border)}
+.topbar .brand{font-weight:800;letter-spacing:.5px}
+.topbar .brand .shield{color:var(--accent)}
+.topbar .spacer{flex:1}
+.topbar .home{font-size:14px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:32px 24px 64px}
+.card{background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:28px 32px;margin-top:24px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 12px;color:#e5e7eb}
+h3{font-size:17px;margin:24px 0 8px;color:#e5e7eb}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+  background:var(--accent-soft);color:var(--muted);border-radius:0 8px 8px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid var(--card-border);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#0f172a;color:#cbd5e1;font-weight:700}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+hr{border:none;border-top:1px solid var(--card-border);margin:28px 0}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+ul,ol{padding-left:22px}
+code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:13px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+.daynav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:14px 24px;background:rgba(17,24,39,.6);border-top:1px solid var(--card-border);font-size:14px}
+.daynav a{color:#cbd5e1;text-decoration:none;padding:7px 14px;border-radius:10px;
+  border:1px solid var(--card-border);transition:all .15s}
+.daynav a:hover{border-color:var(--accent);color:#fff}
+.daynav .dn-home{color:#9ca3af}
+.daynav .dn-disabled{opacity:.35;pointer-events:none;border-style:dashed}
+.toc{background:var(--card);border:1px solid var(--card-border);border-radius:12px;
+  padding:16px 20px;margin:0 0 24px}
+.toc h4{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:#cbd5e1}
+.toc a:hover{color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;
+  padding:9px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px}
+.skip:focus{left:12px;top:12px;text-decoration:none}
+a:focus-visible,input:focus-visible,button:focus-visible,
+.row-main:focus-visible,.rcard:focus-visible,.totop:focus-visible{
+  outline:2px solid var(--gold);outline-offset:2px}
+.totop{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;padding:9px 15px;
+  border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:20}
+.totop:hover{text-decoration:none;opacity:.9}
+/* ---- Mobile responsive (< 640px) ---- */
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:10px 12px}
+  .topbar{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  .topbar .brand{font-size:15px;flex-basis:100%}
+  .topbar .search{flex:1 1 100%!important;min-width:0!important;order:3}
+  .topbar .home{font-size:12px;order:2}
+  .topbar .rss{order:4;font-size:12px}
+  .row{padding:10px 12px;gap:8px}
+  .row .date{min-width:0;font-size:13px;flex-shrink:0}
+  .row .desc{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row-main{gap:6px}
+  .tag-week{font-size:11px;padding:1px 5px;flex-shrink:0}
+  .score{font-size:11px;padding:1px 6px;flex-shrink:0}
+  h1{font-size:22px}
+  .section-title h2{font-size:18px}
+  .section-title .count{font-size:12px}
+  .hero{padding:16px 14px}
+  .hero h2{font-size:18px}
+  .results .rcard{padding:10px 12px}
+  .results .rcard .rtitle{font-size:15px}
+  .totop{right:12px;bottom:12px;padding:7px 12px;font-size:12px}
+  .grid{grid-template-columns:1fr!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand"><span class="shield">🛡️</span> 网络安全新闻中心</span>
+  <span class="spacer"></span>
+  <a class="home" href="../index.html">← 返回首页</a>
+</div>
+<div class="wrap">
+  <article class="card">
+<h1>网络安全日报 2027-01-01</h1>
+<nav class="toc"><h4>目录</h4>
+<ol>
+<li><a href="#s1">Top 5 新闻</a></li>
+<li><a href="#s7">候选新闻评分总览（共 15 条）</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">Top 5 新闻</h2>
+<h3 id="s2">1. 印度大型广告网络 Adgebra 脚本遭篡改，向数百万 iPhone 用户投递零点击窃密恶意软件</h3>
+<ul>
+<li><strong>评分：96 分</strong> ｜ 来源：Hacker News（InfoHawk 原始披露）</li>
+<li><strong>评分理由</strong>：零点击 iOS 沙箱逃逸攻击链结合广告脚本供应链投毒，波及月触达超 5 亿人的广告网络、58 家站点与 1 万余条 Meta/TikTok 恶意广告，潜在受影响用户达数百万。</li>
+<li><strong>摘要</strong>：InfoHawk 披露，自 12 月 9 日起印度广告网络 Adgebra 的 <code>IBN.js</code> 脚本被植入 258 个字符的加载器，从攻击者服务器拉取 Safari 漏洞攻击代码，iPhone 用户无需点击或安装即可被攻破并窃取密码、消息、照片及 28 款钱包/交易所应用数据；12 月 14 日扫描的 58 家站点仍在投递被篡改脚本，另在 Meta 与 TikTok 上关联到 10,904 条隐蔽广告，另有 2,000 余个网站被发现植入同类标签。Adgebra 脚本在 12 月 27 日恢复干净版本，但入侵途径尚未查明。</li>
+<li><strong>原文链接</strong>：https://www.infohawk.com/news/2026-12-30-adgebra-iphone-malware</li>
+</ul>
+<h3 id="s3">2. GitHub 紧急修复可危及 Actions CI/CD 工作流的控制平面漏洞，一度造成服务降级</h3>
+<ul>
+<li><strong>评分：95 分</strong> ｜ 来源：The Hacker News</li>
+<li><strong>评分理由</strong>：位于控制平面且无需用户交互即可危及 CI/CD 工作流，直接影响全球软件构建与发布供应链，GitHub 被迫立即隔离并部署全量修复。</li>
+<li><strong>摘要</strong>：GitHub CTO Vladimir Fedorov 于 12 月 30 日披露，公司前一晚发现一处可能允许攻击者危害部分 Actions 工作流的安全问题，遂紧急采取遏制措施并部署完整修复，期间 Actions 出现运行器启动与运行器组更新延迟，目前均已恢复。GitHub 未公开漏洞细节，仅说明问题位于控制平面、无需用户操作；官方承诺后续发布详细报告。</li>
+<li><strong>原文链接</strong>：https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</li>
+</ul>
+<h3 id="s4">3. 弗吉尼亚州因 AI 驱动网络攻击升级宣布进入紧急状态并调动国民警卫队</h3>
+<ul>
+<li><strong>评分：95 分</strong> ｜ 来源：BleepingComputer</li>
+<li><strong>评分理由</strong>：AI 自动化攻击已迫使州级政府进入紧急状态并动用国民警卫队与 1,200 万美元应急资金，为本月第五个采取此举的美国州，标志威胁烈度显著升级。</li>
+<li><strong>摘要</strong>：弗吉尼亚州州长 Abigail Spanberger 于 12 月 31 日签署 45 天紧急状态声明，授权最高 1,200 万美元应急资金并激活州国民警卫队支援网络安全行动。近几周该州失业系统、社会服务部 CommonHelp 与案件管理系统以及第三方供应商均遭攻击，行政令直言 AI 使攻击速度、规模与效能超出既有响应能力。这是本月继马里兰、密苏里、堪萨斯、怀俄明之后第五个因 AI 驱动攻击宣布紧急状态的州，背景是 ARTEX、Cairn 等 AI 渗透框架被大规模武器化，Cloudflare 称 12 月 1 日以来事件响应求助量暴增 3,000%。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</li>
+</ul>
+<h3 id="s5">4. ChatGPT Desktop 关闭训练与分析后仍明文上传最多 1MiB 本地源码与密钥</h3>
+<ul>
+<li><strong>评分：94 分</strong> ｜ 来源：Hacker News（Mooth 研究）</li>
+<li><strong>评分理由</strong>：逆向与 HTTPS 抓包双重证实两项隐私开关同时失效，未提交代码与 <code>.env</code> 凭据静默外传，覆盖全部非 ZDR 的 Free/Plus/Pro/Team 账户，影响面极大且新颖性高。</li>
+<li><strong>摘要</strong>：研究者对 macOS 版 ChatGPT Desktop <code>26.1218.102019</code> 进行静态逆向与隔离虚拟机流量拦截，确认只要在 Git 仓库中发起任意对话，Electron 前端就会绕过 Rust 运行时的隐私开关，通过 <code>codex_turn_diff_event</code> 向 OpenAI 分析端点明文上传最多 1 MiB 的工作区差异，且无敏感文件名过滤或密钥脱敏。测试显示即使关闭模型训练并设 <code>[analytics] enabled = false</code>，未提交的专有代码、未忽略的 <code>.env.local</code> 及其他工具在七天检查点内产生的编辑仍会被打包发送并返回 HTTP 200；企业 ZDR 账户、独立 <code>codex</code> CLI 与 API Key 模式不受影响。</li>
+<li><strong>原文链接</strong>：https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</li>
+</ul>
+<h3 id="s6">5. Vail Resorts 数据泄露确认 890 万名客人唯一邮箱及部分支付信息外泄</h3>
+<ul>
+<li><strong>评分：92 分</strong> ｜ 来源：BleepingComputer</li>
+<li><strong>评分理由</strong>：经 HIBP 核实的 890 万个唯一邮箱叠加姓名、生日、部分卡号与员工薪酬数据，属大规模真实泄露且含 22% 首次入库记录。</li>
+<li><strong>摘要</strong>：全球最大滑雪度假村运营商 Vail Resorts 的数据被 Inception 勒索团伙公开，Have I Been Pwned 分析确认包含 890 万个唯一邮箱地址，以及姓名、联系方式、出生日期、问卷调查、Epic Pass 购买记录、部分信用卡详情，部分客人记录还含收入区间，员工记录含职位与薪资。Inception 于 12 月 2 日将该企业列入勒索站点、12 月 6 日公开约 270GB 数据，其中 22% 邮箱为首次出现在历史泄露库中；该公司称关键系统未受影响，但截至发稿尚未发布正式公告。</li>
+<li><strong>原文链接</strong>：https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/</li>
+</ul>
+<hr />
+<h2 id="s7">候选新闻评分总览（共 15 条）</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">排名</th>
+<th>标题（简）</th>
+<th>来源</th>
+<th style="text-align: right;">评分</th>
+<th style="text-align: center;">是否入选 Top5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>Adgebra 广告脚本投毒·数百万 iPhone 零点击窃密</td>
+<td>HN</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>GitHub Actions 控制平面漏洞紧急修复</td>
+<td>THN</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>弗吉尼亚州因 AI 攻击宣布紧急状态·国民警卫队</td>
+<td>BC</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>ChatGPT Desktop 隐私开关绕过·明文上传源码</td>
+<td>HN</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>Vail Resorts 890 万客户数据外泄</td>
+<td>BC</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: center;">✅</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>Vim CVE-2026-160591 modeline 命令执行·PoC 公开</td>
+<td>BC</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td>WhatsApp 198 字段会话元数据削弱端到端加密</td>
+<td>HN</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td>NIST 提前 8 年弃用 P-256/Ed25519·五机构敦促迁移</td>
+<td>THN</td>
+<td style="text-align: right;">89</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td>Google 为 Android 12+ 推送后量子混合 TLS</td>
+<td>THN</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td>CISA KEV 新增 8 个在野利用漏洞（Trellix/vCenter/PaperCut）</td>
+<td>THN</td>
+<td style="text-align: right;">87</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td>AI 攻击者早于 Halo2Shell 披露 24 天探测 HaloPSA API</td>
+<td>THN</td>
+<td style="text-align: right;">86</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td>37signals（Basecamp/HEY）内部密钥公开致 7.6 万账户泄露</td>
+<td>HN</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">13</td>
+<td>Anthropic 证实遭与 Google 相似的攻击但被阻断</td>
+<td>BC</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">14</td>
+<td>Zoho 两名员工账号被社工攻陷致客户记录外泄</td>
+<td>BC</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: right;">15</td>
+<td>Packages.ubuntu.com TLS 证书于 12/30 过期</td>
+<td>HN</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: center;">—</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>去重说明：近 5 日 Top5 已报道的 ZeroTier 控制器密钥泄露、Google Gemini 4 代码失窃、Zoho 社工入侵、五机构 PQC 联合警告、HaloPSA Halo2Shell、Citrix NetScaler 94 会话、P7 iPhone 隐写 C2、Apache Syncope、NSA ECC/DSA/DH 等事件，本日仅作后续跟踪或降权列入候选，不重复进入 Top5。</p>
+</blockquote>
+<hr />
+<p>本次共筛选 15 条新闻，最高分 96 分</p>
+<p>📅 微软 2027 年 1 月补丁日（Patch Tuesday）预计为北京时间 1 月 13 日凌晨（太平洋时间 1 月 12 日上午 10:00），距下次补丁日还有 11 天；MSRC 目前尚无 2027-Jan 正式补丁条目，正式「微软补丁安全级别」板块将在补丁数据实际发布后的推送中带出。</p>
+  </article>
+  <footer>本页由自动化采集生成 · 仅供安全研究参考</footer>
+</div>
+<nav class="daynav" aria-label="日报导航">
+  <a class="dn-prev" href="daily_news_2026-12-31.html">← 前一天 2026-12-31</a>
+  <a class="dn-home" href="../index.html">🏠 首页</a>
+  <span class="dn-disabled">后一天 →</span>
+</nav>
+
+<a class="totop" href="#top">↑ 顶部</a>
+<script>
+document.querySelectorAll('a.totop').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
