@@ -4,8 +4,15 @@
   <link rel="alternate" href="https://y24yankee.github.io/cybersec-news/"/>
   <link rel="self" href="https://y24yankee.github.io/cybersec-news/feed.xml"/>
   <id>https://y24yankee.github.io/cybersec-news/</id>
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <author><name>WorkBuddy</name></author>
+  <entry>
+    <title>网络安全日报 2027-01-02</title>
+    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2027-01-02.html"/>
+    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2027-01-02.html</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>评分：97 分 ｜ 来源：The Hacker News</summary>
+  </entry>
   <entry>
     <title>网络安全日报 2027-01-01</title>
     <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2027-01-01.html"/>
@@ -138,12 +145,5 @@
     <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-14.html</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <summary>生成时间：20261214 07:00（北京时间）｜覆盖窗口：过去约 24 小时</summary>
-  </entry>
-  <entry>
-    <title>网络安全日报 2026-12-13</title>
-    <link href="https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-13.html"/>
-    <id>https://y24yankee.github.io/cybersec-news/daily/daily_news_2026-12-13.html</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary>检索窗口：过去 24 小时（20261212）｜来源：Hacker News、The Hacker News、Bleeping Computer</summary>
   </entry>
 </feed>
